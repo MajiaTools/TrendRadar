@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. Anna's Archive Torrent Swarm Triage [URL:https://project-elyx.github.io/ATor/] [MOBILE:https://project-elyx.github.io/ATor/]
+2. Muse Glimmer 30B [URL:https://dev.meta.ai/models/muse-glimmer] [MOBILE:https://dev.meta.ai/models/muse-glimmer]
+3. Redis confirms GitHub breach: Hijacked accounts hit signing key [URL:https://knoxcall.com/blog/article/redis-github-breach-package-signing-key] [MOBILE:https://knoxcall.com/blog/article/redis-github-breach-package-signing-key]
+4. New versions of CockroachDB are going to be closed source [URL:https://www.cockroachlabs.com/blog/source-code-protection/] [MOBILE:https://www.cockroachlabs.com/blog/source-code-protection/]
+5. Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) [URL:https://github.com/V3sr/chonk.cpp] [MOBILE:https://github.com/V3sr/chonk.cpp]
+6. GTA VI Now Playable at 30 FPS on Linux [URL:https://portwatch-vi.xyz/] [MOBILE:https://portwatch-vi.xyz/]
+7. Swarmholler: Search Anna's Archive and other book and paper catalogs offline [URL:https://github.com/emberian/swarmholler] [MOBILE:https://github.com/emberian/swarmholler]
+8. GPT‑Live‑1.2 with full-duplex video [URL:https://openai.com/index/introducing-gpt-live-1-2/] [MOBILE:https://openai.com/index/introducing-gpt-live-1-2/]
+9. Gemini Helium [URL:https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/] [MOBILE:https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/]
+10. Immich v4.0 [URL:https://immich.app/blog/v4.0.0-release] [MOBILE:https://immich.app/blog/v4.0.0-release]
+11. Run Gemma 4 faster on desktop with new LiteRT accelerators [URL:https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/] [MOBILE:https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/]
+12. Anthropic's Rattle Language [URL:https://github.com/anthropics/rattle] [MOBILE:https://github.com/anthropics/rattle]
+13. British tax agency was hacked and never told 8.5M people their data was stolen [URL:https://therecord.media/british-tax-agency-hacked-and-never-told-victims] [MOBILE:https://therecord.media/british-tax-agency-hacked-and-never-told-victims]
+14. The Future of Libjpeg-Turbo [URL:https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959] [MOBILE:https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959]
+15. Muse Glimmer 1.5 [URL:https://research.meta.ai/blog/muse-glimmer-1-5] [MOBILE:https://research.meta.ai/blog/muse-glimmer-1-5]
+16. Bongo Cat [URL:https://bongo.cat/] [MOBILE:https://bongo.cat/]
+17. Lies, Damned Lies, and AI Benchmarks [URL:https://hamel.dev/blog/posts/benchmarks/] [MOBILE:https://hamel.dev/blog/posts/benchmarks/]
+18. I Love APL and Tacit Programming [video] [URL:https://www.youtube.com/watch?v=qE5JRyqj7Ck] [MOBILE:https://www.youtube.com/watch?v=qE5JRyqj7Ck]
+19. Academic Conferences Are Overloaded. Peer Review Is Broken [URL:https://rohan.padhye.org/posts/peer-review-is-broken.html] [MOBILE:https://rohan.padhye.org/posts/peer-review-is-broken.html]
+20. PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver [URL:https://subjective.work/blog/piskuit/en.html] [MOBILE:https://subjective.work/blog/piskuit/en.html]
+21. Long Live Anna's Archive [URL:https://murugappan.com/long-live-annas-archive/] [MOBILE:https://murugappan.com/long-live-annas-archive/]
+22. Ask HN: Intentional Typos on HN? [URL:https://news.ycombinator.com/item?id=50953555] [MOBILE:https://news.ycombinator.com/item?id=50953555]
+23. Once a year, millions of marine worms rise from American Samoa's reefs [URL:https://apnews.com/article/palolo-worms-american-samoa-spawning-coral-reefs-f05c504c7380094f20bb56196aea64a4] [MOBILE:https://apnews.com/article/palolo-worms-american-samoa-spawning-coral-reefs-f05c504c7380094f20bb56196aea64a4]
+24. M 7.1 – East of Hokkaido, Japan [URL:https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive] [MOBILE:https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive]
+25. Ask HN: What is the point of LICENCE in the AI age? [URL:https://news.ycombinator.com/item?id=50954030] [MOBILE:https://news.ycombinator.com/item?id=50954030]
+26. Ask HN: Should HN have its own /meet page? [URL:https://news.ycombinator.com/item?id=50950472] [MOBILE:https://news.ycombinator.com/item?id=50950472]
+27. Contabo got pwned. How bad is it? They'd like to know too [URL:https://chalmovsky.com/posts/contabo] [MOBILE:https://chalmovsky.com/posts/contabo]
+28. Glasskube (YC S24) Is Hiring a Founding GTM in Chicago [URL:https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm] [MOBILE:https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm]
+29. Trees Before Trees: A Natural History of Billions of Years of Plant Evolution [URL:https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/] [MOBILE:https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/]
+30. IP address retention by ISPs approved in Germany [URL:https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328] [MOBILE:https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328]
+31. Using Apple's foundation models in Wolfram Language sessions [URL:https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659] [MOBILE:https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659]
+32. Gmail "Send as" for third-party accounts is staying [URL:https://support.google.com/mail/answer/17101213?hl=en] [MOBILE:https://support.google.com/mail/answer/17101213?hl=en]
+33. Faster Monte Carlo with Rust's Algebraic Floats [URL:https://manualmeida.dev/articles/faster-monte-carlo-rust-algebraic/] [MOBILE:https://manualmeida.dev/articles/faster-monte-carlo-rust-algebraic/]
+34. My first hardware project in Shenzhen [URL:https://livingmechanisms.com/blog/piaf-in-shenzhen/] [MOBILE:https://livingmechanisms.com/blog/piaf-in-shenzhen/]
+35. Open-source ~30 MB Go alternative to OpenAI Skydive [URL:https://github.com/web-casa/divemakeup] [MOBILE:https://github.com/web-casa/divemakeup]
+36. Apple convinces US judge to cut $110.7M patent verdict to $2 [URL:https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/] [MOBILE:https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/]
+37. Major US retailers pull AI chatbot toys after troubling consumer tests [URL:https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc] [MOBILE:https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc]
+38. The Hacker News community in your city [URL:https://meet.hn] [MOBILE:https://meet.hn]
+39. NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card [URL:https://github.com/jonathanmuller/NoModem] [MOBILE:https://github.com/jonathanmuller/NoModem]
+40. Keycloak authentication bypass/account takeover vulnerability [URL:https://nvd.nist.gov/vuln/detail/cve-2026-127227] [MOBILE:https://nvd.nist.gov/vuln/detail/cve-2026-127227]
+41. Magnolia, a free post-quantum CA operated in Europe [URL:https://blog.magnolia-ca.eu/hello/] [MOBILE:https://blog.magnolia-ca.eu/hello/]
+42. Mistral 5 Nano and Flash [URL:https://mistral.ai/news/mistral-5/] [MOBILE:https://mistral.ai/news/mistral-5/]
+43. Own Your Phone [URL:https://www.ownyourphone.org/] [MOBILE:https://www.ownyourphone.org/]
+44. Muse Glimmer 1.5 30B [URL:https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B] [MOBILE:https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B]
+45. Bill C-22's passage is a generational mistake [URL:https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake] [MOBILE:https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake]
+46. Surprise find of pristine galaxy promises insights into first star formation [URL:https://www.mpia.de/news/science/2026-12-pristine-galaxy] [MOBILE:https://www.mpia.de/news/science/2026-12-pristine-galaxy]
+47. Internet Friends [URL:https://xkcd.com/3338/] [MOBILE:https://xkcd.com/3338/]
+48. Evidence of distillation in AI models' outputs [URL:https://epoch.ai/publications/evidence-of-distillation] [MOBILE:https://epoch.ai/publications/evidence-of-distillation]
+49. Formally Verifying Signal's Security at the Machine-Code Level [URL:https://arxiv.org/abs/2612.26424] [MOBILE:https://arxiv.org/abs/2612.26424]
+50. Pangram Bounty Claimed [URL:https://www.pangram.com/blog/false-positive-bounty-update-2026] [MOBILE:https://www.pangram.com/blog/false-positive-bounty-update-2026]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
