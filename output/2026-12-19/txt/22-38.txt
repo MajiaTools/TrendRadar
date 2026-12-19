@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code [URL:https://news.ycombinator.com/item?id=50968353] [MOBILE:https://news.ycombinator.com/item?id=50968353]
+2. What code looks like when you're blind [URL:https://quin.fyi/posts/what-code-looks-like.html] [MOBILE:https://quin.fyi/posts/what-code-looks-like.html]
+3. Woman experienced 'hibernation-like' state in winter for more than 30 years [URL:https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter] [MOBILE:https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter]
+4. City Wikis could make the internet kinda fun again [URL:https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again] [MOBILE:https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again]
+5. Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel [URL:https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html] [MOBILE:https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html]
+6. FLAME: Modified LAME MP3 encoder [URL:https://github.com/marcoarment/flame] [MOBILE:https://github.com/marcoarment/flame]
+7. Notes from atop the A.I. summit [URL:https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm] [MOBILE:https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm]
+8. Brilliant computer chip Diné weaving [URL:http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html] [MOBILE:http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html]
+9. Anthropic is becoming one of the greatest threats to scientific freedom [URL:https://twitter.com/mark_k/status/2134189805395120497] [MOBILE:https://twitter.com/mark_k/status/2134189805395120497]
+10. MIT + NO CLAUDE License (MITNC-1.0) [URL:https://github.com/the-shop/mitnc] [MOBILE:https://github.com/the-shop/mitnc]
+11. 1Password to stop using Linux devices after fake job interview led to breach [URL:https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662] [MOBILE:https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662]
+12. ADHD Simulator [URL:https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html] [MOBILE:https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html]
+13. Precision Clock XL [URL:https://mitxela.com/projects/precision_clock_xl] [MOBILE:https://mitxela.com/projects/precision_clock_xl]
+14. The law of leaky abstractions (2002) [URL:https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/] [MOBILE:https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/]
+15. Tell HN: LinkedIn is resorting to fraud to sell premium [URL:https://news.ycombinator.com/item?id=50968901] [MOBILE:https://news.ycombinator.com/item?id=50968901]
+16. Wix refunded my com domain transfer, locked my account, and now claims ownership [URL:https://news.ycombinator.com/item?id=50962809] [MOBILE:https://news.ycombinator.com/item?id=50962809]
+17. Digital Watercolors Postcards [URL:https://postcards.olup.me/windward-point] [MOBILE:https://postcards.olup.me/windward-point]
+18. Show HN: Assert – A new way to review software [URL:https://news.ycombinator.com/item?id=50957838] [MOBILE:https://news.ycombinator.com/item?id=50957838]
+19. Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks [URL:https://www.manifold.security/blog/chicane-open-source-web-decoy] [MOBILE:https://www.manifold.security/blog/chicane-open-source-web-decoy]
+20. Low Tech Webring Directory (2025) [URL:https://emreed.net/LowTech_Directory] [MOBILE:https://emreed.net/LowTech_Directory]
+21. HTC, the Haskell Typechecker [URL:https://artingh.com/posts/introducing-htc/index.html] [MOBILE:https://artingh.com/posts/introducing-htc/index.html]
+22. Lisperati 1000 DIY handheld computer (2021) [URL:https://github.com/drcode/lisperati-1000-diy] [MOBILE:https://github.com/drcode/lisperati-1000-diy]
+23. License plate cameras appear to violate Pennsylvania law against surveillance [URL:https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/] [MOBILE:https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/]
+24. Pwning the Wii: Contentbomb [URL:https://layle.me/posts/contentbomb/] [MOBILE:https://layle.me/posts/contentbomb/]
+25. SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say [URL:https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege] [MOBILE:https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege]
+26. Self-hosting your own media considered harmful according to YouTube (2025) [URL:https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/] [MOBILE:https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/]
+27. Linux in the Land of LLMs [video] [URL:https://www.youtube.com/watch?v=YGoV73qx12c] [MOBILE:https://www.youtube.com/watch?v=YGoV73qx12c]
+28. Linear scan register allocation in Datalog [URL:https://bernsteinbear.com/blog/lsra-datalog/] [MOBILE:https://bernsteinbear.com/blog/lsra-datalog/]
+29. What Happened to 3dfx [URL:https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/] [MOBILE:https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/]
+30. Disassembling a ThinkPad 220 from Japan [URL:https://justanotherelectronicsblog.com/?p=1331] [MOBILE:https://justanotherelectronicsblog.com/?p=1331]
+31. Signal Desktop Retains Contact Info After You Delete a Chat [URL:https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/] [MOBILE:https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/]
+32. The Microverdi is Europe's tiny and cheap answer to the Slate Truck [URL:https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/] [MOBILE:https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/]
+33. New antibiotic found in Canadian soil targets bacteria that causes tuberculosis [URL:https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/] [MOBILE:https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/]
+34. The wastefulness of tech [URL:https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/] [MOBILE:https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/]
+35. Gitlab.com now supports post-quantum SSH keys [URL:https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/] [MOBILE:https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/]
+36. The Resurrection of StaLIn [URL:http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt] [MOBILE:http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt]
+37. Is This a Pigeon? (×300) [URL:https://johnlian.net/posts/wingdex/] [MOBILE:https://johnlian.net/posts/wingdex/]
+38. The Missing IBM Slides [URL:https://mylesmarino.com/posts/ibm] [MOBILE:https://mylesmarino.com/posts/ibm]
+39. Cancel Claude and Keep AI Research Open [URL:https://dumpclaude.com/] [MOBILE:https://dumpclaude.com/]
+40. UWS woman still lives with 2 turtles she saved from soup in 1975 [URL:https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her] [MOBILE:https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her]
+41. The Core Math Behind Transformers Was Invented in Soviet Georgia [URL:https://valeman.medium.com/the-core-math-behind-transformers-was-not-invented-at-google-it-was-published-53-years-earlier-in-a07b44f37e01] [MOBILE:https://valeman.medium.com/the-core-math-behind-transformers-was-not-invented-at-google-it-was-published-53-years-earlier-in-a07b44f37e01]
+42. Encrypted WebRTC calls can still reveal when you are speaking (RFC 6464) [URL:https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak] [MOBILE:https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak]
+43. Anna's Archive Torrent Swarm Triage [URL:https://project-elyx.github.io/ATor/] [MOBILE:https://project-elyx.github.io/ATor/]
+44. Are we over Electron yet? [URL:https://areweoverelectronyet.com/] [MOBILE:https://areweoverelectronyet.com/]
+45. Are Alibaba's B300s in China? [URL:https://www.lesswrong.com/posts/HEDCE4bbWJymkg4yv/are-alibaba-s-b300s-in-china] [MOBILE:https://www.lesswrong.com/posts/HEDCE4bbWJymkg4yv/are-alibaba-s-b300s-in-china]
+46. Ask HN: How can one help improve open models? [URL:https://news.ycombinator.com/item?id=50960937] [MOBILE:https://news.ycombinator.com/item?id=50960937]
+47. PureDarwin 2026.12: A Fresh Start [URL:https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html] [MOBILE:https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html]
+48. Expanding our safeguards on AI research [URL:https://www.anthropic.com/news/expanding-safeguards-ai-research] [MOBILE:https://www.anthropic.com/news/expanding-safeguards-ai-research]
+49. Google releases an open-source tool that reduces coding agent token usage [URL:https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner] [MOBILE:https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner]
+50. The Shoebox Mindset [URL:https://brennan.day/the-shoebox-mindset/] [MOBILE:https://brennan.day/the-shoebox-mindset/]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
