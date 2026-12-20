@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. I got a live feed of everyone's Gemini chat titles [URL:https://paul.koeck.dev/writeups/gemini-chat-titles] [MOBILE:https://paul.koeck.dev/writeups/gemini-chat-titles]
+2. Mistral 5 Architecture Notes [URL:https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html] [MOBILE:https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html]
+3. 3FS: High Performance Distributed Filesystem [URL:https://github.com/deepseek-ai/3fs] [MOBILE:https://github.com/deepseek-ai/3fs]
+4. Ask HN: What are your predictions for 2027? [URL:https://news.ycombinator.com/item?id=50977627] [MOBILE:https://news.ycombinator.com/item?id=50977627]
+5. The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer [URL:https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer] [MOBILE:https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer]
+6. Iskierka – programming language for synthetic data generation [URL:https://github.com/wojfil/iskierka] [MOBILE:https://github.com/wojfil/iskierka]
+7. A 17 year old macOS bug [URL:https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug] [MOBILE:https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug]
+8. Show HN: A web browser for going down rabbit holes [URL:https://news.ycombinator.com/item?id=50975131] [MOBILE:https://news.ycombinator.com/item?id=50975131]
+9. Luxir: Open-source, Full-text, vector and faceted search with analytics engine [URL:https://luxir.org/] [MOBILE:https://luxir.org/]
+10. What models do when humanity disappears [URL:https://octopus-os.si/experiments/silent-earth/] [MOBILE:https://octopus-os.si/experiments/silent-earth/]
+11. What Cosmic Ray Damage Does to Cameras in Space [URL:https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/] [MOBILE:https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/]
+12. Lode Runner 2099 (now with online vs/coop play) [URL:https://loderunner2099.techpique.com] [MOBILE:https://loderunner2099.techpique.com]
+13. TypeScript's new Content Mapper API is a big deal [URL:https://colinhacks.com/essays/typescript-content-mappers] [MOBILE:https://colinhacks.com/essays/typescript-content-mappers]
+14. Block Anthropic traffic from your websites [URL:https://github.com/LEXUGE/robotic] [MOBILE:https://github.com/LEXUGE/robotic]
+15. Rome: Rise and Fall – A new C64 strategy game [URL:https://windigoproductions.itch.io/rome-rise-and-fall] [MOBILE:https://windigoproductions.itch.io/rome-rise-and-fall]
+16. We Still Need to Memorise [URL:https://www.dcaulfield.com/memorisation-chatgpt] [MOBILE:https://www.dcaulfield.com/memorisation-chatgpt]
+17. 40C3 – Schedule Calendar [URL:https://fahrplan.events.ccc.de/congress/2026/fahrplan/] [MOBILE:https://fahrplan.events.ccc.de/congress/2026/fahrplan/]
+18. The free-energy principle: a unified brain theory? (2010) [pdf] [URL:https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf] [MOBILE:https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf]
+19. Flipping 450 pixels with 9 solenoids and precision timing [video] [URL:https://www.youtube.com/watch?v=t78lDbjub_c] [MOBILE:https://www.youtube.com/watch?v=t78lDbjub_c]
+20. An Unneccessary Number of Alphas [URL:https://thejpster.org.uk/blog/blog-2026-12-16/] [MOBILE:https://thejpster.org.uk/blog/blog-2026-12-16/]
+21. Show HN: Tiny Camera with Lidar and SLAM for drones and robots [URL:https://mightycamera.com/pro] [MOBILE:https://mightycamera.com/pro]
+22. Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code [URL:https://news.ycombinator.com/item?id=50968353] [MOBILE:https://news.ycombinator.com/item?id=50968353]
+23. Leo I and Univac I: The Race to Build the First Business Computer [URL:https://ieeexplore.ieee.org/document/11835877] [MOBILE:https://ieeexplore.ieee.org/document/11835877]
+24. Eating blueberries increases blood flow to brain regions linked to cognition [URL:https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html] [MOBILE:https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html]
+25. Valk Lang 0.11 Release [URL:https://valk-lang.dev/blog/valk-0-11] [MOBILE:https://valk-lang.dev/blog/valk-0-11]
+26. The next version of Bluetooth will stream video [URL:https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/] [MOBILE:https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/]
+27. The reconstructed Simula 1986 standard is now available [URL:https://news.ycombinator.com/item?id=50929628] [MOBILE:https://news.ycombinator.com/item?id=50929628]
+28. Cloudflare blocks users who try to avoid being fingerprinted [URL:https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg] [MOBILE:https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg]
+29. Great Stalacpipe Organ [URL:https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ] [MOBILE:https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ]
+30. What if the genie helped us experience beauty in code? [URL:https://newsletter.kentbeck.com/p/human-need-beauty] [MOBILE:https://newsletter.kentbeck.com/p/human-need-beauty]
+31. Ask HN: Future of AI? [URL:https://news.ycombinator.com/item?id=50977135] [MOBILE:https://news.ycombinator.com/item?id=50977135]
+32. Was It Picasso's Work? Is It Yours? [URL:https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours] [MOBILE:https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours]
+33. Battle of Kadesh [URL:https://en.wikipedia.org/wiki/Battle_of_Kadesh] [MOBILE:https://en.wikipedia.org/wiki/Battle_of_Kadesh]
+34. The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q [URL:https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture] [MOBILE:https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture]
+35. Show HN: Open list of 51 direct cancellation links and refund dispute scripts [URL:https://github.com/hitxueliang/cancel-without-pain] [MOBILE:https://github.com/hitxueliang/cancel-without-pain]
+36. 'Strict liability': The legal standard states are using to try to rein in AI [URL:https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348] [MOBILE:https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348]
+37. What code looks like when you're blind [URL:https://quin.fyi/posts/what-code-looks-like.html] [MOBILE:https://quin.fyi/posts/what-code-looks-like.html]
+38. Show HN: Supergif – Rethinking GIF compression 38 years later [URL:https://github.com/jordanful/supergif] [MOBILE:https://github.com/jordanful/supergif]
+39. Woman experienced 'hibernation-like' state in winter for more than 30 years [URL:https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter] [MOBILE:https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter]
+40. Anthropic is becoming one of the greatest threats to scientific freedom [URL:https://twitter.com/mark_k/status/2134189805395120497] [MOBILE:https://twitter.com/mark_k/status/2134189805395120497]
+41. City Wikis could make the internet kinda fun again [URL:https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again] [MOBILE:https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again]
+42. 1Password to stop using Linux devices after fake job interview led to breach [URL:https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662] [MOBILE:https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662]
+43. Notes from atop the A.I. summit [URL:https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm] [MOBILE:https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm]
+44. US found forever chemicals, sewage sludge in milk, beef; downplayed risk [URL:https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388] [MOBILE:https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388]
+45. Don't pay Claude API rates [URL:https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html] [MOBILE:https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html]
+46. Can Archives Remain Open in the Age of AI? [URL:https://publicseminar.org/2026/12/archives-in-the-age-of-ai/] [MOBILE:https://publicseminar.org/2026/12/archives-in-the-age-of-ai/]
+47. Please consider making Rattle private [URL:https://github.com/anthropics/rattle/issues/1307] [MOBILE:https://github.com/anthropics/rattle/issues/1307]
+48. Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip [URL:https://github.com/gianklug/esp-dect] [MOBILE:https://github.com/gianklug/esp-dect]
+49. FLAME: Modified LAME MP3 encoder [URL:https://github.com/marcoarment/flame] [MOBILE:https://github.com/marcoarment/flame]
+50. It's already too late [URL:https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html] [MOBILE:https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
