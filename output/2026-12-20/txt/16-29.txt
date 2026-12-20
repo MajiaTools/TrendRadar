@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. Block Anthropic traffic from your websites [URL:https://github.com/LEXUGE/robotic] [MOBILE:https://github.com/LEXUGE/robotic]
+2. Show HN: A web browser for going down rabbit holes [URL:https://news.ycombinator.com/item?id=50975131] [MOBILE:https://news.ycombinator.com/item?id=50975131]
+3. TypeScript's new Content Mapper API is a big deal [URL:https://colinhacks.com/essays/typescript-content-mappers] [MOBILE:https://colinhacks.com/essays/typescript-content-mappers]
+4. Rome: Rise and Fall – A new C64 strategy game [URL:https://windigoproductions.itch.io/rome-rise-and-fall] [MOBILE:https://windigoproductions.itch.io/rome-rise-and-fall]
+5. Flipping 450 pixels with 9 solenoids and precision timing [video] [URL:https://www.youtube.com/watch?v=t78lDbjub_c] [MOBILE:https://www.youtube.com/watch?v=t78lDbjub_c]
+6. We Still Need to Memorise [URL:https://www.dcaulfield.com/memorisation-chatgpt] [MOBILE:https://www.dcaulfield.com/memorisation-chatgpt]
+7. 40C3 – Schedule Calendar [URL:https://fahrplan.events.ccc.de/congress/2026/fahrplan/] [MOBILE:https://fahrplan.events.ccc.de/congress/2026/fahrplan/]
+8. Show HN: Tiny Camera with Lidar and SLAM for drones and robots [URL:https://mightycamera.com/pro] [MOBILE:https://mightycamera.com/pro]
+9. Great Stalacpipe Organ [URL:https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ] [MOBILE:https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ]
+10. Cloudflare blocks users who try to avoid being fingerprinted [URL:https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg] [MOBILE:https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg]
+11. Was It Picasso's Work? Is It Yours? [URL:https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours] [MOBILE:https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours]
+12. The reconstructed Simula 1986 standard is now available [URL:https://news.ycombinator.com/item?id=50929628] [MOBILE:https://news.ycombinator.com/item?id=50929628]
+13. Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code [URL:https://news.ycombinator.com/item?id=50968353] [MOBILE:https://news.ycombinator.com/item?id=50968353]
+14. Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery [URL:https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html] [MOBILE:https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html]
+15. Show HN: Open list of 51 direct cancellation links and refund dispute scripts [URL:https://github.com/hitxueliang/cancel-without-pain] [MOBILE:https://github.com/hitxueliang/cancel-without-pain]
+16. Show HN: Supergif – Rethinking GIF compression 38 years later [URL:https://github.com/jordanful/supergif] [MOBILE:https://github.com/jordanful/supergif]
+17. US found forever chemicals, sewage sludge in milk, beef; downplayed risk [URL:https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388] [MOBILE:https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388]
+18. The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q [URL:https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture] [MOBILE:https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture]
+19. Announcing: Login with Bridgy [URL:https://blog.anew.social/announcing-login-with-bridgy/] [MOBILE:https://blog.anew.social/announcing-login-with-bridgy/]
+20. The free-energy principle: a unified brain theory? (2010) [pdf] [URL:https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf] [MOBILE:https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf]
+21. What if the genie helped us experience beauty in code? [URL:https://newsletter.kentbeck.com/p/human-need-beauty] [MOBILE:https://newsletter.kentbeck.com/p/human-need-beauty]
+22. What RLHF and human in the loop mean [URL:https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean] [MOBILE:https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean]
+23. Woman experienced 'hibernation-like' state in winter for more than 30 years [URL:https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter] [MOBILE:https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter]
+24. What code looks like when you're blind [URL:https://quin.fyi/posts/what-code-looks-like.html] [MOBILE:https://quin.fyi/posts/what-code-looks-like.html]
+25. City Wikis could make the internet kinda fun again [URL:https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again] [MOBILE:https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again]
+26. Don't pay Claude API rates [URL:https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html] [MOBILE:https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html]
+27. Anthropic is becoming one of the greatest threats to scientific freedom [URL:https://twitter.com/mark_k/status/2134189805395120497] [MOBILE:https://twitter.com/mark_k/status/2134189805395120497]
+28. Can Archives Remain Open in the Age of AI? [URL:https://publicseminar.org/2026/12/archives-in-the-age-of-ai/] [MOBILE:https://publicseminar.org/2026/12/archives-in-the-age-of-ai/]
+29. 1Password to stop using Linux devices after fake job interview led to breach [URL:https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662] [MOBILE:https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662]
+30. Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip [URL:https://github.com/gianklug/esp-dect] [MOBILE:https://github.com/gianklug/esp-dect]
+31. AMD's Venice SoC: Navigating the Data Canals [URL:https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data] [MOBILE:https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data]
+32. FLAME: Modified LAME MP3 encoder [URL:https://github.com/marcoarment/flame] [MOBILE:https://github.com/marcoarment/flame]
+33. MIT + NO CLAUDE License (MITNC-1.0) [URL:https://github.com/the-shop/mitnc] [MOBILE:https://github.com/the-shop/mitnc]
+34. Brilliant computer chip Diné weaving [URL:http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html] [MOBILE:http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html]
+35. Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel [URL:https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html] [MOBILE:https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html]
+36. Ask HN: What are your predictions for 2027? [URL:https://news.ycombinator.com/item?id=50977627] [MOBILE:https://news.ycombinator.com/item?id=50977627]
+37. Google confirms sign-in requirement for extensive search results [URL:https://www.androidauthority.com/google-search-account-comment-3747661/] [MOBILE:https://www.androidauthority.com/google-search-account-comment-3747661/]
+38. Replicas halved p99 for my vector search; shards didn't [URL:https://philipychen.com/writing/replicate-vs-shard/] [MOBILE:https://philipychen.com/writing/replicate-vs-shard/]
+39. Anthropic employee: I'd need to see the exact methods for your [ ] model work [URL:https://twitter.com/yossi_dahan_/status/2134393303441576034] [MOBILE:https://twitter.com/yossi_dahan_/status/2134393303441576034]
+40. Evan Czaplicki: Dragging SQL into the '90s [video] [URL:https://www.youtube.com/watch?v=O9XRIgwDbMw] [MOBILE:https://www.youtube.com/watch?v=O9XRIgwDbMw]
+41. Claudnt: A chatbot that refuses every request [URL:https://www.daniellitt.com/research-preview/] [MOBILE:https://www.daniellitt.com/research-preview/]
+42. The idea was so cool I just had to try it [URL:https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/] [MOBILE:https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/]
+43. Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs [URL:https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133] [MOBILE:https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133]
+44. Tell HN: LinkedIn is resorting to fraud to sell premium [URL:https://news.ycombinator.com/item?id=50968901] [MOBILE:https://news.ycombinator.com/item?id=50968901]
+45. ADHD Simulator [URL:https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html] [MOBILE:https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html]
+46. Digital Watercolors Postcards [URL:https://postcards.olup.me/windward-point] [MOBILE:https://postcards.olup.me/windward-point]
+47. The Icing Problem [URL:https://icinganalysis.github.io/the-icing-problem.html] [MOBILE:https://icinganalysis.github.io/the-icing-problem.html]
+48. Gitlab.com now supports post-quantum SSH keys [URL:https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/] [MOBILE:https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/]
+49. I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp [URL:https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/] [MOBILE:https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/]
+50. MonetLaundering: Where has every $10M+ artwork gone since 1987? [URL:https://monetlaundering.com/] [MOBILE:https://monetlaundering.com/]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
