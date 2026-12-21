@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. Working on Servo and improving the web platform for everyone [URL:https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/] [MOBILE:https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/]
+2. Formal Methods Theater [URL:https://buttondown.com/hillelwayne/archive/formal-methods-theater/] [MOBILE:https://buttondown.com/hillelwayne/archive/formal-methods-theater/]
+3. To Anthropic: "Not a great way for paying back what you learned from others" [URL:https://twitter.com/arthurmensch/status/2134902728568774739] [MOBILE:https://twitter.com/arthurmensch/status/2134902728568774739]
+4. Japan's smartphone act at one year: app fees fall, 4% switched browser or search [URL:https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens] [MOBILE:https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens]
+5. Ask HN: What are your predictions for 2027? [URL:https://news.ycombinator.com/item?id=50977627] [MOBILE:https://news.ycombinator.com/item?id=50977627]
+6. Unexpected goal drift during use of an internal model [URL:https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/] [MOBILE:https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/]
+7. Mistral 5 Architecture Notes [URL:https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html] [MOBILE:https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html]
+8. It took me 13 years to build a successor to Excel VBA [URL:https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor] [MOBILE:https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor]
+9. Yubikey-Agent, Now with Post-Quantum SSH Keys [URL:https://words.filippo.io/yubikey-agent-pqc/] [MOBILE:https://words.filippo.io/yubikey-agent-pqc/]
+10. Mixture-of-Loops Transformer [URL:https://arxiv.org/abs/2611.34923] [MOBILE:https://arxiv.org/abs/2611.34923]
+11. The rise and fall of hallucinated citations [URL:https://paperpile.com/blog/rise-and-fall-hallucinations/] [MOBILE:https://paperpile.com/blog/rise-and-fall-hallucinations/]
+12. Rocq4All: A certified kernel for Lean and Rocq [URL:https://galilei.com/research/who-specs-the-provers/] [MOBILE:https://galilei.com/research/who-specs-the-provers/]
+13. Epic Games Prohibits AI Models to Train on Their Content [URL:https://legal.epicgames.com/epicgames/tos/preview] [MOBILE:https://legal.epicgames.com/epicgames/tos/preview]
+14. A 17 year old macOS bug [URL:https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug] [MOBILE:https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug]
+15. MIT IAP 2027 [URL:https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/] [MOBILE:https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/]
+16. Viking Vandals of Maeshowe: are 900-year-old runic carvings graffiti? [URL:https://www.thegreatoutdoorsmag.com/opinion/viking-vandals-of-maeshowe/] [MOBILE:https://www.thegreatoutdoorsmag.com/opinion/viking-vandals-of-maeshowe/]
+17. I got a live feed of everyone's Gemini chat titles [URL:https://paul.koeck.dev/writeups/gemini-chat-titles] [MOBILE:https://paul.koeck.dev/writeups/gemini-chat-titles]
+18. Goodbye, Anthropic [URL:https://verne.sh/goodbye-anthropic/] [MOBILE:https://verne.sh/goodbye-anthropic/]
+19. Multiple Bangladeshi banks suspend digital services to address cyberattack risks [URL:https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661] [MOBILE:https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661]
+20. The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer [URL:https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer] [MOBILE:https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer]
+21. We Investigated Modern Slavery for 4 Years. It's Worse [video] [URL:https://www.youtube.com/watch?v=A2WoI4e50XU] [MOBILE:https://www.youtube.com/watch?v=A2WoI4e50XU]
+22. Where does one find a surviving compact X terminal? [URL:https://retrocomputing.stackexchange.com/questions/24088/small-format-x-terminal-with-el-screen] [MOBILE:https://retrocomputing.stackexchange.com/questions/24088/small-format-x-terminal-with-el-screen]
+23. Iskierka – programming language for synthetic data generation [URL:https://github.com/wojfil/iskierka] [MOBILE:https://github.com/wojfil/iskierka]
+24. Behind the Scenes with the World's Top Feather Detector [URL:https://www.audubon.org/magazine/behind-scenes-worlds-top-feather-detective] [MOBILE:https://www.audubon.org/magazine/behind-scenes-worlds-top-feather-detective]
+25. Speculative Design in Unreasonable Times [URL:https://maggieappleton.com/unreasonable-times] [MOBILE:https://maggieappleton.com/unreasonable-times]
+26. 40C3 – Schedule Calendar [URL:https://fahrplan.events.ccc.de/congress/2026/fahrplan/] [MOBILE:https://fahrplan.events.ccc.de/congress/2026/fahrplan/]
+27. EY study finds AI value is lost where work hasn’t been redesigned [URL:https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned] [MOBILE:https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned]
+28. Rome: Rise and Fall – A new C64 strategy game [URL:https://windigoproductions.itch.io/rome-rise-and-fall] [MOBILE:https://windigoproductions.itch.io/rome-rise-and-fall]
+29. Hacks went exponential in 2026 – CVEs hit a 32x pace [URL:https://www.petervijeh.com/projects/hacks-and-outages] [MOBILE:https://www.petervijeh.com/projects/hacks-and-outages]
+30. Block Anthropic traffic from your websites [URL:https://github.com/LEXUGE/robotic] [MOBILE:https://github.com/LEXUGE/robotic]
+31. Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll) [URL:https://news.ycombinator.com/item?id=50983558] [MOBILE:https://news.ycombinator.com/item?id=50983558]
+32. It's already too late [URL:https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html] [MOBILE:https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html]
+33. Pattern Matching for C++29 [URL:https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/] [MOBILE:https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/]
+34. Luxir: Open-source, Full-text, vector and faceted search with analytics engine [URL:https://luxir.org/] [MOBILE:https://luxir.org/]
+35. What models do when humanity disappears [URL:https://octopus-os.si/experiments/silent-earth/] [MOBILE:https://octopus-os.si/experiments/silent-earth/]
+36. 3FS: High Performance Distributed Filesystem [URL:https://github.com/deepseek-ai/3fs] [MOBILE:https://github.com/deepseek-ai/3fs]
+37. The next version of Bluetooth will stream video [URL:https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/] [MOBILE:https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/]
+38. Free the Firmware [URL:https://freethefirmware.org/] [MOBILE:https://freethefirmware.org/]
+39. Anthropic's developer backlash has officially broken a GitHub record [URL:https://twitter.com/hanoverr56/status/2134663585133412667] [MOBILE:https://twitter.com/hanoverr56/status/2134663585133412667]
+40. Old Man River's City Project [URL:https://en.wikipedia.org/wiki/Old_Man_River%27s_City_project] [MOBILE:https://en.wikipedia.org/wiki/Old_Man_River%27s_City_project]
+41. Lode Runner 2099 (now with online vs/coop play) [URL:https://loderunner2099.techpique.com] [MOBILE:https://loderunner2099.techpique.com]
+42. Volvo sites hacked to serve iOS exploits [URL:https://twitter.com/Scott_Helme/status/2134585459745366241] [MOBILE:https://twitter.com/Scott_Helme/status/2134585459745366241]
+43. Flipping 450 pixels with 9 solenoids and precision timing [video] [URL:https://www.youtube.com/watch?v=t78lDbjub_c] [MOBILE:https://www.youtube.com/watch?v=t78lDbjub_c]
+44. Show HN: A web browser for going down rabbit holes [URL:https://news.ycombinator.com/item?id=50975131] [MOBILE:https://news.ycombinator.com/item?id=50975131]
+45. Cloudflare blocks users who try to avoid being fingerprinted [URL:https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg] [MOBILE:https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg]
+46. What Cosmic Ray Damage Does to Cameras in Space [URL:https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/] [MOBILE:https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/]
+47. Show HN: Which way should your coffee lid hole point? [URL:https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html] [MOBILE:https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html]
+48. TypeScript's new Content Mapper API is a big deal [URL:https://colinhacks.com/essays/typescript-content-mappers] [MOBILE:https://colinhacks.com/essays/typescript-content-mappers]
+49. Battle of Kadesh [URL:https://en.wikipedia.org/wiki/Battle_of_Kadesh] [MOBILE:https://en.wikipedia.org/wiki/Battle_of_Kadesh]
+50. Great Stalacpipe Organ [URL:https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ] [MOBILE:https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
