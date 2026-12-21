@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. Claude sabotaged latest Strata 0.2.35 release [URL:https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235] [MOBILE:https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235]
+2. Pi Roam [URL:https://pi.dev/roam] [MOBILE:https://pi.dev/roam]
+3. Google Antigravity on Android and iOS [URL:https://antigravity.google/blog/antigravity-mobile/] [MOBILE:https://antigravity.google/blog/antigravity-mobile/]
+4. Opus 5.6 and Sonnet 5.6 [URL:https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6] [MOBILE:https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6]
+5. Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf] [URL:https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf] [MOBILE:https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf]
+6. There's currently no reason to use Fable 5.2 or Opus 5.5 [URL:https://micjm.com/blog/fable-5-2-and-opus-5-5/] [MOBILE:https://micjm.com/blog/fable-5-2-and-opus-5-5/]
+7. Nvidia and SpaceXSI Join the Frontier Model Forum – Frontier Model Forum [URL:https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/] [MOBILE:https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/]
+8. 4k malicious agent skills on skills.sh deliver a Windows infostealer [URL:https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/] [MOBILE:https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/]
+9. Darktable 5.8.0 [URL:https://www.darktable.org/2026/12/darktable-5.8.0-released/] [MOBILE:https://www.darktable.org/2026/12/darktable-5.8.0-released/]
+10. The Anti-Singularity [URL:https://www.math.columbia.edu/~woit/wordpress/?p=16057] [MOBILE:https://www.math.columbia.edu/~woit/wordpress/?p=16057]
+11. GPT‑Ada helps physicists make progress on decades-old problems [URL:https://openai.com/index/gpt-ada-physics/] [MOBILE:https://openai.com/index/gpt-ada-physics/]
+12. Brain adapts to robotic 'Third Thumb' almost instantly, study finds [URL:https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds] [MOBILE:https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds]
+13. Vending-Bench 3 [URL:https://andonlabs.com/evals/vending-bench-3] [MOBILE:https://andonlabs.com/evals/vending-bench-3]
+14. Lost John le Carré novella featuring George Smiley discovered in Oxford [URL:https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford] [MOBILE:https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford]
+15. A Protein-Folding Expert Would Like a Word with Mathematicians [URL:https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/] [MOBILE:https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/]
+16. Ask HN: So, where is all the improvement? [URL:https://news.ycombinator.com/item?id=50993690] [MOBILE:https://news.ycombinator.com/item?id=50993690]
+17. The Secret Pipe Saving Europe's Most Fairytale Lake [URL:https://practical.engineering/blog/2026/12/15/the-secret-pipe-saving-europes-most-fairytale-lake] [MOBILE:https://practical.engineering/blog/2026/12/15/the-secret-pipe-saving-europes-most-fairytale-lake]
+18. Working on Servo and improving the web platform for everyone [URL:https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/] [MOBILE:https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/]
+19. A shallow dive into formal verification [URL:https://vitalik.eth.link/general/2026/05/18/fv.html] [MOBILE:https://vitalik.eth.link/general/2026/05/18/fv.html]
+20. Not a great way for paying back what you learned from others [URL:https://twitter.com/arthurmensch/status/2134902728568774739] [MOBILE:https://twitter.com/arthurmensch/status/2134902728568774739]
+21. Formal Methods Theater [URL:https://buttondown.com/hillelwayne/archive/formal-methods-theater/] [MOBILE:https://buttondown.com/hillelwayne/archive/formal-methods-theater/]
+22. ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation [URL:https://actionmeshv2.rsabathier.com/] [MOBILE:https://actionmeshv2.rsabathier.com/]
+23. OpenAI Voyager [URL:https://openai.com/index/voyager/] [MOBILE:https://openai.com/index/voyager/]
+24. I am not afraid for the future of mathematics [URL:https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/] [MOBILE:https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/]
+25. Meta Spies on Muse Conversations [URL:https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html] [MOBILE:https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html]
+26. Free the Firmware [URL:https://freethefirmware.org/] [MOBILE:https://freethefirmware.org/]
+27. Good Rag: Typography details and meticulous typesetting [URL:https://goodrag.design/] [MOBILE:https://goodrag.design/]
+28. Japan's smartphone act at one year: app fees fall, 4% switched browser or search [URL:https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens] [MOBILE:https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens]
+29. Unexpected goal drift during use of an internal model [URL:https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/] [MOBILE:https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/]
+30. Show HN: Assert – A new way to review software [URL:https://news.ycombinator.com/item?id=50957838] [MOBILE:https://news.ycombinator.com/item?id=50957838]
+31. I hope Anthropic don’t bring an end to our luck [URL:https://simmsreeve.com/blog/lucky/] [MOBILE:https://simmsreeve.com/blog/lucky/]
+32. Show HN: Rumio Assets, the physics layer for SIM-ready objects [URL:https://tryrumio.com/assets] [MOBILE:https://tryrumio.com/assets]
+33. Yubikey-Agent, Now with Post-Quantum SSH Keys [URL:https://words.filippo.io/yubikey-agent-pqc/] [MOBILE:https://words.filippo.io/yubikey-agent-pqc/]
+34. Professional Darts: Brutal schedule, merciless crowds, always on the road (2025) [URL:https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be] [MOBILE:https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be]
+35. Git 2.98.0 Released [URL:https://lwn.net/Articles/1115628/] [MOBILE:https://lwn.net/Articles/1115628/]
+36. It took me 13 years to build a successor to Excel VBA [URL:https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor] [MOBILE:https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor]
+37. CBC/Radio-Canada to drop online gambling ads, citing 'public trust' [URL:https://www.cbc.ca/news/investigates/networks-sports-leagues-cbc-gambling-ad-ban-9.7467473] [MOBILE:https://www.cbc.ca/news/investigates/networks-sports-leagues-cbc-gambling-ad-ban-9.7467473]
+38. Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery [URL:https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html] [MOBILE:https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html]
+39. The Verge seemingly leaks Opus and Sonnet 5.6 [URL:https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions] [MOBILE:https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions]
+40. Basic Beep Theory [URL:https://blog.coredump.cx/p/basic-beep-theory] [MOBILE:https://blog.coredump.cx/p/basic-beep-theory]
+41. Mixture-of-Loops Transformer [URL:https://arxiv.org/abs/2611.34923] [MOBILE:https://arxiv.org/abs/2611.34923]
+42. Sweden goes smoke-free 14 years ahead of EU deadline [URL:https://smokefreesweden.org/sweden-goes-smoke-free-14-years-ahead-of-eu-deadline-as-europe-risks-missing-the-mark-by-decades/] [MOBILE:https://smokefreesweden.org/sweden-goes-smoke-free-14-years-ahead-of-eu-deadline-as-europe-risks-missing-the-mark-by-decades/]
+43. Flock set to erase years of police search data, also cop charged six felonies [URL:https://boingboing.net/2026/12/21/flock-audit-logs-newport-beach-officer.html] [MOBILE:https://boingboing.net/2026/12/21/flock-audit-logs-newport-beach-officer.html]
+44. The digital library of inscriptions and calligraphies [URL:https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en] [MOBILE:https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en]
+45. Where does one find a surviving compact X terminal? [URL:https://retrocomputing.stackexchange.com/questions/24088/small-format-x-terminal-with-el-screen] [MOBILE:https://retrocomputing.stackexchange.com/questions/24088/small-format-x-terminal-with-el-screen]
+46. Indie dev quits game development after $11 ChatGPT clone copies work [URL:https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community] [MOBILE:https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community]
+47. Ask HN: What are your predictions for 2027? [URL:https://news.ycombinator.com/item?id=50977627] [MOBILE:https://news.ycombinator.com/item?id=50977627]
+48. A 17 year old macOS bug [URL:https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug] [MOBILE:https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug]
+49. The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer [URL:https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer] [MOBILE:https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer]
+50. 'An Insane Gamble': Google Researcher Quits, Citing Danger of A.I. Race [URL:https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html] [MOBILE:https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
