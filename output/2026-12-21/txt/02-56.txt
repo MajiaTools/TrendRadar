@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. Goodbye, Anthropic [URL:https://verne.sh/goodbye-anthropic/] [MOBILE:https://verne.sh/goodbye-anthropic/]
+2. Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography [URL:https://danclark.org/blog/anthropic-verified-ai-guardrails] [MOBILE:https://danclark.org/blog/anthropic-verified-ai-guardrails]
+3. I got a live feed of everyone's Gemini chat titles [URL:https://paul.koeck.dev/writeups/gemini-chat-titles] [MOBILE:https://paul.koeck.dev/writeups/gemini-chat-titles]
+4. Japan's smartphone act at one year: app fees fall, 4% switched browser or search [URL:https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens] [MOBILE:https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens]
+5. Mistral 5 Architecture Notes [URL:https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html] [MOBILE:https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html]
+6. Ask HN: What are your predictions for 2027? [URL:https://news.ycombinator.com/item?id=50977627] [MOBILE:https://news.ycombinator.com/item?id=50977627]
+7. Anthropic's developer backlash has officially broken a GitHub record [URL:https://twitter.com/hanoverr56/status/2134663585133412667] [MOBILE:https://twitter.com/hanoverr56/status/2134663585133412667]
+8. Anthropic to block Claude from being used to pretrain new AI models [URL:https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html] [MOBILE:https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html]
+9. EY study: 58% employees say checking the output of AI agents takes more effort [URL:https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned] [MOBILE:https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned]
+10. Mixture-of-Loops Transformer [URL:https://arxiv.org/abs/2611.34923] [MOBILE:https://arxiv.org/abs/2611.34923]
+11. Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll) [URL:https://news.ycombinator.com/item?id=50983558] [MOBILE:https://news.ycombinator.com/item?id=50983558]
+12. The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer [URL:https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer] [MOBILE:https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer]
+13. Hacks went exponential in 2026 – CVEs hit a 32x pace [URL:https://www.petervijeh.com/projects/hacks-and-outages] [MOBILE:https://www.petervijeh.com/projects/hacks-and-outages]
+14. OpenAI halts AI experiment after agents begin pursuing own goals [URL:https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/] [MOBILE:https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/]
+15. A 17 year old macOS bug [URL:https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug] [MOBILE:https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug]
+16. Iskierka – programming language for synthetic data generation [URL:https://github.com/wojfil/iskierka] [MOBILE:https://github.com/wojfil/iskierka]
+17. Show HN: A web browser for going down rabbit holes [URL:https://news.ycombinator.com/item?id=50975131] [MOBILE:https://news.ycombinator.com/item?id=50975131]
+18. Show HN: Which way should your coffee lid hole point? [URL:https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html] [MOBILE:https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html]
+19. I Quit My Job [URL:https://www.lowimpactfruit.com/p/i-quit-my-job] [MOBILE:https://www.lowimpactfruit.com/p/i-quit-my-job]
+20. Pattern Matching for C++29 [URL:https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/] [MOBILE:https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/]
+21. It took me 13 years to build a successor to Excel VBA [URL:https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor] [MOBILE:https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor]
+22. Lode Runner 2099 (now with online vs/coop play) [URL:https://loderunner2099.techpique.com] [MOBILE:https://loderunner2099.techpique.com]
+23. What Cosmic Ray Damage Does to Cameras in Space [URL:https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/] [MOBILE:https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/]
+24. We Still Need to Memorise [URL:https://www.dcaulfield.com/memorisation-chatgpt] [MOBILE:https://www.dcaulfield.com/memorisation-chatgpt]
+25. 3FS: High Performance Distributed Filesystem [URL:https://github.com/deepseek-ai/3fs] [MOBILE:https://github.com/deepseek-ai/3fs]
+26. Block Anthropic traffic from your websites [URL:https://github.com/LEXUGE/robotic] [MOBILE:https://github.com/LEXUGE/robotic]
+27. Luxir: Open-source, Full-text, vector and faceted search with analytics engine [URL:https://luxir.org/] [MOBILE:https://luxir.org/]
+28. 40C3 – Schedule Calendar [URL:https://fahrplan.events.ccc.de/congress/2026/fahrplan/] [MOBILE:https://fahrplan.events.ccc.de/congress/2026/fahrplan/]
+29. Rome: Rise and Fall – A new C64 strategy game [URL:https://windigoproductions.itch.io/rome-rise-and-fall] [MOBILE:https://windigoproductions.itch.io/rome-rise-and-fall]
+30. Show HN: Tiny Camera with Lidar and SLAM for drones and robots [URL:https://mightycamera.com/pro] [MOBILE:https://mightycamera.com/pro]
+31. Flipping 450 pixels with 9 solenoids and precision timing [video] [URL:https://www.youtube.com/watch?v=t78lDbjub_c] [MOBILE:https://www.youtube.com/watch?v=t78lDbjub_c]
+32. Leo I and Univac I: The Race to Build the First Business Computer [URL:https://ieeexplore.ieee.org/document/11835877] [MOBILE:https://ieeexplore.ieee.org/document/11835877]
+33. The reconstructed Simula 1986 standard is now available [URL:https://news.ycombinator.com/item?id=50929628] [MOBILE:https://news.ycombinator.com/item?id=50929628]
+34. Eating blueberries increases blood flow to brain regions linked to cognition [URL:https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html] [MOBILE:https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html]
+35. The free-energy principle: a unified brain theory? (2010) [pdf] [URL:https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf] [MOBILE:https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf]
+36. An Unneccessary Number of Alphas [URL:https://thejpster.org.uk/blog/blog-2026-12-16/] [MOBILE:https://thejpster.org.uk/blog/blog-2026-12-16/]
+37. Cloudflare blocks users who try to avoid being fingerprinted [URL:https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg] [MOBILE:https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg]
+38. Great Stalacpipe Organ [URL:https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ] [MOBILE:https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ]
+39. Valk Lang 0.11 Release [URL:https://valk-lang.dev/blog/valk-0-11] [MOBILE:https://valk-lang.dev/blog/valk-0-11]
+40. TypeScript's new Content Mapper API is a big deal [URL:https://colinhacks.com/essays/typescript-content-mappers] [MOBILE:https://colinhacks.com/essays/typescript-content-mappers]
+41. What if the genie helped us experience beauty in code? [URL:https://newsletter.kentbeck.com/p/human-need-beauty] [MOBILE:https://newsletter.kentbeck.com/p/human-need-beauty]
+42. Battle of Kadesh [URL:https://en.wikipedia.org/wiki/Battle_of_Kadesh] [MOBILE:https://en.wikipedia.org/wiki/Battle_of_Kadesh]
+43. The Chefs Won: Why AI Made Generalists the Winners in Engineering [URL:https://tangenteffect.com/posts/the-chefs-won/] [MOBILE:https://tangenteffect.com/posts/the-chefs-won/]
+44. Ask HN: Future of AI? [URL:https://news.ycombinator.com/item?id=50977135] [MOBILE:https://news.ycombinator.com/item?id=50977135]
+45. Was It Picasso's Work? Is It Yours? [URL:https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours] [MOBILE:https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours]
+46. The next version of Bluetooth will stream video [URL:https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/] [MOBILE:https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/]
+47. The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q [URL:https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture] [MOBILE:https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture]
+48. Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes [URL:https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html] [MOBILE:https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html]
+49. Notes from atop the A.I. summit [URL:https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm] [MOBILE:https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm]
+50. Show HN: Supergif – Rethinking GIF compression 38 years later [URL:https://github.com/jordanful/supergif] [MOBILE:https://github.com/jordanful/supergif]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
