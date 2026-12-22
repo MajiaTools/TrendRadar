@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. "I can't give you that tokenizer" [URL:https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1] [MOBILE:https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1]
+2. Kimi K3.2 Flash [URL:https://www.kimi.ai/blog/kimi-k3-2-flash] [MOBILE:https://www.kimi.ai/blog/kimi-k3-2-flash]
+3. DeepSeek prices may be causing Anthropic to influence government regulations [URL:https://mutable.cc/blog/deepseek-is-crushing-anthropic/] [MOBILE:https://mutable.cc/blog/deepseek-is-crushing-anthropic/]
+4. Sitting Congress members have ties to Anthropic [URL:https://kevinnbass.github.io/anthropic-network-money-congress/] [MOBILE:https://kevinnbass.github.io/anthropic-network-money-congress/]
+5. Opus 5.6 and Sonnet 5.6 [URL:https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6] [MOBILE:https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6]
+6. Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you [URL:https://simonwillison.net/2026/Dec/21/claude-5-6/] [MOBILE:https://simonwillison.net/2026/Dec/21/claude-5-6/]
+7. Upload your agent logs to accelerate open-source LLM research [URL:https://commontraces.org/] [MOBILE:https://commontraces.org/]
+8. Pi Roam [URL:https://pi.dev/roam] [MOBILE:https://pi.dev/roam]
+9. Show HN: Free EU stock prices API thanks to EU reg. MiFID II [URL:https://sparcero.com/apis/eu-uk-exchanges/] [MOBILE:https://sparcero.com/apis/eu-uk-exchanges/]
+10. Apple Container (2025) [URL:https://github.com/apple/container] [MOBILE:https://github.com/apple/container]
+11. Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS [URL:https://mesmer.tools/free-tools/tts-generator] [MOBILE:https://mesmer.tools/free-tools/tts-generator]
+12. Google Antigravity on Android and iOS [URL:https://antigravity.google/blog/antigravity-mobile/] [MOBILE:https://antigravity.google/blog/antigravity-mobile/]
+13. Anthropic and Opus 5.6 safeguards block researching your own family tree [URL:https://news.ycombinator.com/item?id=51000903] [MOBILE:https://news.ycombinator.com/item?id=51000903]
+14. Vending-Bench 3 [URL:https://andonlabs.com/evals/vending-bench-3] [MOBILE:https://andonlabs.com/evals/vending-bench-3]
+15. Opus 5.6 blocks any research in number theory and algebraic geometry [URL:https://twitter.com/littmath/status/2135122318204526837] [MOBILE:https://twitter.com/littmath/status/2135122318204526837]
+16. slean: A faster, drop-in Lean 4 toolchain that just works [URL:https://github.com/vjeux/slean] [MOBILE:https://github.com/vjeux/slean]
+17. OpenAI Voyager [URL:https://openai.com/index/voyager/] [MOBILE:https://openai.com/index/voyager/]
+18. macOS Golden Gate 27.3.1 Released [URL:https://support.apple.com/en-us/150285] [MOBILE:https://support.apple.com/en-us/150285]
+19. 4k malicious agent skills on skills.sh deliver a Windows infostealer [URL:https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/] [MOBILE:https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/]
+20. Nvidia and SpaceXSI Join the Frontier Model Forum [URL:https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/] [MOBILE:https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/]
+21. Git 2.98 [URL:https://blog.github.com/open-source/git/highlights-from-git-2-98/] [MOBILE:https://blog.github.com/open-source/git/highlights-from-git-2-98/]
+22. A cheating scandal at the world stone skimming championship [URL:https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal] [MOBILE:https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal]
+23. IACR Board Statement on AI and the Future of Open Cryptographic Research [URL:https://iacr.org/policy/ai_statement.html] [MOBILE:https://iacr.org/policy/ai_statement.html]
+24. Quanta: Interactive platform for exploring quantum physics, math and science [URL:https://quanta.moonlabs.one/] [MOBILE:https://quanta.moonlabs.one/]
+25. GPT‑Ada helps physicists make progress on decades-old problems [URL:https://openai.com/index/gpt-ada-physics/] [MOBILE:https://openai.com/index/gpt-ada-physics/]
+26. Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals [URL:https://github.com/day50-dev/unrefuse] [MOBILE:https://github.com/day50-dev/unrefuse]
+27. GNM – Google's new open-source 3D digital human head engine [URL:https://google.github.io/GNM/] [MOBILE:https://google.github.io/GNM/]
+28. Brain adapts to robotic 'Third Thumb' almost instantly, study finds [URL:https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds] [MOBILE:https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds]
+29. Lost John le Carré novella featuring George Smiley discovered in Oxford [URL:https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford] [MOBILE:https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford]
+30. Darktable 5.8 [URL:https://www.darktable.org/2026/12/darktable-5.8.0-released/] [MOBILE:https://www.darktable.org/2026/12/darktable-5.8.0-released/]
+31. Detecting the Geminids Meteor Shower with RTL-SDR [URL:https://www.rtl-sdr.com/detecting-the-geminids-meteor-shower-with-an-indoor-dipole-rtl-sdr-and-the-graves-radar/] [MOBILE:https://www.rtl-sdr.com/detecting-the-geminids-meteor-shower-with-an-indoor-dipole-rtl-sdr-and-the-graves-radar/]
+32. Working on Servo and improving the web platform for everyone [URL:https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/] [MOBILE:https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/]
+33. The unreasonable effectiveness of affine transformations [URL:https://liorpachter.wordpress.com/2026/12/21/affine-transformations/] [MOBILE:https://liorpachter.wordpress.com/2026/12/21/affine-transformations/]
+34. A protein-folding expert would like a word with mathematicians [URL:https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/] [MOBILE:https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/]
+35. How it works: time-based garbage collection triggering [URL:https://developer.android.com/blog/posts/time-based-garbage-collection-triggering] [MOBILE:https://developer.android.com/blog/posts/time-based-garbage-collection-triggering]
+36. How the carrier snail carefully dresses itself [URL:https://news.umich.edu/fit-check-how-the-carrier-snail-carefully-dresses-itself/] [MOBILE:https://news.umich.edu/fit-check-how-the-carrier-snail-carefully-dresses-itself/]
+37. Starship Flight 16 [URL:https://www.spacex.com/launches/starship-flight-16] [MOBILE:https://www.spacex.com/launches/starship-flight-16]
+38. Bike Around NYC [URL:https://bikenyc.netlify.app/] [MOBILE:https://bikenyc.netlify.app/]
+39. I am not afraid for the future of mathematics [URL:https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/] [MOBILE:https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/]
+40. Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known [URL:https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months] [MOBILE:https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months]
+41. Japan favoured by AI models when tested on open-ended cultural questions [URL:https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds] [MOBILE:https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds]
+42. Formal Methods Theater [URL:https://buttondown.com/hillelwayne/archive/formal-methods-theater/] [MOBILE:https://buttondown.com/hillelwayne/archive/formal-methods-theater/]
+43. Reference and emulation material about Bull GAMMA 60 second generation computer [URL:https://github.com/NAMIP-Computer-Museum/gamma60] [MOBILE:https://github.com/NAMIP-Computer-Museum/gamma60]
+44. Show HN: I built an HTML tool that decodes HN comment history [URL:https://abixb.github.io/hindsight/] [MOBILE:https://abixb.github.io/hindsight/]
+45. Old Intel Datasheets Are a Mess [URL:https://www.os2museum.com/wp/learn-something-old-every-day-part-xxii-old-intel-datasheets-are-a-mess/] [MOBILE:https://www.os2museum.com/wp/learn-something-old-every-day-part-xxii-old-intel-datasheets-are-a-mess/]
+46. A shallow dive into formal verification [URL:https://vitalik.eth.link/general/2026/05/18/fv.html] [MOBILE:https://vitalik.eth.link/general/2026/05/18/fv.html]
+47. With models later than Claude 5.5, structured outputs might never match schema [URL:https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches] [MOBILE:https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches]
+48. The Secret Pipe Saving Europe's Most Fairytale Lake [URL:https://practical.engineering/blog/2026/12/15/the-secret-pipe-saving-europes-most-fairytale-lake] [MOBILE:https://practical.engineering/blog/2026/12/15/the-secret-pipe-saving-europes-most-fairytale-lake]
+49. A map of almost 40k places in the US that have been renamed [URL:https://www.beautifulpublicdata.com/places-renamed/] [MOBILE:https://www.beautifulpublicdata.com/places-renamed/]
+50. Portugal's largest bank shuts website and app after cyberattack [URL:https://www.cgd.pt/] [MOBILE:https://www.cgd.pt/]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
