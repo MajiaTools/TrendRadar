@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. Linux on Apple Silicon M1-M6 [URL:https://aurorasilicon.org/] [MOBILE:https://aurorasilicon.org/]
+2. Endometriosis: A Cancer-Like Phenomenon [URL:https://www.intechopen.com/chapters/1241764] [MOBILE:https://www.intechopen.com/chapters/1241764]
+3. Claude won't finish an XSS audit on my own website without “Defense Access” [URL:https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27] [MOBILE:https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27]
+4. Bosch launches official heat pump APIs for local and remote access [URL:https://developer.bosch-homecomfortgroup.com/] [MOBILE:https://developer.bosch-homecomfortgroup.com/]
+5. "I can't give you that tokenizer" [URL:https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1] [MOBILE:https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1]
+6. Ask HN: Any way we could have an additional, non-AI frontpage? [URL:https://news.ycombinator.com/item?id=51004044] [MOBILE:https://news.ycombinator.com/item?id=51004044]
+7. DeepSeek prices may be causing Anthropic to influence government regulations [URL:https://mutable.cc/blog/deepseek-is-crushing-anthropic/] [MOBILE:https://mutable.cc/blog/deepseek-is-crushing-anthropic/]
+8. I'm canceling my Anthropic Max subscription [URL:https://news.ycombinator.com/item?id=51002983] [MOBILE:https://news.ycombinator.com/item?id=51002983]
+9. Ask HN: Where did you move to from Claude Code [URL:https://news.ycombinator.com/item?id=51002896] [MOBILE:https://news.ycombinator.com/item?id=51002896]
+10. Kimi K3.2 Flash [URL:https://www.kimi.ai/blog/kimi-k3-2-flash] [MOBILE:https://www.kimi.ai/blog/kimi-k3-2-flash]
+11. Ruby 4.1 Is the Most Memory Efficient Version of Ruby [URL:https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/] [MOBILE:https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/]
+12. OpenWrt 25.12.7 fixes critical vulnerability [URL:https://lwn.net/Articles/1115634/] [MOBILE:https://lwn.net/Articles/1115634/]
+13. Simulated Violin [URL:https://www.virtu.is/p/simulated-violin] [MOBILE:https://www.virtu.is/p/simulated-violin]
+14. Opus 5.6 and Sonnet 5.6 [URL:https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6] [MOBILE:https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6]
+15. Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you [URL:https://simonwillison.net/2026/Dec/21/claude-5-6/] [MOBILE:https://simonwillison.net/2026/Dec/21/claude-5-6/]
+16. Upload your agent logs to accelerate open-source LLM research [URL:https://commontraces.org/] [MOBILE:https://commontraces.org/]
+17. A simple shot shows promise to reverse osteoarthritis within weeks [URL:https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks] [MOBILE:https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks]
+18. The Sword Polisher Who Chooses Not to Finish [URL:https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish] [MOBILE:https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish]
+19. Astra Refuses to Write Code [URL:https://news.ycombinator.com/item?id=51004152] [MOBILE:https://news.ycombinator.com/item?id=51004152]
+20. Anthropic and Opus 5.6 safeguards block researching your own family tree [URL:https://news.ycombinator.com/item?id=51000903] [MOBILE:https://news.ycombinator.com/item?id=51000903]
+21. A Little Gift: Inboxctl [URL:https://xlii.space/eng/little-gift-inboxctl/] [MOBILE:https://xlii.space/eng/little-gift-inboxctl/]
+22. Show HN: Free EU stock prices API thanks to EU reg. MiFID II [URL:https://sparcero.com/apis/eu-uk-exchanges/] [MOBILE:https://sparcero.com/apis/eu-uk-exchanges/]
+23. 26,435 numbers: how small a neural TTS can get [URL:https://ampixa.com/blog/26-435-numbers-how-small-a-neural-voice-can-get/] [MOBILE:https://ampixa.com/blog/26-435-numbers-how-small-a-neural-voice-can-get/]
+24. A Language Model Built by Hand [URL:https://www.vals.ai/research/hand-built-language-model] [MOBILE:https://www.vals.ai/research/hand-built-language-model]
+25. Zotero 11 [URL:https://www.zotero.org/blog/zotero-11/] [MOBILE:https://www.zotero.org/blog/zotero-11/]
+26. Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control [URL:https://apollo.rokas.dev/] [MOBILE:https://apollo.rokas.dev/]
+27. I'm in Love with the Logo [URL:https://hitogata.neocities.org/Logo] [MOBILE:https://hitogata.neocities.org/Logo]
+28. Google Antigravity on Android and iOS [URL:https://antigravity.google/blog/antigravity-mobile/] [MOBILE:https://antigravity.google/blog/antigravity-mobile/]
+29. A map of almost 40k places in the US that have been renamed [URL:https://www.beautifulpublicdata.com/places-renamed/] [MOBILE:https://www.beautifulpublicdata.com/places-renamed/]
+30. Apple Container (2025) [URL:https://github.com/apple/container] [MOBILE:https://github.com/apple/container]
+31. Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS [URL:https://mesmer.tools/free-tools/tts-generator] [MOBILE:https://mesmer.tools/free-tools/tts-generator]
+32. Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals [URL:https://github.com/day50-dev/unrefuse] [MOBILE:https://github.com/day50-dev/unrefuse]
+33. Please Stop Talking to Me with AI [URL:https://www.404media.co/please-stop-talking-to-me-with-ai/] [MOBILE:https://www.404media.co/please-stop-talking-to-me-with-ai/]
+34. Vending-Bench 3 [URL:https://andonlabs.com/evals/vending-bench-3] [MOBILE:https://andonlabs.com/evals/vending-bench-3]
+35. Git 2.98 [URL:https://blog.github.com/open-source/git/highlights-from-git-2-98/] [MOBILE:https://blog.github.com/open-source/git/highlights-from-git-2-98/]
+36. Opus 5.6 blocks any research in number theory and algebraic geometry [URL:https://twitter.com/littmath/status/2135122318204526837] [MOBILE:https://twitter.com/littmath/status/2135122318204526837]
+37. macOS Golden Gate 27.3.1 Released [URL:https://support.apple.com/en-us/150285] [MOBILE:https://support.apple.com/en-us/150285]
+38. Nvidia and SpaceXSI Join the Frontier Model Forum [URL:https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/] [MOBILE:https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/]
+39. Secret Arrests Have Been Rare in the U.S. – Until Now [URL:https://www.themarshallproject.org/2026/12/19/ice-public-police-jail-arrest] [MOBILE:https://www.themarshallproject.org/2026/12/19/ice-public-police-jail-arrest]
+40. How to speed up the Rust compiler in December 2026 [URL:https://nnethercote.github.io/2026/12/22/how-to-speed-up-the-rust-compiler-in-december-2026.html] [MOBILE:https://nnethercote.github.io/2026/12/22/how-to-speed-up-the-rust-compiler-in-december-2026.html]
+41. GNM – Google's new open-source 3D digital human head engine [URL:https://google.github.io/GNM/] [MOBILE:https://google.github.io/GNM/]
+42. Radiance Sweeping – Building Real-Time Global Illumination [URL:https://jason.today/radiance-sweeping-post] [MOBILE:https://jason.today/radiance-sweeping-post]
+43. Pi Roam [URL:https://pi.dev/roam] [MOBILE:https://pi.dev/roam]
+44. Ask HN: Who is still coding and why? [URL:https://news.ycombinator.com/item?id=51005488] [MOBILE:https://news.ycombinator.com/item?id=51005488]
+45. Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly [URL:http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html] [MOBILE:http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html]
+46. Can Vitamin C cure a cold? How a Nobel Prize winner convinced us it could [URL:https://theconversation.com/can-vitamin-c-cure-a-cold-how-a-nobel-prize-winner-convinced-us-it-could-286242] [MOBILE:https://theconversation.com/can-vitamin-c-cure-a-cold-how-a-nobel-prize-winner-convinced-us-it-could-286242]
+47. LLMs Do Lossy Lookups [URL:https://ianbarber.blog/2026/12/21/llms-do-lossy-lookups/] [MOBILE:https://ianbarber.blog/2026/12/21/llms-do-lossy-lookups/]
+48. A cheating scandal at the world stone skimming championship [URL:https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal] [MOBILE:https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal]
+49. Lost John le Carré novella featuring George Smiley discovered in Oxford [URL:https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford] [MOBILE:https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford]
+50. A protein-folding expert would like a word with mathematicians [URL:https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/] [MOBILE:https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
