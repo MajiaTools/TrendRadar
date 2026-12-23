@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. Shellvetica [URL:https://eieio.games/shellvetica/] [MOBILE:https://eieio.games/shellvetica/]
+2. Beating optimized CUDA with ordinary Rust [URL:https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/] [MOBILE:https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/]
+3. Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB [URL:https://github.com/erfanzar/inferrex] [MOBILE:https://github.com/erfanzar/inferrex]
+4. Tell HN: Claude Is Stopping My Everything [URL:https://news.ycombinator.com/item?id=51019938] [MOBILE:https://news.ycombinator.com/item?id=51019938]
+5. Inference Engineering for Decision Models [URL:https://www.baseten.co/blog/inference-engineering-for-decision-models/] [MOBILE:https://www.baseten.co/blog/inference-engineering-for-decision-models/]
+6. Claude 5.6 kills guaranteed JSON outputs and bills you when it fails [URL:https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html] [MOBILE:https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html]
+7. OSS Scanner: Early results and updates [URL:https://www.anthropic.com/research/oss-scanner-dec-2026] [MOBILE:https://www.anthropic.com/research/oss-scanner-dec-2026]
+8. Show HN: Tracking HN sentiment on AI labs and their models [URL:https://www.adriankrebs.ch/hn-lab-sentiment/] [MOBILE:https://www.adriankrebs.ch/hn-lab-sentiment/]
+9. Undocumented Hacker News Features [URL:https://github.com/minimaxir/hacker-news-undocumented] [MOBILE:https://github.com/minimaxir/hacker-news-undocumented]
+10. The UK Web Archive: continuing our work behind the scenes [URL:https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes] [MOBILE:https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes]
+11. Companies Race to Make Their Cochlear Implants Invisible [URL:https://spectrum.ieee.org/fully-implantable-cochlear-implant-device] [MOBILE:https://spectrum.ieee.org/fully-implantable-cochlear-implant-device]
+12. Moonshot Kimi 3.2 Flash [URL:https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart] [MOBILE:https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart]
+13. Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia? [URL:https://news.ycombinator.com/item?id=51020354] [MOBILE:https://news.ycombinator.com/item?id=51020354]
+14. Air Force shoots down probable drone suspected of violating Finnish airspace [URL:https://yle.fi/a/74-20263893] [MOBILE:https://yle.fi/a/74-20263893]
+15. Anthropic doesn't need you forever [URL:https://news.ycombinator.com/item?id=51025030] [MOBILE:https://news.ycombinator.com/item?id=51025030]
+16. The vet who bought a field near Mantua and turned it into a haven for waterbirds [URL:https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/] [MOBILE:https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/]
+17. C Appreciation: Curl [URL:https://aartaka.me/curl.html] [MOBILE:https://aartaka.me/curl.html]
+18. Baldur's Gate II [URL:https://www.filfre.net/2026/12/baldurs-gate-ii/] [MOBILE:https://www.filfre.net/2026/12/baldurs-gate-ii/]
+19. UTM 5 brings snapshots and disposable VMs to Apple Virtualization [URL:https://github.com/utmapp/UTM/releases/tag/v5.0.8] [MOBILE:https://github.com/utmapp/UTM/releases/tag/v5.0.8]
+20. Finding Shakespeare in a Haystack [URL:https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack] [MOBILE:https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack]
+21. Learn You Galois Fields for Great Good [URL:https://xorvoid.com/galois_fields_for_great_good_00.html] [MOBILE:https://xorvoid.com/galois_fields_for_great_good_00.html]
+22. Rust Tokio Mutex vs. Std Mutex [URL:https://pdiffley.dev/blog/rust_tokio_vs_std_mutex] [MOBILE:https://pdiffley.dev/blog/rust_tokio_vs_std_mutex]
+23. Ask HN: What is your experience with DeepSeek harness? [URL:https://news.ycombinator.com/item?id=51021542] [MOBILE:https://news.ycombinator.com/item?id=51021542]
+24. Calgary Compression Challenge [URL:https://mattmahoney.net/dc/calgary.html] [MOBILE:https://mattmahoney.net/dc/calgary.html]
+25. Microsoft's 1.4B Buildings [URL:https://tech.marksblogg.com/ms-buildings-2026-11.html] [MOBILE:https://tech.marksblogg.com/ms-buildings-2026-11.html]
+26. Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js [URL:https://sunfield.dev/alexandria] [MOBILE:https://sunfield.dev/alexandria]
+27. Cloudflare's Responsible AI page stops saying they don't train LLMs on your data [URL:https://news.ycombinator.com/item?id=51016411] [MOBILE:https://news.ycombinator.com/item?id=51016411]
+28. The Langlands Lab [URL:https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/] [MOBILE:https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/]
+29. Using GitHub from IPv6-only hosts [URL:https://bitblueten.de/posts/2026-01-24-github-ipv6/] [MOBILE:https://bitblueten.de/posts/2026-01-24-github-ipv6/]
+30. GLM-5.4 Weights Released [URL:https://huggingface.co/zai-org/GLM-5.4] [MOBILE:https://huggingface.co/zai-org/GLM-5.4]
+31. Starship Caught [URL:https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt] [MOBILE:https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt]
+32. Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2) [URL:https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/] [MOBILE:https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/]
+33. Making sense of Anthropic's crypto dump [URL:https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/] [MOBILE:https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/]
+34. Tell HN: Upvote interesting stories on /newest [URL:https://news.ycombinator.com/item?id=51008888] [MOBILE:https://news.ycombinator.com/item?id=51008888]
+35. How the Clipboard Works (2022) [URL:https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/] [MOBILE:https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/]
+36. Targeted model compression leads to compute multipliers [URL:https://www.doubleai.com/research/compression-and-mechanistic-intervention] [MOBILE:https://www.doubleai.com/research/compression-and-mechanistic-intervention]
+37. Mistral Discovery: Frontier AI in the hands of scientists [URL:https://mistral.ai/news/mistral-discovery/] [MOBILE:https://mistral.ai/news/mistral-discovery/]
+38. What Claude 3D Builds produces [URL:https://compilecad.com/claude-3d-builds] [MOBILE:https://compilecad.com/claude-3d-builds]
+39. Show HN: Cubicles [URL:https://karimmaassen.com/cubicles/] [MOBILE:https://karimmaassen.com/cubicles/]
+40. The Blood programming language [URL:https://github.com/anomalyco/blood] [MOBILE:https://github.com/anomalyco/blood]
+41. WebAssembly components define a canonical ABI for cross-language values [URL:https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md] [MOBILE:https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md]
+42. Building a Flying Whale [URL:https://uzupan.com/projects/flying-whale/] [MOBILE:https://uzupan.com/projects/flying-whale/]
+43. Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth [URL:https://random.earth/] [MOBILE:https://random.earth/]
+44. The Economics of Shitposting [URL:https://artificialconfidence.com/p/the-economics-of-shitposting] [MOBILE:https://artificialconfidence.com/p/the-economics-of-shitposting]
+45. Ask HN: Is the software you encounter in the world getting faster? [URL:https://news.ycombinator.com/item?id=51026150] [MOBILE:https://news.ycombinator.com/item?id=51026150]
+46. A woman who mapped the moon [URL:https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/] [MOBILE:https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/]
+47. Clint Eastwood has died [URL:https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html] [MOBILE:https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html]
+48. Show HN: Ski simulator in the Swiss Alps (real geo data) [URL:https://games.appbrain.com/game/ski] [MOBILE:https://games.appbrain.com/game/ski]
+49. Show HN: A benchmark for Libc string/memory functions [URL:https://github.com/ClickHouse/libcBench] [MOBILE:https://github.com/ClickHouse/libcBench]
+50. The bitter lesson is still upon us [URL:https://plicara.ai/essays/bitter-lesson-still-upon-us/] [MOBILE:https://plicara.ai/essays/bitter-lesson-still-upon-us/]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
