@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. Moonshot Kimi 3.2 Flash [URL:https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart] [MOBILE:https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart]
+2. Tell HN: Claude Is Stopping My Everything [URL:https://news.ycombinator.com/item?id=51019938] [MOBILE:https://news.ycombinator.com/item?id=51019938]
+3. Starship Caught [URL:https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt] [MOBILE:https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt]
+4. Tell HN: Upvote interesting stories on /newest [URL:https://news.ycombinator.com/item?id=51008888] [MOBILE:https://news.ycombinator.com/item?id=51008888]
+5. UTM 5 brings snapshots and disposable VMs to Apple Virtualization [URL:https://github.com/utmapp/UTM/releases/tag/v5.0.8] [MOBILE:https://github.com/utmapp/UTM/releases/tag/v5.0.8]
+6. The PhD System in Mathematics [URL:https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/] [MOBILE:https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/]
+7. Microsoft's 1.4B Buildings [URL:https://tech.marksblogg.com/ms-buildings-2026-11.html] [MOBILE:https://tech.marksblogg.com/ms-buildings-2026-11.html]
+8. Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia? [URL:https://news.ycombinator.com/item?id=51020354] [MOBILE:https://news.ycombinator.com/item?id=51020354]
+9. Baldur's Gate II [URL:https://www.filfre.net/2026/12/baldurs-gate-ii/] [MOBILE:https://www.filfre.net/2026/12/baldurs-gate-ii/]
+10. Using GitHub from IPv6-only hosts [URL:https://bitblueten.de/posts/2026-01-24-github-ipv6/] [MOBILE:https://bitblueten.de/posts/2026-01-24-github-ipv6/]
+11. Verified ZDR [URL:https://openrouter.ai/blog/announcements/verified-zdr/] [MOBILE:https://openrouter.ai/blog/announcements/verified-zdr/]
+12. Cloudflare's Responsible AI page stops saying they don't train LLMs on your data [URL:https://news.ycombinator.com/item?id=51016411] [MOBILE:https://news.ycombinator.com/item?id=51016411]
+13. Mistral launching new Max-Tier: $1.8k in Vibe usage [URL:https://mistral.ai/pricing/] [MOBILE:https://mistral.ai/pricing/]
+14. Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [URL:https://metr.org/blog/2026-12-22-anthropic-control-assessment/] [MOBILE:https://metr.org/blog/2026-12-22-anthropic-control-assessment/]
+15. Google got Gemini back to the frontier [URL:https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/] [MOBILE:https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/]
+16. Targeted model compression leads to compute multipliers [URL:https://www.doubleai.com/research/compression-and-mechanistic-intervention] [MOBILE:https://www.doubleai.com/research/compression-and-mechanistic-intervention]
+17. New York governor vetoes threat to the open web [URL:https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web] [MOBILE:https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web]
+18. Happy Birthday, London Underground [URL:https://plus.maths.org/happy-birthday-london-underground] [MOBILE:https://plus.maths.org/happy-birthday-london-underground]
+19. Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth [URL:https://random.earth/] [MOBILE:https://random.earth/]
+20. The bitter lesson is still upon us [URL:https://plicara.ai/essays/bitter-lesson-still-upon-us/] [MOBILE:https://plicara.ai/essays/bitter-lesson-still-upon-us/]
+21. WebAssembly components define a canonical ABI for cross-language values [URL:https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md] [MOBILE:https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md]
+22. Ask HN: Best book you read in 2026? [URL:https://news.ycombinator.com/item?id=51008021] [MOBILE:https://news.ycombinator.com/item?id=51008021]
+23. Curling Particles – Procedural GPU Patterns [URL:https://catlikecoding.com/godot/procedural-gpu-patterns/12-curling-particles/] [MOBILE:https://catlikecoding.com/godot/procedural-gpu-patterns/12-curling-particles/]
+24. We're probably looking at the end of running “stable versions” [URL:https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore] [MOBILE:https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore]
+25. Clint Eastwood has died [URL:https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html] [MOBILE:https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html]
+26. Mistral Discovery: Frontier AI in the hands of scientists [URL:https://mistral.ai/news/mistral-discovery/] [MOBILE:https://mistral.ai/news/mistral-discovery/]
+27. The Blood programming language [URL:https://github.com/anomalyco/blood] [MOBILE:https://github.com/anomalyco/blood]
+28. A woman who mapped the moon [URL:https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/] [MOBILE:https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/]
+29. Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell [URL:https://github.com/otthe/elda] [MOBILE:https://github.com/otthe/elda]
+30. Tiny Hat Linux – the new distro for old computers [URL:https://github.com/xyproto/tinyhat] [MOBILE:https://github.com/xyproto/tinyhat]
+31. Show HN: Rarewords – How rare is your voacbulary? [URL:https://pzlgames.com/games/rarewords/] [MOBILE:https://pzlgames.com/games/rarewords/]
+32. VioletOS: Smartphone operating system built on the seL4 microkernel [URL:https://tellviolet.com/] [MOBILE:https://tellviolet.com/]
+33. I love you, William Morris [URL:https://www.deadlanguagesociety.com/p/i-love-you-william-morris] [MOBILE:https://www.deadlanguagesociety.com/p/i-love-you-william-morris]
+34. BOOX Picco [URL:https://shop.boox.com/products/picco] [MOBILE:https://shop.boox.com/products/picco]
+35. Finding Shakespeare in a Haystack [URL:https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack] [MOBILE:https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack]
+36. New samples for Microsoft Palladium 23 years too late [URL:https://strangequery.com/jasonw/palladium/] [MOBILE:https://strangequery.com/jasonw/palladium/]
+37. Ask HN: What's an active local forum that you still check from time to time? [URL:https://news.ycombinator.com/item?id=51020527] [MOBILE:https://news.ycombinator.com/item?id=51020527]
+38. Anthropic's Crypto-Notes [URL:https://github.com/anthropics/crypto-notes] [MOBILE:https://github.com/anthropics/crypto-notes]
+39. Next.js now supports Go route handlers [URL:https://nextjs.org/docs/app/api-reference/file-conventions/route-go] [MOBILE:https://nextjs.org/docs/app/api-reference/file-conventions/route-go]
+40. Claude won't finish an XSS audit on my own website without “Defense Access” [URL:https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27] [MOBILE:https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27]
+41. Osaka Castle spent 266 years without a keep [URL:https://jivx.com/castles] [MOBILE:https://jivx.com/castles]
+42. We have Antithesis at home: testing a Raft implementation in Haskell [URL:https://laurentrdc.xyz/posts/antithesis-at-home.html] [MOBILE:https://laurentrdc.xyz/posts/antithesis-at-home.html]
+43. Bike Around NYC [URL:https://bikenyc.netlify.app/] [MOBILE:https://bikenyc.netlify.app/]
+44. Forgejo source repository compromised by disgruntled contributor [URL:https://social.anoxinon.de/@Codeberg/117831508891479730] [MOBILE:https://social.anoxinon.de/@Codeberg/117831508891479730]
+45. Ruby 4.1 is the most memory efficient version of Ruby [URL:https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/] [MOBILE:https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/]
+46. WLBR is born: help us fund GIMP [URL:https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/] [MOBILE:https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/]
+47. Show HN: UMI-101 – Teach a low-cost robot arm new tasks using only a camera [URL:https://github.com/walterjansma/umi-101] [MOBILE:https://github.com/walterjansma/umi-101]
+48. Is the term "Dark Ages" that inaccurate? [URL:https://anceps.ancientlanguage.com/p/is-the-term-dark-ages-really-that-inaccurate] [MOBILE:https://anceps.ancientlanguage.com/p/is-the-term-dark-ages-really-that-inaccurate]
+49. JP Morgan AI Tracker report [pdf] [URL:https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf] [MOBILE:https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf]
+50. A reconstruction of the 1980s "Rekursiv" object-oriented computer, in FPGA [URL:https://github.com/rdaum/rekursiv] [MOBILE:https://github.com/rdaum/rekursiv]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
