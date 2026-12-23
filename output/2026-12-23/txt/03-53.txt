@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. Starship Caught [URL:https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt] [MOBILE:https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt]
+2. Tell HN: Upvote interesting stories on /newest [URL:https://news.ycombinator.com/item?id=51008888] [MOBILE:https://news.ycombinator.com/item?id=51008888]
+3. Mistral Discovery: Frontier AI in the hands of scientists [URL:https://mistral.ai/news/mistral-discovery/] [MOBILE:https://mistral.ai/news/mistral-discovery/]
+4. OpenRouter Introduces "Verified ZDR" [URL:https://openrouter.ai/blog/announcements/verified-zdr/] [MOBILE:https://openrouter.ai/blog/announcements/verified-zdr/]
+5. Cloudflare's Responsible AI page stops saying they don't train LLMs on your data [URL:https://news.ycombinator.com/item?id=51016411] [MOBILE:https://news.ycombinator.com/item?id=51016411]
+6. Mistral launching new Max-Tier: $1.8k in Vibe usage [URL:https://mistral.ai/pricing/] [MOBILE:https://mistral.ai/pricing/]
+7. Clint Eastwood Dead at 96 [URL:https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html] [MOBILE:https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html]
+8. New York governor vetoes threat to the open web [URL:https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web] [MOBILE:https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web]
+9. A woman who mapped the moon [URL:https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/] [MOBILE:https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/]
+10. Tiny Hat Linux – the new distro for old computers [URL:https://github.com/xyproto/tinyhat] [MOBILE:https://github.com/xyproto/tinyhat]
+11. Google got Gemini back to the frontier [URL:https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/] [MOBILE:https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/]
+12. The Blood programming language [URL:https://github.com/anomalyco/blood] [MOBILE:https://github.com/anomalyco/blood]
+13. Linux on Apple Silicon M1-M6 [URL:https://aurorasilicon.org/] [MOBILE:https://aurorasilicon.org/]
+14. VioletOS: Smartphone operating system built on the seL4 microkernel [URL:https://tellviolet.com/] [MOBILE:https://tellviolet.com/]
+15. Ask HN: AI Labs, are there adults in the room? [URL:https://news.ycombinator.com/item?id=51017485] [MOBILE:https://news.ycombinator.com/item?id=51017485]
+16. Ask HN: Best book you read in 2026? [URL:https://news.ycombinator.com/item?id=51008021] [MOBILE:https://news.ycombinator.com/item?id=51008021]
+17. A reconstruction of the 1980s "Rekursiv" object-oriented computer, in FPGA [URL:https://github.com/rdaum/rekursiv] [MOBILE:https://github.com/rdaum/rekursiv]
+18. 2027 will be a pivotal year for Rust [URL:https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/] [MOBILE:https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/]
+19. Endometriosis: A cancer-like phenomenon [URL:https://www.intechopen.com/chapters/1241764] [MOBILE:https://www.intechopen.com/chapters/1241764]
+20. We have Antithesis at home: testing a Raft implementation in Haskell [URL:https://laurentrdc.xyz/posts/antithesis-at-home.html] [MOBILE:https://laurentrdc.xyz/posts/antithesis-at-home.html]
+21. I love you, William Morris [URL:https://www.deadlanguagesociety.com/p/i-love-you-william-morris] [MOBILE:https://www.deadlanguagesociety.com/p/i-love-you-william-morris]
+22. BOOX Picco [URL:https://shop.boox.com/products/picco] [MOBILE:https://shop.boox.com/products/picco]
+23. What made Bell Labs special? (2012) [pdf] [URL:https://sites.stat.columbia.edu/gelman/research/published/bell.pdf] [MOBILE:https://sites.stat.columbia.edu/gelman/research/published/bell.pdf]
+24. Anthropic's Crypto-Notes [URL:https://github.com/anthropics/crypto-notes] [MOBILE:https://github.com/anthropics/crypto-notes]
+25. Bosch launches official heat pump APIs for local and remote access [URL:https://developer.bosch-homecomfortgroup.com/] [MOBILE:https://developer.bosch-homecomfortgroup.com/]
+26. An update on OpenAI's approach to safety cases [URL:https://openai.com/index/openai-safety-cases-update/] [MOBILE:https://openai.com/index/openai-safety-cases-update/]
+27. Forgejo source repository compromised by disgruntled contributor [URL:https://social.anoxinon.de/@Codeberg/117831508891479730] [MOBILE:https://social.anoxinon.de/@Codeberg/117831508891479730]
+28. Melbourne, One Tram Stop at a Time [URL:https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/] [MOBILE:https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/]
+29. My challenge to everyone making TLA+ model checkers [URL:https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/] [MOBILE:https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/]
+30. Bike Around NYC [URL:https://bikenyc.netlify.app/] [MOBILE:https://bikenyc.netlify.app/]
+31. Who Will Command the Robot Armies? (2016) [URL:https://idlewords.com/talks/robot_armies.htm] [MOBILE:https://idlewords.com/talks/robot_armies.htm]
+32. Insectothopter, a tiny robot from the 70s by the CIA [URL:https://www.cia.gov/legacy/museum/artifact/insectothopter/] [MOBILE:https://www.cia.gov/legacy/museum/artifact/insectothopter/]
+33. Curved-space VR rendering using flat-space game engines [URL:https://jcgt.org/published/0015/02/05/] [MOBILE:https://jcgt.org/published/0015/02/05/]
+34. Web images leak private information [URL:https://johnaugust.com/2026/web-images-quietly-leak-private-information] [MOBILE:https://johnaugust.com/2026/web-images-quietly-leak-private-information]
+35. The bank emailed a code to make sure it's you. The AI typed it in [URL:https://recued.github.io/inbox-over-christmas/code.html] [MOBILE:https://recued.github.io/inbox-over-christmas/code.html]
+36. Ruby 4.1 is the most memory efficient version of Ruby [URL:https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/] [MOBILE:https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/]
+37. You probably want to train your own decision model [URL:https://www.gradiated.com/library/train-your-own-decision-model/] [MOBILE:https://www.gradiated.com/library/train-your-own-decision-model/]
+38. Anthropic is speedrunning the "trust" problem [URL:https://news.ycombinator.com/item?id=51010557] [MOBILE:https://news.ycombinator.com/item?id=51010557]
+39. Show HN: DuoInput – share one keyboard and mouse between Mac and Windows [URL:https://github.com/Eginn-33/DuoInput] [MOBILE:https://github.com/Eginn-33/DuoInput]
+40. Claude won't finish an XSS audit on my own website without “Defense Access” [URL:https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27] [MOBILE:https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27]
+41. I do not consent to be governed by AI corporations [URL:https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/] [MOBILE:https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/]
+42. Show HN: Freehands – Minimal harness unleashes frontier models via code modes [URL:https://github.com/zachgrayio/freehands] [MOBILE:https://github.com/zachgrayio/freehands]
+43. Making AI represent knowledge more accurately using less space [URL:https://arxiv.org/abs/2612.32595] [MOBILE:https://arxiv.org/abs/2612.32595]
+44. The bitter lesson is still upon us [URL:https://plicara.ai/essays/bitter-lesson-still-upon-us/] [MOBILE:https://plicara.ai/essays/bitter-lesson-still-upon-us/]
+45. Show HN: Kitbash-UI, UI component library for your software dev factories [URL:https://github.com/plattegruber/kitbash-ui] [MOBILE:https://github.com/plattegruber/kitbash-ui]
+46. Post-Millennium Problems [URL:https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/] [MOBILE:https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/]
+47. Ask HN: Where did you move to from Claude Code [URL:https://news.ycombinator.com/item?id=51002896] [MOBILE:https://news.ycombinator.com/item?id=51002896]
+48. 60% of SSH servers support post-quantum encryption, but not host keys [URL:https://ipinfo.io/blog/post-quantum-ssh-adoption-2026] [MOBILE:https://ipinfo.io/blog/post-quantum-ssh-adoption-2026]
+49. OpenWrt 25.12.7 fixes critical vulnerability [URL:https://lwn.net/Articles/1115634/] [MOBILE:https://lwn.net/Articles/1115634/]
+50. How long until CS professors start quitting? [URL:https://news.ycombinator.com/item?id=51017363] [MOBILE:https://news.ycombinator.com/item?id=51017363]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
