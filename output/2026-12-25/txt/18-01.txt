@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. Found a backdoor on my NixOS laptop [URL:https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793] [MOBILE:https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793]
+2. Inference Cooperative is AI under users' control [URL:https://docs.inference.coop/] [MOBILE:https://docs.inference.coop/]
+3. The Grug Brained Developer (2022) [URL:https://grugbrain.dev/] [MOBILE:https://grugbrain.dev/]
+4. Ask HN: Does Anthropic use opted-out Claude traces to build RL environments? [URL:https://news.ycombinator.com/item?id=51050528] [MOBILE:https://news.ycombinator.com/item?id=51050528]
+5. KFC Japan breach exposes up to 17.45M app accounts [URL:https://japan.kfc.co.jp/news_release/8208] [MOBILE:https://japan.kfc.co.jp/news_release/8208]
+6. Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview [URL:https://github.com/ErikHellman/kiri/] [MOBILE:https://github.com/ErikHellman/kiri/]
+7. France suspends online fine payments after ANSSI confirms compromise [URL:https://hol.org/blog/france-antai-amendes-fine-payment-suspended] [MOBILE:https://hol.org/blog/france-antai-amendes-fine-payment-suspended]
+8. Opus disagreed with my decisions changed my project and lied about it [URL:https://twitter.com/ky__zo/status/2136193907243286847] [MOBILE:https://twitter.com/ky__zo/status/2136193907243286847]
+9. Christmas HN Edition? [URL:https://news.ycombinator.com/item?id=51050983] [MOBILE:https://news.ycombinator.com/item?id=51050983]
+10. What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4 [URL:https://codewithrails.com/blog/ruby-4-1-whats-new/] [MOBILE:https://codewithrails.com/blog/ruby-4-1-whats-new/]
+11. Ladybird 2026.52.0 (alpha); password manager improvements, among others [URL:https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0] [MOBILE:https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0]
+12. Coinbase Hack – $80M+ Stolen [URL:https://crypto.news/coinbase-confirms-corporate-funds-theft/] [MOBILE:https://crypto.news/coinbase-confirms-corporate-funds-theft/]
+13. Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP [URL:https://microsprite.com/] [MOBILE:https://microsprite.com/]
+14. Ask HN: Cyberattacks and data breaches – what do you do? [URL:https://news.ycombinator.com/item?id=51050386] [MOBILE:https://news.ycombinator.com/item?id=51050386]
+15. Tell HN: Bitbucket deleted my years old repositories without warning [URL:https://news.ycombinator.com/item?id=51048950] [MOBILE:https://news.ycombinator.com/item?id=51048950]
+16. Opus had silently removed full protein sequences from our mutation SFT data [URL:https://twitter.com/wufang40615703/status/2136311263143874671] [MOBILE:https://twitter.com/wufang40615703/status/2136311263143874671]
+17. Show HN: Rejigged - New Designs from Technic sets you already own [URL:https://rejigged.app/] [MOBILE:https://rejigged.app/]
+18. Backdoor in upstream anacron since Dec 2025 [URL:https://www.openwall.com/lists/oss-security/2026/12/24/12] [MOBILE:https://www.openwall.com/lists/oss-security/2026/12/24/12]
+19. Show HN: Swift Native – iOS and Android apps in Swift with hot reload [URL:https://github.com/cl3m/swift-native] [MOBILE:https://github.com/cl3m/swift-native]
+20. The Grug Brained AI-Developer: An LLM Appendix (2025) [URL:https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a] [MOBILE:https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a]
+21. What's New in Ruby 4.1 [URL:https://nithinbekal.com/posts/ruby-4-1/] [MOBILE:https://nithinbekal.com/posts/ruby-4-1/]
+22. Open-source AI backers are organizing for a Washington fight [URL:https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight] [MOBILE:https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight]
+23. Anacron was backdoored, what now [URL:https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/] [MOBILE:https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/]
+24. A full 0-click AirDrop chain from a TLS bug [URL:https://calif.io/research/airdrop] [MOBILE:https://calif.io/research/airdrop]
+25. Series of failures caused measles epidemic, killed more than 1400 in Bangladesh [URL:https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh] [MOBILE:https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh]
+26. How Perplexity made sessions faster [URL:https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster] [MOBILE:https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster]
+27. An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs [URL:https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/] [MOBILE:https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/]
+28. CollectWise (YC F24) Is Hiring [URL:https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure] [MOBILE:https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure]
+29. Shellvetica [URL:https://eieio.games/shellvetica/] [MOBILE:https://eieio.games/shellvetica/]
+30. Zerotier Data Security Incident [URL:https://status.zerotier.com/posts/details/PEAUZTB] [MOBILE:https://status.zerotier.com/posts/details/PEAUZTB]
+31. Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE [URL:https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/] [MOBILE:https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/]
+32. AI Is an Anti-Tool [URL:https://jairajdevadiga.com/ai-is-an-anti-tool/] [MOBILE:https://jairajdevadiga.com/ai-is-an-anti-tool/]
+33. Getting Started with Open Models [URL:https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0] [MOBILE:https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0]
+34. Cohere and AlephAlpha Merged [URL:https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination] [MOBILE:https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination]
+35. Evenlab, a new color space [URL:https://meetevenlab.vercel.app/] [MOBILE:https://meetevenlab.vercel.app/]
+36. Strong. Kind. Free. A minimalist framework for a good life [URL:https://strongkindfree.com/] [MOBILE:https://strongkindfree.com/]
+37. The hard problem of consciousness doesn't correlate with anything [URL:https://www.astralcodexten.com/p/the-hard-problem-of-consciousness] [MOBILE:https://www.astralcodexten.com/p/the-hard-problem-of-consciousness]
+38. C-Portify: USB-B to USB-C conversion kit [URL:https://github.com/1c3d1v3r/C-Portify] [MOBILE:https://github.com/1c3d1v3r/C-Portify]
+39. Mistral Vibe harness update significantly boosts Mistral 5 benchmark scores [URL:https://twitter.com/MistralAI/status/2136113685974421903] [MOBILE:https://twitter.com/MistralAI/status/2136113685974421903]
+40. The IBM mainframe: How it runs and why it survives (2023) [URL:https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/] [MOBILE:https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/]
+41. The CIA Station in Mexico: The Last JFK Assassination Records Secrets [URL:https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records] [MOBILE:https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records]
+42. For decades, he unclogged Mexico City's sewers. No one wants to replace him [URL:https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html] [MOBILE:https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html]
+43. Trying Nuance Audio's Glasses [URL:https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html] [MOBILE:https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html]
+44. Show HN: Say Sans – see how English sounds [URL:https://adam.am/saysans/] [MOBILE:https://adam.am/saysans/]
+45. I built a live commentator for my kids' table hockey game [URL:https://simedw.com/2026/12/23/tinyrink-ice-hockey/] [MOBILE:https://simedw.com/2026/12/23/tinyrink-ice-hockey/]
+46. Tell HN: Merry Christmas [URL:https://news.ycombinator.com/item?id=51039205] [MOBILE:https://news.ycombinator.com/item?id=51039205]
+47. Show HN: APrompt – 500 free AI photo prompts for Gemini and ChatGPT [URL:https://aprompt.org/] [MOBILE:https://aprompt.org/]
+48. After self-hosting my email for 23 years I have thrown in the towel (2022) [URL:https://cfenollosa.com/blog/after-self-hosting-my-email-for-twenty-three-years-i-have-thrown-in-the-towel-the-oligopoly-has-won.html] [MOBILE:https://cfenollosa.com/blog/after-self-hosting-my-email-for-twenty-three-years-i-have-thrown-in-the-towel-the-oligopoly-has-won.html]
+49. Dutch court orders Meta to halt sales of smart glasses in the Netherlands [URL:https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/] [MOBILE:https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/]
+50. I spent three months investigating Pangram's false positives [URL:https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/] [MOBILE:https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
