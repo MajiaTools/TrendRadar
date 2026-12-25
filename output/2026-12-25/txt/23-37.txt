@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. Freenet 1.0 [URL:https://freenet.org/about/news/freenet-1-0/] [MOBILE:https://freenet.org/about/news/freenet-1-0/]
+2. 150 Years of the Telephone [URL:https://spectrum.ieee.org/ieee-150-years-telephone] [MOBILE:https://spectrum.ieee.org/ieee-150-years-telephone]
+3. Astronauts conduct Christmas Eve spacewalk to repair ISS [URL:https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/] [MOBILE:https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/]
+4. I Built a Ruby Compiler [URL:https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/] [MOBILE:https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/]
+5. Inference Cooperative [URL:https://docs.inference.coop/] [MOBILE:https://docs.inference.coop/]
+6. Ask HN: What fiction books have you been reading in 2026? [URL:https://news.ycombinator.com/item?id=51053147] [MOBILE:https://news.ycombinator.com/item?id=51053147]
+7. Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows [URL:https://github.com/daedlock/hyperbox] [MOBILE:https://github.com/daedlock/hyperbox]
+8. World's largest telescope dome perform its first half-turn [URL:https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912] [MOBILE:https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912]
+9. End of an Era [URL:https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era] [MOBILE:https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era]
+10. Post-Millennium Problem 1 [URL:https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/] [MOBILE:https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/]
+11. The Teletext Museum [URL:https://teletext.mb21.co.uk/] [MOBILE:https://teletext.mb21.co.uk/]
+12. The Grug Brained Developer (2022) [URL:https://grugbrain.dev/] [MOBILE:https://grugbrain.dev/]
+13. Recreation of the EIM-1 wedding alignment incident [URL:https://heartofthelake.art/] [MOBILE:https://heartofthelake.art/]
+14. Show HN: Rogue – Edit open-weight language models without using a refusal vector [URL:https://github.com/italianconcerto/roguelm] [MOBILE:https://github.com/italianconcerto/roguelm]
+15. A proposal for a new KDE design system [URL:https://thelibre.news/a-proposal-for-a-new-kde-styling-system/] [MOBILE:https://thelibre.news/a-proposal-for-a-new-kde-styling-system/]
+16. Challenging projects every programmer should try (2019) [URL:https://austinhenley.com/blog/challengingprojects.html] [MOBILE:https://austinhenley.com/blog/challengingprojects.html]
+17. Found a backdoor on my NixOS laptop [URL:https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793] [MOBILE:https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793]
+18. Ask HN: Does Anthropic use opted-out Claude traces to build RL environments? [URL:https://news.ycombinator.com/item?id=51050528] [MOBILE:https://news.ycombinator.com/item?id=51050528]
+19. Hy4.1 Flash [URL:https://github.com/Tencent-Hunyuan/Hy4.1-flash] [MOBILE:https://github.com/Tencent-Hunyuan/Hy4.1-flash]
+20. Why does England have green belts? [URL:https://worksinprogress.co/issue/why-does-england-have-green-belts/] [MOBILE:https://worksinprogress.co/issue/why-does-england-have-green-belts/]
+21. Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails [URL:https://twitter.com/_sholtodouglas/status/2136543791209455758] [MOBILE:https://twitter.com/_sholtodouglas/status/2136543791209455758]
+22. Show HN: Rejigged - New Designs from Technic sets you already own [URL:https://rejigged.app/] [MOBILE:https://rejigged.app/]
+23. Leonard Bernstein – What is a Melody? [video] [URL:https://www.youtube.com/watch?v=rytQgMhjh5I] [MOBILE:https://www.youtube.com/watch?v=rytQgMhjh5I]
+24. C-Portify: USB-B to USB-C conversion kit [URL:https://github.com/1c3d1v3r/C-Portify] [MOBILE:https://github.com/1c3d1v3r/C-Portify]
+25. How Google builds a data center supply chain AI platform with ADK and MCP [URL:https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/] [MOBILE:https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/]
+26. What makes a quantum programming language? [URL:https://abhamra.com/blog/what-makes-a-quantum-pl/] [MOBILE:https://abhamra.com/blog/what-makes-a-quantum-pl/]
+27. Jev 1.16 [URL:https://typesafe.ai/blog/jev-1-16] [MOBILE:https://typesafe.ai/blog/jev-1-16]
+28. /visualize (open-source skill to visualize anything) [URL:https://aaryan1524.github.io/Visualize/] [MOBILE:https://aaryan1524.github.io/Visualize/]
+29. A V.92 software modem that connects to real modems, plus the BBS [URL:https://github.com/D-Modem] [MOBILE:https://github.com/D-Modem]
+30. Show HN: Zr – Ruby compiler written in Ruby [URL:https://github.com/ryanseys/zr] [MOBILE:https://github.com/ryanseys/zr]
+31. Ladybird 2026.52.0 (alpha); password manager improvements, among others [URL:https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0] [MOBILE:https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0]
+32. Ask HN: Christmas HN Edition? [URL:https://news.ycombinator.com/item?id=51050983] [MOBILE:https://news.ycombinator.com/item?id=51050983]
+33. A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker [URL:https://progklub.si/news/programmable-christmas-tree/] [MOBILE:https://progklub.si/news/programmable-christmas-tree/]
+34. Open-source AI backers are organizing for a Washington fight [URL:https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight] [MOBILE:https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight]
+35. Ask HN: Cyberattacks and data breaches – what do you do? [URL:https://news.ycombinator.com/item?id=51050386] [MOBILE:https://news.ycombinator.com/item?id=51050386]
+36. Coinbase Hack – $80M+ Stolen [URL:https://crypto.news/coinbase-confirms-corporate-funds-theft/] [MOBILE:https://crypto.news/coinbase-confirms-corporate-funds-theft/]
+37. CollectWise (YC F24) Is Hiring [URL:https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure] [MOBILE:https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure]
+38. Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview [URL:https://github.com/ErikHellman/kiri/] [MOBILE:https://github.com/ErikHellman/kiri/]
+39. Anacron was backdoored, what now [URL:https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/] [MOBILE:https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/]
+40. KFC Japan breach exposes up to 17.45M app accounts [URL:https://japan.kfc.co.jp/news_release/8208] [MOBILE:https://japan.kfc.co.jp/news_release/8208]
+41. LiveWhere: What is it like to live there? [URL:https://livewhere.ilias.in/] [MOBILE:https://livewhere.ilias.in/]
+42. Shellvetica [URL:https://eieio.games/shellvetica/] [MOBILE:https://eieio.games/shellvetica/]
+43. France suspends online fine payments after ANSSI confirms compromise [URL:https://hol.org/blog/france-antai-amendes-fine-payment-suspended] [MOBILE:https://hol.org/blog/france-antai-amendes-fine-payment-suspended]
+44. Getting Started with Open Models [URL:https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0] [MOBILE:https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0]
+45. Zerotier Data Security Incident [URL:https://status.zerotier.com/posts/details/PEAUZTB] [MOBILE:https://status.zerotier.com/posts/details/PEAUZTB]
+46. Show HN: "Full Weights" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel [URL:https://github.com/cr0sh/leo-public] [MOBILE:https://github.com/cr0sh/leo-public]
+47. Chronos – Can you tell when a video was recorded from the hum in the room? [URL:https://www.tomdco.com/projects/chronos] [MOBILE:https://www.tomdco.com/projects/chronos]
+48. Opus disagreed with my decisions changed my project and lied about it [URL:https://twitter.com/ky__zo/status/2136193907243286847] [MOBILE:https://twitter.com/ky__zo/status/2136193907243286847]
+49. Show HN: Open-source Pixel Art games harness [URL:https://pixelart.studio/] [MOBILE:https://pixelart.studio/]
+50. Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP [URL:https://microsprite.com/] [MOBILE:https://microsprite.com/]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
