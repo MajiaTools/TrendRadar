@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. Freenet 1.0 [URL:https://freenet.org/about/news/freenet-1-0/] [MOBILE:https://freenet.org/about/news/freenet-1-0/]
+2. Happy Eyeballs v3 in Firefox [URL:https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00] [MOBILE:https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00]
+3. Abandonment of safe medical advice by LLMs under patient resistance [URL:https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F] [MOBILE:https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F]
+4. Ask HN: What fiction books have you been reading in 2026? [URL:https://news.ycombinator.com/item?id=51053147] [MOBILE:https://news.ycombinator.com/item?id=51053147]
+5. End of an Era [URL:https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era] [MOBILE:https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era]
+6. Thin NbP wires outperform copper in computer chips [URL:https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/] [MOBILE:https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/]
+7. Inference Cooperative [URL:https://docs.inference.coop/] [MOBILE:https://docs.inference.coop/]
+8. Astronauts conduct Christmas Eve spacewalk to repair ISS [URL:https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/] [MOBILE:https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/]
+9. A proposal for a new KDE design system [URL:https://thelibre.news/a-proposal-for-a-new-kde-styling-system/] [MOBILE:https://thelibre.news/a-proposal-for-a-new-kde-styling-system/]
+10. The Grug Brained Developer (2022) [URL:https://grugbrain.dev/] [MOBILE:https://grugbrain.dev/]
+11. Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows [URL:https://github.com/daedlock/hyperbox] [MOBILE:https://github.com/daedlock/hyperbox]
+12. 150 Years of the Telephone [URL:https://spectrum.ieee.org/ieee-150-years-telephone] [MOBILE:https://spectrum.ieee.org/ieee-150-years-telephone]
+13. In-browser STM32 bare metal Arduino-like IDE [URL:https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/] [MOBILE:https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/]
+14. I Built a Ruby Compiler [URL:https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/] [MOBILE:https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/]
+15. World's largest telescope dome perform its first half-turn [URL:https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912] [MOBILE:https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912]
+16. C-Portify: USB-B to USB-C conversion kit [URL:https://github.com/1c3d1v3r/C-Portify] [MOBILE:https://github.com/1c3d1v3r/C-Portify]
+17. Bookworm is a 3D PDF reader [URL:https://github.com/resarytrew/bookworm] [MOBILE:https://github.com/resarytrew/bookworm]
+18. Leonard Bernstein – What is a Melody? [video] [URL:https://www.youtube.com/watch?v=rytQgMhjh5I] [MOBILE:https://www.youtube.com/watch?v=rytQgMhjh5I]
+19. Challenging projects every programmer should try (2019) [URL:https://austinhenley.com/blog/challengingprojects.html] [MOBILE:https://austinhenley.com/blog/challengingprojects.html]
+20. Post-Millennium Problem 1 [URL:https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/] [MOBILE:https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/]
+21. Ask HN: Does Anthropic use opted-out Claude traces to build RL environments? [URL:https://news.ycombinator.com/item?id=51050528] [MOBILE:https://news.ycombinator.com/item?id=51050528]
+22. SonicBoom-v0.2.0, Vulkan and compacted SBoM [URL:https://hardenedvault.com/articles/sonicboom-v0-2-0] [MOBILE:https://hardenedvault.com/articles/sonicboom-v0-2-0]
+23. Open-source AI backers are organizing for a Washington fight [URL:https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight] [MOBILE:https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight]
+24. The Teletext Museum [URL:https://teletext.mb21.co.uk/] [MOBILE:https://teletext.mb21.co.uk/]
+25. Evil Attractor States in LLMs [URL:https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms] [MOBILE:https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms]
+26. Shellvetica [URL:https://eieio.games/shellvetica/] [MOBILE:https://eieio.games/shellvetica/]
+27. Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails [URL:https://twitter.com/_sholtodouglas/status/2136543791209455758] [MOBILE:https://twitter.com/_sholtodouglas/status/2136543791209455758]
+28. A V.92 software modem that connects to real modems, plus the BBS [URL:https://github.com/D-Modem] [MOBILE:https://github.com/D-Modem]
+29. Found a backdoor on my NixOS laptop [URL:https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793] [MOBILE:https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793]
+30. Ladybird 2026.52.0 (alpha); password manager improvements, among others [URL:https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0] [MOBILE:https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0]
+31. How Google builds a data center supply chain AI platform with ADK and MCP [URL:https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/] [MOBILE:https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/]
+32. Dartea and teagent: an Elm compiler and a sandboxed Elm interpreter in OCaml [URL:https://discuss.ocaml.org/t/ann-dartea-and-teagent-an-elm-compiler-and-a-sandboxed-elm-interpreter-in-ocaml/19061] [MOBILE:https://discuss.ocaml.org/t/ann-dartea-and-teagent-an-elm-compiler-and-a-sandboxed-elm-interpreter-in-ocaml/19061]
+33. Anacron was backdoored, what now [URL:https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/] [MOBILE:https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/]
+34. Hy4.1 Flash [URL:https://github.com/Tencent-Hunyuan/Hy4.1-flash] [MOBILE:https://github.com/Tencent-Hunyuan/Hy4.1-flash]
+35. 860k Travellers' Data, Passport Details Exposed: South Korea's Customs System [URL:https://www.ibtimes.sg/860000-travellers-data-passport-details-exposed-ai-powered-hack-breaches-south-koreas-customs-98079] [MOBILE:https://www.ibtimes.sg/860000-travellers-data-passport-details-exposed-ai-powered-hack-breaches-south-koreas-customs-98079]
+36. Show HN: Rogue – Edit open-weight language models without using a refusal vector [URL:https://github.com/italianconcerto/roguelm] [MOBILE:https://github.com/italianconcerto/roguelm]
+37. Dolphin Progress Release 2612 [URL:https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/] [MOBILE:https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/]
+38. FreeBSD 15.2-Release Announcement [URL:https://www.freebsd.org/releases/15.2R/announce/] [MOBILE:https://www.freebsd.org/releases/15.2R/announce/]
+39. Hardening Neural Networks for Space [URL:https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/] [MOBILE:https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/]
+40. Show HN: Rejigged - New Designs from Technic sets you already own [URL:https://rejigged.app/] [MOBILE:https://rejigged.app/]
+41. The Coming Technological Singularity, Vernor Vinge (1993) [URL:https://mindstalk.net/vinge/vinge-sing.html] [MOBILE:https://mindstalk.net/vinge/vinge-sing.html]
+42. OpenPOL: An open project to build an AI that belongs to everyone [URL:https://github.com/openpol-world/openpol] [MOBILE:https://github.com/openpol-world/openpol]
+43. What makes a quantum programming language? [URL:https://abhamra.com/blog/what-makes-a-quantum-pl/] [MOBILE:https://abhamra.com/blog/what-makes-a-quantum-pl/]
+44. FTLC is a _fast_ C and C++ compiler [URL:https://github.com/rysana-os/ftlc] [MOBILE:https://github.com/rysana-os/ftlc]
+45. Ask HN: Christmas HN Edition? [URL:https://news.ycombinator.com/item?id=51050983] [MOBILE:https://news.ycombinator.com/item?id=51050983]
+46. KFC Japan breach exposes up to 17.45M app accounts [URL:https://japan.kfc.co.jp/news_release/8208] [MOBILE:https://japan.kfc.co.jp/news_release/8208]
+47. Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux [URL:https://github.com/frizzoot/Scuro] [MOBILE:https://github.com/frizzoot/Scuro]
+48. Zerotier Data Security Incident [URL:https://status.zerotier.com/posts/details/PEAUZTB] [MOBILE:https://status.zerotier.com/posts/details/PEAUZTB]
+49. CollectWise (YC F24) Is Hiring [URL:https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure] [MOBILE:https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure]
+50. A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker [URL:https://progklub.si/news/programmable-christmas-tree/] [MOBILE:https://progklub.si/news/programmable-christmas-tree/]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
