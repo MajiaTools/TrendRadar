@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. Pulling Up the Ladder, Locking Down the Future [URL:https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/] [MOBILE:https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/]
+2. JSON Huang: an algorithm for parsing JSON on GPUs [URL:http://chunkofcoal.com/posts/gpu-json/] [MOBILE:http://chunkofcoal.com/posts/gpu-json/]
+3. Everything I know about arithmetic tensor geometry [URL:http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html] [MOBILE:http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html]
+4. New Collision Attacks on SHA-512 [URL:https://eprint.iacr.org/2026/3595] [MOBILE:https://eprint.iacr.org/2026/3595]
+5. Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023 [URL:https://epoch.ai/data-insights/nvidia-euv-capacity-share] [MOBILE:https://epoch.ai/data-insights/nvidia-euv-capacity-share]
+6. Model_Citizens: 40th Chaos Communication Congress [URL:https://events.ccc.de/congress/2026/infos/startpage.html] [MOBILE:https://events.ccc.de/congress/2026/infos/startpage.html]
+7. Tinyapps.org: catalog of <1.44MB software for Windows and Mac [URL:https://tinyapps.org/] [MOBILE:https://tinyapps.org/]
+8. US AI Compute to More Than Quintuple by 2028 [URL:https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028] [MOBILE:https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028]
+9. Everything Wrong With Anubis('s default configuration) [URL:https://hackerdude.tech/vault/Anubis/] [MOBILE:https://hackerdude.tech/vault/Anubis/]
+10. Asahi Linux Progress Linux 7.4 [URL:https://asahilinux.org/2026/12/progress-report-7-4/] [MOBILE:https://asahilinux.org/2026/12/progress-report-7-4/]
+11. New stool test detects 90% of colorectal cancer cases [URL:https://www.sciencedaily.com/releases/2026/12/261220230524.htm] [MOBILE:https://www.sciencedaily.com/releases/2026/12/261220230524.htm]
+12. Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual [URL:https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/] [MOBILE:https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/]
+13. AI debt insurance cost surges to record level [URL:https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de] [MOBILE:https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de]
+14. Jucheware: The Everyday Software of North Korean IT Workers [video] [URL:https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers] [MOBILE:https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers]
+15. Anthropic engineer argues Claude should have conditional lethal authority [URL:https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20] [MOBILE:https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20]
+16. Frequency Modulation Synthesis [URL:https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/] [MOBILE:https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/]
+17. I spent 4 days trying to fake a human mouse [URL:https://sylvestre.dev/blog/human-mouse-movement] [MOBILE:https://sylvestre.dev/blog/human-mouse-movement]
+18. Predictive store forwarding on Zen 3 [URL:https://hexrat.cc/pages/blog/2026_12_23] [MOBILE:https://hexrat.cc/pages/blog/2026_12_23]
+19. Tailremote, a WebRTC desktop streaming that fits on a floppy [URL:https://github.com/LewisOrton/tailremote] [MOBILE:https://github.com/LewisOrton/tailremote]
+20. Filling arbitrary shapes with non-overlapping procedural floral patterns [URL:https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/] [MOBILE:https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/]
+21. He was one of the world’s most wanted men, so he bought a west African country [URL:https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country] [MOBILE:https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country]
+22. Dav1d 1.6.0 Concorde [URL:https://jbkempf.com/blog/2026/dav1d-1.6.0/] [MOBILE:https://jbkempf.com/blog/2026/dav1d-1.6.0/]
+23. Ask HN: What is your favorite deep, elegant, or beautiful explanation? [URL:https://news.ycombinator.com/item?id=51073273] [MOBILE:https://news.ycombinator.com/item?id=51073273]
+24. The anime girl blocking bots from websites [URL:https://www.keyspace.blog/p/the-anime-girl-protecting-websites] [MOBILE:https://www.keyspace.blog/p/the-anime-girl-protecting-websites]
+25. Windows 3.1 source code leaked [URL:https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/] [MOBILE:https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/]
+26. My framework for AI-free game dev [URL:https://www.joelotter.com/posts/2026/12/ai-free-dev/] [MOBILE:https://www.joelotter.com/posts/2026/12/ai-free-dev/]
+27. "I Built a Camera Lens That Works Like the Human Eye" [video] [URL:https://www.youtube.com/watch?v=C0heNYbhG3s] [MOBILE:https://www.youtube.com/watch?v=C0heNYbhG3s]
+28. Meta-review identifies what works and what doesn't, to reduce crime and violence [URL:https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and] [MOBILE:https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and]
+29. Chinese Puzzle Ball [URL:https://en.wikipedia.org/wiki/Chinese_puzzle_ball] [MOBILE:https://en.wikipedia.org/wiki/Chinese_puzzle_ball]
+30. Japan's word of the year is 'gyurareru', a term for losing your job to AI [URL:https://www.nippon.com/en/articles/-/58275] [MOBILE:https://www.nippon.com/en/articles/-/58275]
+31. The Vindication of Ernst Mach? [URL:https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us] [MOBILE:https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us]
+32. You Can't Force People to Fix Things: An Interview with Colin Percival [URL:https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/] [MOBILE:https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/]
+33. Dither is a programming language for creative coding [URL:https://dither-lang.netlify.app/] [MOBILE:https://dither-lang.netlify.app/]
+34. Intel GPU D270: Software Ready for Evolving AI Models [URL:https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html] [MOBILE:https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html]
+35. How Does the P-85 EPiano2 Bark? [URL:https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark] [MOBILE:https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark]
+36. Dedicated Cryptanalysis Safeguards for Gemini [URL:https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/] [MOBILE:https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/]
+37. Full Birch and Swinnerton-Dyer Conjecture [URL:https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026] [MOBILE:https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026]
+38. Frontier AI arrives in laptop-sized open models approximately 11 months later [URL:https://epoch.ai/data-insights/laptop-open-models-eci-gap] [MOBILE:https://epoch.ai/data-insights/laptop-open-models-eci-gap]
+39. UK Pirate Radio – Archive of British pirate radio stations [URL:https://ukpirateradio.co.uk/] [MOBILE:https://ukpirateradio.co.uk/]
+40. Serbia elected a professor with PhD in Chemistry for president [URL:https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest] [MOBILE:https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest]
+41. Unraveling the Iridescence of Bird Feathers [URL:https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/] [MOBILE:https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/]
+42. Verified optimization for Doppio, a Lean proof checker [URL:https://leanprover.github.io/doppio/] [MOBILE:https://leanprover.github.io/doppio/]
+43. Revisiting Windows NT circa April 1991 [URL:https://www.pcjs.org/blog/2026/12/21/] [MOBILE:https://www.pcjs.org/blog/2026/12/21/]
+44. Neural nets, fluids and splats on a 1988 console [video] [URL:https://twitter.com/gandamu_ml/status/2136341459129565560] [MOBILE:https://twitter.com/gandamu_ml/status/2136341459129565560]
+45. State of Obsidian 2026 [URL:https://obsidian.md/2026/] [MOBILE:https://obsidian.md/2026/]
+46. Google DeepMind: From AGI to ASI [URL:https://arxiv.org/abs/2606.12683] [MOBILE:https://arxiv.org/abs/2606.12683]
+47. Is buffer overflow detection already clean in Qwen3-32B? [URL:https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b] [MOBILE:https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b]
+48. WorldFlow – Large-scale Text-to-Video Generation in Representation Space [URL:https://tianxingwu.github.io/pages/WorldFlow/] [MOBILE:https://tianxingwu.github.io/pages/WorldFlow/]
+49. Do Scots wear nothing under their kilts? [URL:https://www.bbc.com/travel/article/20261217-do-scots-really-wear-nothing-under-their-kilts] [MOBILE:https://www.bbc.com/travel/article/20261217-do-scots-really-wear-nothing-under-their-kilts]
+50. The smallest MNIST classifier (95% in 154 bytes, weights included) [URL:https://twitter.com/MilesCranmer/status/2137236204248764563] [MOBILE:https://twitter.com/MilesCranmer/status/2137236204248764563]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
