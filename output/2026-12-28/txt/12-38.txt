@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. I'm Exhausted [URL:https://news.ycombinator.com/item?id=51083345] [MOBILE:https://news.ycombinator.com/item?id=51083345]
+2. Writing Leads to Thinking [URL:https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/] [MOBILE:https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/]
+3. I Give Up on Games [URL:https://ivysly.com/blog/i-give-up-on-games] [MOBILE:https://ivysly.com/blog/i-give-up-on-games]
+4. M4 Max on Linux: up to 2.8× the battery life [URL:https://axxzywastaken.github.io/aurora-feed/] [MOBILE:https://axxzywastaken.github.io/aurora-feed/]
+5. Joining Thinking Machines [URL:https://www.andyrdt.com/posts/joining-thinking-machines] [MOBILE:https://www.andyrdt.com/posts/joining-thinking-machines]
+6. NetHack 5.0.1 [URL:https://www.nethack.org/common/index.html] [MOBILE:https://www.nethack.org/common/index.html]
+7. University of Arizona Systems Down After Cybersecurity Incident [URL:https://it.arizona.edu/incident] [MOBILE:https://it.arizona.edu/incident]
+8. Anthropic engineer confirms putting a trojan in Claude Desktop [URL:https://twitter.com/addyosmani/status/2137276318526148657] [MOBILE:https://twitter.com/addyosmani/status/2137276318526148657]
+9. Insecure RSA Keys in China's Passport-Issuing Certificates [URL:https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html] [MOBILE:https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html]
+10. U.S. Has Launched Military Strike on Cuba [URL:https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military] [MOBILE:https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military]
+11. Playing Chess with Astra and Fable [URL:https://alexandershov.github.io/playing-chess-with-astra-and-fable/] [MOBILE:https://alexandershov.github.io/playing-chess-with-astra-and-fable/]
+12. Scientists found the missing nutrients bees need, boosting colonies up to 15x [URL:https://www.sciencedaily.com/releases/2026/12/261220203223.htm] [MOBILE:https://www.sciencedaily.com/releases/2026/12/261220203223.htm]
+13. Ask HN: What are you building in your Christmas holidays? [URL:https://news.ycombinator.com/item?id=51080177] [MOBILE:https://news.ycombinator.com/item?id=51080177]
+14. Ansible Galaxy down over 24 hours, no ETA for recovery [URL:https://status.ansible.community] [MOBILE:https://status.ansible.community]
+15. JSON Huang: an algorithm for parsing JSON on GPUs [URL:http://chunkofcoal.com/posts/gpu-json/] [MOBILE:http://chunkofcoal.com/posts/gpu-json/]
+16. A 3.7B-year-old continental core in Botswana is rewriting plate tectonics [URL:https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics] [MOBILE:https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics]
+17. Exploring CPU Caches [URL:https://david.alvarezrosa.com/posts/exploring-cpu-caches/] [MOBILE:https://david.alvarezrosa.com/posts/exploring-cpu-caches/]
+18. AI in 2050: Three obsessions and a utopia [URL:https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/] [MOBILE:https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/]
+19. New Collision Attacks on SHA-512 [URL:https://eprint.iacr.org/2026/3595] [MOBILE:https://eprint.iacr.org/2026/3595]
+20. FM Radio Cartridge for Game Boy [URL:https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html] [MOBILE:https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html]
+21. My Little Software Factory [URL:https://obryant.dev/p/little-software-factory/] [MOBILE:https://obryant.dev/p/little-software-factory/]
+22. Pulling up the ladder, locking down the future [URL:https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/] [MOBILE:https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/]
+23. Using Codex for echolocation on a Pixel 8 [URL:https://corlin.io/echo-orbit] [MOBILE:https://corlin.io/echo-orbit]
+24. Tinyapps.org: catalog of <1.44MB software for Windows and Mac [URL:https://tinyapps.org/] [MOBILE:https://tinyapps.org/]
+25. Researchers use RH lean formalization to leap frog Qwens's math abilities [URL:https://arxiv.org/abs/2612.32252] [MOBILE:https://arxiv.org/abs/2612.32252]
+26. My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle [URL:https://fabian-kuebler.com/posts/ambitious-christmas-present/] [MOBILE:https://fabian-kuebler.com/posts/ambitious-christmas-present/]
+27. Running neural nets in Super Mario Bros. via arbitrary code execution [URL:https://echo.ls/smb1-ace/] [MOBILE:https://echo.ls/smb1-ace/]
+28. Everything I know about arithmetic tensor geometry [URL:http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html] [MOBILE:http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html]
+29. Model_Citizens: 40th Chaos Communication Congress [URL:https://events.ccc.de/congress/2026/infos/startpage.html] [MOBILE:https://events.ccc.de/congress/2026/infos/startpage.html]
+30. Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023 [URL:https://epoch.ai/data-insights/nvidia-euv-capacity-share] [MOBILE:https://epoch.ai/data-insights/nvidia-euv-capacity-share]
+31. Asahi Linux Progress Linux 7.4 [URL:https://asahilinux.org/2026/12/progress-report-7-4/] [MOBILE:https://asahilinux.org/2026/12/progress-report-7-4/]
+32. Backdoor in Debian Linux [URL:https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html] [MOBILE:https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html]
+33. Anthropic engineer: "Claude should be allowed to kill in some circumstances" [URL:https://twitter.com/nicodalporto/status/2137242152950452287] [MOBILE:https://twitter.com/nicodalporto/status/2137242152950452287]
+34. The Fate of Classics [URL:https://acoup.blog/2026/12/04/collections-the-fate-of-classics/] [MOBILE:https://acoup.blog/2026/12/04/collections-the-fate-of-classics/]
+35. US Strikes Cuba [URL:https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike] [MOBILE:https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike]
+36. Why people don't use RSS readers [URL:https://dynomight.net/feed-readers/] [MOBILE:https://dynomight.net/feed-readers/]
+37. Show HN: Bureau – Write your C++ game UI with React [URL:https://bureau.tubatuba.net/] [MOBILE:https://bureau.tubatuba.net/]
+38. He was one of the world’s most wanted men, so he bought a west African country [URL:https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country] [MOBILE:https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country]
+39. DotMatrix: A coding font struck dot by dot [URL:https://gissio.github.io/font_DotMatrix/] [MOBILE:https://gissio.github.io/font_DotMatrix/]
+40. I spent 4 days trying to fake a human mouse [URL:https://sylvestre.dev/blog/human-mouse-movement] [MOBILE:https://sylvestre.dev/blog/human-mouse-movement]
+41. New stool test detects 90% of colorectal cancer cases [URL:https://www.sciencedaily.com/releases/2026/12/261220230524.htm] [MOBILE:https://www.sciencedaily.com/releases/2026/12/261220230524.htm]
+42. Jucheware: The Everyday Software of North Korean IT Workers [video] [URL:https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers] [MOBILE:https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers]
+43. Ove-the-Air Computation Uses Interference to Crunch Data [URL:https://spectrum.ieee.org/wireless-network-over-air-computation] [MOBILE:https://spectrum.ieee.org/wireless-network-over-air-computation]
+44. Dav1d 1.6.0 Concorde [URL:https://jbkempf.com/blog/2026/dav1d-1.6.0/] [MOBILE:https://jbkempf.com/blog/2026/dav1d-1.6.0/]
+45. Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual [URL:https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/] [MOBILE:https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/]
+46. Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10 [URL:https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/] [MOBILE:https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/]
+47. Tailremote, a WebRTC desktop streaming that fits on a floppy [URL:https://github.com/LewisOrton/tailremote] [MOBILE:https://github.com/LewisOrton/tailremote]
+48. China's lab-grown diamond boom, fading demand squeeze global industry [URL:https://www.reuters.com/business/retail-consumer/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry-2026-12-26/] [MOBILE:https://www.reuters.com/business/retail-consumer/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry-2026-12-26/]
+49. How to make atomically precise materials [URL:https://playground.thrice.me/mbe/] [MOBILE:https://playground.thrice.me/mbe/]
+50. Got a New Phone? Here's How to Melt Your Old One with Thermite [URL:https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/] [MOBILE:https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
