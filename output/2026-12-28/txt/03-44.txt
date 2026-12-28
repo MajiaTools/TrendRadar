@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. M4 Max on Linux: up to 2.8× the battery life [URL:https://axxzywastaken.github.io/aurora-feed/] [MOBILE:https://axxzywastaken.github.io/aurora-feed/]
+2. Pulling up the ladder, locking down the future [URL:https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/] [MOBILE:https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/]
+3. Ansible Galaxy down over 24 hours, no ETA for recovery [URL:https://status.ansible.community] [MOBILE:https://status.ansible.community]
+4. JSON Huang: an algorithm for parsing JSON on GPUs [URL:http://chunkofcoal.com/posts/gpu-json/] [MOBILE:http://chunkofcoal.com/posts/gpu-json/]
+5. AI in 2050: Three obsessions and a utopia [URL:https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/] [MOBILE:https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/]
+6. Running neural nets in Super Mario Bros. via arbitrary code execution [URL:https://echo.ls/smb1-ace/] [MOBILE:https://echo.ls/smb1-ace/]
+7. New Collision Attacks on SHA-512 [URL:https://eprint.iacr.org/2026/3595] [MOBILE:https://eprint.iacr.org/2026/3595]
+8. Why people don't use RSS readers [URL:https://dynomight.net/feed-readers/] [MOBILE:https://dynomight.net/feed-readers/]
+9. Anthropic engineer confirms putting a trojan in Claude Desktop [URL:https://twitter.com/addyosmani/status/2137276318526148657] [MOBILE:https://twitter.com/addyosmani/status/2137276318526148657]
+10. Ove-the-Air Computation Uses Interference to Crunch Data [URL:https://spectrum.ieee.org/wireless-network-over-air-computation] [MOBILE:https://spectrum.ieee.org/wireless-network-over-air-computation]
+11. Everything I know about arithmetic tensor geometry [URL:http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html] [MOBILE:http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html]
+12. Tinyapps.org: catalog of <1.44MB software for Windows and Mac [URL:https://tinyapps.org/] [MOBILE:https://tinyapps.org/]
+13. Model_Citizens: 40th Chaos Communication Congress [URL:https://events.ccc.de/congress/2026/infos/startpage.html] [MOBILE:https://events.ccc.de/congress/2026/infos/startpage.html]
+14. Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023 [URL:https://epoch.ai/data-insights/nvidia-euv-capacity-share] [MOBILE:https://epoch.ai/data-insights/nvidia-euv-capacity-share]
+15. Researchers use RH lean formalization to leap frog Qwens's math abilities [URL:https://arxiv.org/abs/2612.32252] [MOBILE:https://arxiv.org/abs/2612.32252]
+16. Open Source Is Broken [URL:https://kerrick.blog/articles/2026/open-source-is-broken/] [MOBILE:https://kerrick.blog/articles/2026/open-source-is-broken/]
+17. Asahi Linux Progress Linux 7.4 [URL:https://asahilinux.org/2026/12/progress-report-7-4/] [MOBILE:https://asahilinux.org/2026/12/progress-report-7-4/]
+18. The Art and Architecture of the Temporary Barricade (2016) [URL:https://placesjournal.org/article/architecture-of-barricades/] [MOBILE:https://placesjournal.org/article/architecture-of-barricades/]
+19. New stool test detects 90% of colorectal cancer cases [URL:https://www.sciencedaily.com/releases/2026/12/261220230524.htm] [MOBILE:https://www.sciencedaily.com/releases/2026/12/261220230524.htm]
+20. Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10 [URL:https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/] [MOBILE:https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/]
+21. I built a camera lens that works like the human eye [video] [URL:https://www.youtube.com/watch?v=C0heNYbhG3s] [MOBILE:https://www.youtube.com/watch?v=C0heNYbhG3s]
+22. I want my MTV Rewind [URL:https://wantmymtv.org/] [MOBILE:https://wantmymtv.org/]
+23. Frequency Modulation Synthesis [URL:https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/] [MOBILE:https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/]
+24. Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual [URL:https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/] [MOBILE:https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/]
+25. Filling arbitrary shapes with non-overlapping procedural floral patterns [URL:https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/] [MOBILE:https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/]
+26. Record Labels Tried to Walk Away from Grande Piracy Lawsuit, Now They Must Pay [URL:https://torrentfreak.com/record-labels-tried-to-walk-away-from-grande-piracy-lawsuit-now-they-must-pay/] [MOBILE:https://torrentfreak.com/record-labels-tried-to-walk-away-from-grande-piracy-lawsuit-now-they-must-pay/]
+27. He was one of the world’s most wanted men, so he bought a west African country [URL:https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country] [MOBILE:https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country]
+28. I spent 4 days trying to fake a human mouse [URL:https://sylvestre.dev/blog/human-mouse-movement] [MOBILE:https://sylvestre.dev/blog/human-mouse-movement]
+29. Jucheware: The Everyday Software of North Korean IT Workers [video] [URL:https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers] [MOBILE:https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers]
+30. AI debt insurance cost surges to record level [URL:https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de] [MOBILE:https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de]
+31. Tailremote, a WebRTC desktop streaming that fits on a floppy [URL:https://github.com/LewisOrton/tailremote] [MOBILE:https://github.com/LewisOrton/tailremote]
+32. Predictive store forwarding on Zen 3 [URL:https://hexrat.cc/pages/blog/2026_12_23] [MOBILE:https://hexrat.cc/pages/blog/2026_12_23]
+33. Dav1d 1.6.0 Concorde [URL:https://jbkempf.com/blog/2026/dav1d-1.6.0/] [MOBILE:https://jbkempf.com/blog/2026/dav1d-1.6.0/]
+34. Ask HN: What is your favorite deep, elegant, or beautiful explanation? [URL:https://news.ycombinator.com/item?id=51073273] [MOBILE:https://news.ycombinator.com/item?id=51073273]
+35. Solaris gets closer to sunset as Oracle ends support for all but 1 version [URL:https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873] [MOBILE:https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873]
+36. Meta-review identifies what works and what doesn't, to reduce crime and violence [URL:https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and] [MOBILE:https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and]
+37. You Can't Force People to Fix Things: An Interview with Colin Percival [URL:https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/] [MOBILE:https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/]
+38. Japan's word of the year is 'gyurareru', a term for losing your job to AI [URL:https://www.nippon.com/en/articles/-/58275] [MOBILE:https://www.nippon.com/en/articles/-/58275]
+39. Dither is a programming language for creative coding [URL:https://dither-lang.netlify.app/] [MOBILE:https://dither-lang.netlify.app/]
+40. Frontier AI arrives in laptop-sized open models approximately 11 months later [URL:https://epoch.ai/data-insights/laptop-open-models-eci-gap] [MOBILE:https://epoch.ai/data-insights/laptop-open-models-eci-gap]
+41. Windows 3.1 source code leaked [URL:https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/] [MOBILE:https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/]
+42. Intel GPU D270: Software Ready for Evolving AI Models [URL:https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html] [MOBILE:https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html]
+43. Windows 3.1 Source Code Leaks – Including Comments from the 1990s [URL:https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides] [MOBILE:https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides]
+44. Full Birch and Swinnerton-Dyer Conjecture [URL:https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026] [MOBILE:https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026]
+45. How Does the P-85 EPiano2 Bark? [URL:https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark] [MOBILE:https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark]
+46. The Vindication of Ernst Mach? [URL:https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us] [MOBILE:https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us]
+47. Anthropic engineer argues Claude should have conditional lethal authority [URL:https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes] [MOBILE:https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes]
+48. State of Obsidian 2026 [URL:https://obsidian.md/2026/] [MOBILE:https://obsidian.md/2026/]
+49. Revisiting Windows NT circa April 1991 [URL:https://www.pcjs.org/blog/2026/12/21/] [MOBILE:https://www.pcjs.org/blog/2026/12/21/]
+50. ArcaOS Arca Noae's OS/2-based operating system [URL:https://www.arcanoae.com/arcaos/] [MOBILE:https://www.arcanoae.com/arcaos/]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
