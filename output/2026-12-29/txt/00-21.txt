@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. Time to DeClaude [URL:https://de-claude.net/] [MOBILE:https://de-claude.net/]
+2. Linux man-pages are no longer maintained due to lack of funding [URL:https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/] [MOBILE:https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/]
+3. Check if Claude's trojan ran on your device [URL:https://github.com/LayoutXML/Umber-Finch-check] [MOBILE:https://github.com/LayoutXML/Umber-Finch-check]
+4. Fraude – Anthropic Wall of Shame [URL:https://edison-land.github.io/fraude/?lang=en] [MOBILE:https://edison-land.github.io/fraude/?lang=en]
+5. New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike [URL:https://www.petervijeh.com/projects/cuba-strike] [MOBILE:https://www.petervijeh.com/projects/cuba-strike]
+6. Claymation with Three.js [URL:https://github.com/fournarin/claymation] [MOBILE:https://github.com/fournarin/claymation]
+7. What will enter the public domain in 2027? [URL:https://publicdomainreview.org/features/entering-the-public-domain/2027/] [MOBILE:https://publicdomainreview.org/features/entering-the-public-domain/2027/]
+8. Major breach of Ansible's official registry [URL:https://lava.security/blog/ansible-galaxy-compromise] [MOBILE:https://lava.security/blog/ansible-galaxy-compromise]
+9. The Mind of a DeepSeek Engineer [URL:https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer] [MOBILE:https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer]
+10. Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders [URL:https://lamaterial.com/p/x2-six-flags-investigation] [MOBILE:https://lamaterial.com/p/x2-six-flags-investigation]
+11. The CIA's Covert Playbook in Cuba: An "Amtrunk" Precedent [URL:https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent] [MOBILE:https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent]
+12. The recovery of the Morris Worm's original source code, after 38 years [URL:https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm] [MOBILE:https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm]
+13. Mosquito biting preferences at a large music festival [URL:https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875] [MOBILE:https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875]
+14. OpenSSH 10.7 [URL:https://www.openssh.org/releasenotes.html] [MOBILE:https://www.openssh.org/releasenotes.html]
+15. Old cRPGs on a Cheap Plastic Handheld [URL:https://max.engineer/miyoo-flip-crpgs] [MOBILE:https://max.engineer/miyoo-flip-crpgs]
+16. Beyond the Git bottleneck: scaling Git on any server [URL:https://www.source.dev/journal/beyond-the-git-bottleneck] [MOBILE:https://www.source.dev/journal/beyond-the-git-bottleneck]
+17. A new A.I. find in a 1968 photo from space: The flash of a nuclear test [URL:https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html] [MOBILE:https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html]
+18. Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises [URL:https://yacht-simulator.up.railway.app] [MOBILE:https://yacht-simulator.up.railway.app]
+19. QBasically [URL:https://www.qbasically.com/] [MOBILE:https://www.qbasically.com/]
+20. Lockfree Programming: A Mental Model [URL:https://xorvoid.com/lockfree_programming_a_mental_model.html] [MOBILE:https://xorvoid.com/lockfree_programming_a_mental_model.html]
+21. A SpaceX Odyssey: Hacking the Starlink User Terminal [URL:https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/] [MOBILE:https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/]
+22. Show HN: Stem Fission, a new music source separation model [URL:https://github.com/facebookresearch/stem-fission] [MOBILE:https://github.com/facebookresearch/stem-fission]
+23. Anthropic is stealing researchers' work and banning their accounts? [URL:https://twitter.com/centendwiz/status/2137249654743941211] [MOBILE:https://twitter.com/centendwiz/status/2137249654743941211]
+24. Anthropic engineer confirms putting a trojan in Claude Desktop [URL:https://twitter.com/addyosmani/status/2137276318526148657] [MOBILE:https://twitter.com/addyosmani/status/2137276318526148657]
+25. Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video] [URL:https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer] [MOBILE:https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer]
+26. OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI [URL:https://github.com/Aligned-Institute/owasp-llm-procurement-checklist] [MOBILE:https://github.com/Aligned-Institute/owasp-llm-procurement-checklist]
+27. Biology won't fall to AI the way math did [URL:https://bartkolendowski.com/writing/biology-is-not-math.html] [MOBILE:https://bartkolendowski.com/writing/biology-is-not-math.html]
+28. US launches airstrikes on Cuba [URL:https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1] [MOBILE:https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1]
+29. FastAPI now supports MCP (powered by FastMCP) [URL:https://fastapi.tiangolo.com/tutorial/mcp/] [MOBILE:https://fastapi.tiangolo.com/tutorial/mcp/]
+30. Tell HN: Read more "noob" stories and comments [URL:https://news.ycombinator.com/item?id=51093184] [MOBILE:https://news.ycombinator.com/item?id=51093184]
+31. File descriptors with strings attached [URL:https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/] [MOBILE:https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/]
+32. Progress in the slow removal of high memory [URL:https://lwn.net/Articles/1111617/] [MOBILE:https://lwn.net/Articles/1111617/]
+33. NetHack 5.0.1 [URL:https://www.nethack.org/common/index.html] [MOBILE:https://www.nethack.org/common/index.html]
+34. Our Father as Lorem Ipsum? Lord's Prayer Translations in the Nineteenth Century [pdf] [URL:https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A824CAC54BD2904B43F9510D456E7D05/S0165115326101089a.pdf/div-class-title-our-father-as-lorem-ipsum-lord-s-prayer-translations-in-the-nineteenth-century-between-linguistics-missiology-typography-and-pastime-div.pdf] [MOBILE:https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A824CAC54BD2904B43F9510D456E7D05/S0165115326101089a.pdf/div-class-title-our-father-as-lorem-ipsum-lord-s-prayer-translations-in-the-nineteenth-century-between-linguistics-missiology-typography-and-pastime-div.pdf]
+35. Playing chess with Astra and Fable [URL:https://alexandershov.github.io/playing-chess-with-astra-and-fable/] [MOBILE:https://alexandershov.github.io/playing-chess-with-astra-and-fable/]
+36. Show HN: Outfit – Portable Ruby for Computers and Smartphones [URL:https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/] [MOBILE:https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/]
+37. Geoffrey Hinton wants open weights banned [URL:https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban] [MOBILE:https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban]
+38. Mistral AI discloses breach, asks users to rotate credentials [URL:https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/] [MOBILE:https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/]
+39. American companies must protect 'open-weight' AI from regulatory capture [URL:https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/] [MOBILE:https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/]
+40. Joining Thinking Machines [URL:https://www.andyrdt.com/posts/joining-thinking-machines] [MOBILE:https://www.andyrdt.com/posts/joining-thinking-machines]
+41. Writing Leads to Thinking [URL:https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/] [MOBILE:https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/]
+42. R12288 Coordinates to Die (From the Antikythera Journal) [URL:https://coordinates.antikythera.org/] [MOBILE:https://coordinates.antikythera.org/]
+43. Hit a Guardrail- File a Chargeback [URL:https://news.ycombinator.com/item?id=51095831] [MOBILE:https://news.ycombinator.com/item?id=51095831]
+44. Fsend – Computer-to-computer file transfer [URL:https://github.com/polius/fsend] [MOBILE:https://github.com/polius/fsend]
+45. CVE-2026-126983 – Windows SMB 3.1.1 AES-128-GMAC signing nonce reuse PoC [URL:https://github.com/dinosn/CVE-2026-126983] [MOBILE:https://github.com/dinosn/CVE-2026-126983]
+46. Caldera – Abstract Strategy Game [URL:https://github.com/TheImmortalPython/caldera-game] [MOBILE:https://github.com/TheImmortalPython/caldera-game]
+47. Scientists found the missing nutrients bees need, boosting colonies up to 15x [URL:https://www.sciencedaily.com/releases/2026/12/261220203223.htm] [MOBILE:https://www.sciencedaily.com/releases/2026/12/261220203223.htm]
+48. Age-verification requirements chill speech [URL:https://reason.com/2026/12/28/online-id-requirements-chill-speech/] [MOBILE:https://reason.com/2026/12/28/online-id-requirements-chill-speech/]
+49. JSON Huang: an algorithm for parsing JSON on GPUs [URL:http://chunkofcoal.com/posts/gpu-json/] [MOBILE:http://chunkofcoal.com/posts/gpu-json/]
+50. The Hidden Corruption of Society [URL:https://mycodingtales.com/the-hidden-corruption-of-society/] [MOBILE:https://mycodingtales.com/the-hidden-corruption-of-society/]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
