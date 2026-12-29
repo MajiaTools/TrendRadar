@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. Sony updates PlayStation privacy policy with AI rules users can't opt out of [URL:https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html] [MOBILE:https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html]
+2. Those times the US military tried to shoot down the planet Venus [URL:https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html] [MOBILE:https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html]
+3. Removing a fraud prevention test from Claude [URL:https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude] [MOBILE:https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude]
+4. OpenRouter for Uncensored Models [URL:https://openuncensored.com] [MOBILE:https://openuncensored.com]
+5. The Mind of a DeepSeek Engineer [URL:https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer] [MOBILE:https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer]
+6. Claymation with Three.js [URL:https://github.com/fournarin/claymation] [MOBILE:https://github.com/fournarin/claymation]
+7. What will enter the public domain in 2027? [URL:https://publicdomainreview.org/features/entering-the-public-domain/2027/] [MOBILE:https://publicdomainreview.org/features/entering-the-public-domain/2027/]
+8. Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work [URL:https://iamtechartist.com/medical-imaging/] [MOBILE:https://iamtechartist.com/medical-imaging/]
+9. Humane [URL:https://www.yanirnulman.com/humane] [MOBILE:https://www.yanirnulman.com/humane]
+10. Major breach of Ansible's official registry [URL:https://lava.security/blog/ansible-galaxy-compromise] [MOBILE:https://lava.security/blog/ansible-galaxy-compromise]
+11. The recovery of the Morris Worm's original source code, after 38 years [URL:https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm] [MOBILE:https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm]
+12. UK jobs being 'devoured' by AI [URL:https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed] [MOBILE:https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed]
+13. Show HN: gpucc – An experimental fully GPU-based C compiler [URL:https://github.com/kklemon/gpucc] [MOBILE:https://github.com/kklemon/gpucc]
+14. Time to DeClaude [URL:https://de-claude.net/] [MOBILE:https://de-claude.net/]
+15. Sinclair's Mysterious Japanese Laptop [URL:https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop] [MOBILE:https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop]
+16. Check if Claude Desktop's hidden device check ran on your computer [URL:https://github.com/LayoutXML/Umber-Finch-check] [MOBILE:https://github.com/LayoutXML/Umber-Finch-check]
+17. ESPC386: An ESP32-Powered PC Emulator [URL:https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/] [MOBILE:https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/]
+18. Gratitude in the Time of Private Equity [URL:https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/] [MOBILE:https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/]
+19. Milk and Cookies: An Abstract Algebra [URL:https://xorvoid.com/milk_and_cookies.html] [MOBILE:https://xorvoid.com/milk_and_cookies.html]
+20. NetBSD: The operating system that refuses to retire [URL:https://yespress.io/netbsd] [MOBILE:https://yespress.io/netbsd]
+21. Anthropic removes Claude feature that silently scanned your devices [URL:https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner] [MOBILE:https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner]
+22. rm -rf /usr (2011) [URL:https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123] [MOBILE:https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123]
+23. Linux man-pages are no longer maintained due to lack of funding [URL:https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/] [MOBILE:https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/]
+24. Mosquito biting preferences at a large music festival [URL:https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875] [MOBILE:https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875]
+25. Lockfree Programming: A Mental Model [URL:https://xorvoid.com/lockfree_programming_a_mental_model.html] [MOBILE:https://xorvoid.com/lockfree_programming_a_mental_model.html]
+26. DeFormer: Latent-Based Music Source Separation Beyond Four Stems [URL:https://facebookresearch.github.io/DeFormer/] [MOBILE:https://facebookresearch.github.io/DeFormer/]
+27. 32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta [URL:https://github.com/JacksonDam/32Silicon] [MOBILE:https://github.com/JacksonDam/32Silicon]
+28. Inference Cooperative [URL:https://inference.coop/] [MOBILE:https://inference.coop/]
+29. Weight-loss drugs could slow ageing process, say scientists [URL:https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists] [MOBILE:https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists]
+30. QBasically [URL:https://www.qbasically.com/] [MOBILE:https://www.qbasically.com/]
+31. DOS64SMP – x86-64 DOS Extender [URL:https://github.com/TheWhiteAmbit/dos64smp] [MOBILE:https://github.com/TheWhiteAmbit/dos64smp]
+32. Show HN: Stem Fission, a new music source separation model [URL:https://github.com/facebookresearch/stem-fission] [MOBILE:https://github.com/facebookresearch/stem-fission]
+33. Progress in the slow removal of high memory [URL:https://lwn.net/Articles/1111617/] [MOBILE:https://lwn.net/Articles/1111617/]
+34. Old cRPGs on a Cheap Plastic Handheld [URL:https://max.engineer/miyoo-flip-crpgs] [MOBILE:https://max.engineer/miyoo-flip-crpgs]
+35. Swipterm: Boot unmodified ARM64 Linux kernels on iOS [URL:https://github.com/swipt-automation/Swipterm] [MOBILE:https://github.com/swipt-automation/Swipterm]
+36. LinkedIn is increasingly being used as a dating site [URL:https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site] [MOBILE:https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site]
+37. Every "rogue AI" incident was prompted to go rogue [URL:https://emeraldbook.org/news/dec-2526-2/] [MOBILE:https://emeraldbook.org/news/dec-2526-2/]
+38. Building a joyful and extensive font-testing machine [URL:https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/] [MOBILE:https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/]
+39. FastAPI now supports MCP (powered by FastMCP) [URL:https://fastapi.tiangolo.com/tutorial/mcp/] [MOBILE:https://fastapi.tiangolo.com/tutorial/mcp/]
+40. Has Humanity's Homeland Been Found? [URL:https://www.theatlantic.com/science/archive/2019/10/controversial-study-pinpoints-humanitys-homeland/600826/] [MOBILE:https://www.theatlantic.com/science/archive/2019/10/controversial-study-pinpoints-humanitys-homeland/600826/]
+41. OpenSSH 10.7 [URL:https://www.openssh.org/releasenotes.html] [MOBILE:https://www.openssh.org/releasenotes.html]
+42. Beyond the Git bottleneck: scaling Git on any server [URL:https://www.source.dev/journal/beyond-the-git-bottleneck] [MOBILE:https://www.source.dev/journal/beyond-the-git-bottleneck]
+43. Playing chess with Astra and Fable [URL:https://alexandershov.github.io/playing-chess-with-astra-and-fable/] [MOBILE:https://alexandershov.github.io/playing-chess-with-astra-and-fable/]
+44. The future of electronics is European: A sovereign factory in Hamburg [video] [URL:https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg] [MOBILE:https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg]
+45. Springer Nature websites offline for days after cyberattack [URL:https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack] [MOBILE:https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack]
+46. NetHack 5.0.1 [URL:https://www.nethack.org/common/index.html] [MOBILE:https://www.nethack.org/common/index.html]
+47. Fraude – Anthropic Wall of Shame [URL:https://edison-land.github.io/fraude/?lang=en] [MOBILE:https://edison-land.github.io/fraude/?lang=en]
+48. DeepSeek Flash 1214 Outperforms Mythos 5.1 on ZkSecurity Vulnerability Benchmark [URL:https://twitter.com/zksecurityXYZ/status/2137707657607979038] [MOBILE:https://twitter.com/zksecurityXYZ/status/2137707657607979038]
+49. Gitea 29.0.0 [URL:https://blog.gitea.com/release-of-29.0.0/] [MOBILE:https://blog.gitea.com/release-of-29.0.0/]
+50. JSON Huang: an algorithm for parsing JSON on GPUs [URL:http://chunkofcoal.com/posts/gpu-json/] [MOBILE:http://chunkofcoal.com/posts/gpu-json/]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
