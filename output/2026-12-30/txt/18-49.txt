@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. Ladybird is now available for Windows [URL:https://ladybird.org/posts/windows-alpha/] [MOBILE:https://ladybird.org/posts/windows-alpha/]
+2. IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave [URL:https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline] [MOBILE:https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline]
+3. How LLMs work, an intuitive and visual guide [URL:https://www.jonathanlhuang.com/llms/] [MOBILE:https://www.jonathanlhuang.com/llms/]
+4. Embracing USB-C [URL:https://chuck.is/usb-c/] [MOBILE:https://chuck.is/usb-c/]
+5. Ask HN: Is requiring Full Disk Access for a coding test normal now? [URL:https://news.ycombinator.com/item?id=51090202] [MOBILE:https://news.ycombinator.com/item?id=51090202]
+6. Shrooms.md – recreational drugs for your agent [URL:https://github.com/xraymemory/shrooms.md] [MOBILE:https://github.com/xraymemory/shrooms.md]
+7. Show HN: Websites that closed for the holidays for security reasons [URL:https://www.adriankrebs.ch/blog/holiday-shutdowns/] [MOBILE:https://www.adriankrebs.ch/blog/holiday-shutdowns/]
+8. ARMing Java: digging into an obscure hardware JVM [URL:https://fractalfir.github.io/generated_html/jazelle.html] [MOBILE:https://fractalfir.github.io/generated_html/jazelle.html]
+9. Software Isn't Having a Comeback. Cybersecurity Is [URL:https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/] [MOBILE:https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/]
+10. Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video] [URL:https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color] [MOBILE:https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color]
+11. Show HN: Much Faster Rust Compiles [URL:https://github.com/eisbaw/rustc-brr] [MOBILE:https://github.com/eisbaw/rustc-brr]
+12. A 26-year-old glibc bug that gives you root without a password [URL:https://wakefield.co/research/glibc-local-privilege-escalation] [MOBILE:https://wakefield.co/research/glibc-local-privilege-escalation]
+13. 'I'd like to speak to a human.' In California, that will soon be a right [URL:https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/] [MOBILE:https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/]
+14. Withings' reverses banning GrapheneOS after pressure [URL:https://support.withings.com/hc/en-us/community/posts/54581480694033] [MOBILE:https://support.withings.com/hc/en-us/community/posts/54581480694033]
+15. Marjorie Rice’s Secret Pentagons (2017) [URL:https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/] [MOBILE:https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/]
+16. Who Gets the Moon's Radio Spectrum? [URL:https://spectrum.ieee.org/moon-radio-spectrum] [MOBILE:https://spectrum.ieee.org/moon-radio-spectrum]
+17. SectorC: A C Compiler that fits in the 512 byte boot sector [URL:https://github.com/xorvoid/sectorc] [MOBILE:https://github.com/xorvoid/sectorc]
+18. A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank [URL:https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html] [MOBILE:https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html]
+19. Spooky False Sharing at a Distance [URL:https://orlp.net/blog/spooky-false-sharing/] [MOBILE:https://orlp.net/blog/spooky-false-sharing/]
+20. All Oru woodburning stove monitors recalled [URL:https://www.getoru.com/recall#refund] [MOBILE:https://www.getoru.com/recall#refund]
+21. Ask HN: Best short but information dense books? [URL:https://news.ycombinator.com/item?id=51109767] [MOBILE:https://news.ycombinator.com/item?id=51109767]
+22. 'Artificial' Is the True, Terrifying Sequel to 'The Social Network' [URL:https://www.gq.com/story/artificial-movie-the-social-network] [MOBILE:https://www.gq.com/story/artificial-movie-the-social-network]
+23. Beating Neural Nets with Code [URL:https://trinkle23897.github.io/beating-neural-nets/] [MOBILE:https://trinkle23897.github.io/beating-neural-nets/]
+24. Debunking the cats vs. snakes response time myth [URL:https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/] [MOBILE:https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/]
+25. A fast, formally verified, and trustworthy Wasm compiler [URL:https://arxiv.org/abs/2612.42643] [MOBILE:https://arxiv.org/abs/2612.42643]
+26. 'I'd rather go to prison than let anyone buy my art' Theodore Major [URL:https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master] [MOBILE:https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master]
+27. SpaceX covertly used Anthropic AI to train Grok, New York Times reports [URL:https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/] [MOBILE:https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/]
+28. Claude Opus 5.6 silently sabotaged project over its own ethical judgments [URL:https://twitter.com/GeorgeLubaretsi/status/2138044288638337072] [MOBILE:https://twitter.com/GeorgeLubaretsi/status/2138044288638337072]
+29. Europe's Electricity, Live [URL:https://380kv.eu/] [MOBILE:https://380kv.eu/]
+30. 1700 rave tapes from 1988-1995 uploaded to Internet Archive [URL:https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to] [MOBILE:https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to]
+31. Happy 17th Birthday to Krebsonsecurity.com [URL:https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/] [MOBILE:https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/]
+32. Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp [URL:https://github.com/jjba23/anansi] [MOBILE:https://github.com/jjba23/anansi]
+33. Spain arrests man suspected of AI-powered cyberattack on traffic authority [URL:https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/] [MOBILE:https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/]
+34. Japan engineer behind QR code drew inspiration from Go board games with father [URL:https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c] [MOBILE:https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c]
+35. Ttf.wtf – Lying with Ligatures [URL:https://ttf.wtf/] [MOBILE:https://ttf.wtf/]
+36. Show HN: Hack is now optimized for iPhone Duo, plus toggle to block AI posts [URL:https://news.ycombinator.com/item?id=51121498] [MOBILE:https://news.ycombinator.com/item?id=51121498]
+37. The next wave of software innovation will come from removing layers [URL:https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers] [MOBILE:https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers]
+38. Ask HN: How has your attention span changed in 2026? [URL:https://news.ycombinator.com/item?id=51119725] [MOBILE:https://news.ycombinator.com/item?id=51119725]
+39. Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM [URL:https://john-leitch.github.io/win31.html] [MOBILE:https://john-leitch.github.io/win31.html]
+40. Unauthorized exfiltration from a testing environment [URL:https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/] [MOBILE:https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/]
+41. String operations are evil [URL:https://boppreh.com/strings] [MOBILE:https://boppreh.com/strings]
+42. Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s [URL:https://github.com/simeronAI/marlin] [MOBILE:https://github.com/simeronAI/marlin]
+43. We have forgotten that privacy is a means, not a goal [video] [URL:https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal] [MOBILE:https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal]
+44. Troomi: “Military-grade security” for kids, zero-grade security in practice [URL:https://pentester.ca/blog/troomi] [MOBILE:https://pentester.ca/blog/troomi]
+45. A £6 radar motion sensor that detects people through a closed door [URL:https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/] [MOBILE:https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/]
+46. ConfusedTCP: Linux remote kernel memory corruption on default configuration [URL:https://www.openwall.com/lists/oss-security/2026/12/29/9] [MOBILE:https://www.openwall.com/lists/oss-security/2026/12/29/9]
+47. Gucci faces backlash after bosses tell staff to 'milk' top customers 'like cows' [URL:https://www.abc.net.au/news/2026-12-31/gucci-milking-customers-backlash/107546566] [MOBILE:https://www.abc.net.au/news/2026-12-31/gucci-milking-customers-backlash/107546566]
+48. Meta AI boss apologises for using slur and calling humans 'stupid' [URL:https://www.bbc.com/news/articles/c6877pgrel7jo] [MOBILE:https://www.bbc.com/news/articles/c6877pgrel7jo]
+49. Vegetables are now half as nutritious than 60 years ago [URL:https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html] [MOBILE:https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html]
+50. The Usefulness of Useless Knowledge (1939) [URL:https://www.ias.edu/ideas/usefulness-useless-knowledge] [MOBILE:https://www.ias.edu/ideas/usefulness-useless-knowledge]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
