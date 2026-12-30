@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. Ask HN: Is requiring Full Disk Access for a coding test normal now? [URL:https://news.ycombinator.com/item?id=51090202] [MOBILE:https://news.ycombinator.com/item?id=51090202]
+2. Show HN: Websites that closed for the holidays for security reasons [URL:https://www.adriankrebs.ch/blog/holiday-shutdowns/] [MOBILE:https://www.adriankrebs.ch/blog/holiday-shutdowns/]
+3. A 26-year-old glibc bug that gives you root without a password [URL:https://wakefield.co/research/glibc-local-privilege-escalation] [MOBILE:https://wakefield.co/research/glibc-local-privilege-escalation]
+4. A fast, formally verified, and trustworthy Wasm compiler [URL:https://arxiv.org/abs/2612.42643] [MOBILE:https://arxiv.org/abs/2612.42643]
+5. Beating Neural Nets with Code [URL:https://trinkle23897.github.io/beating-neural-nets/] [MOBILE:https://trinkle23897.github.io/beating-neural-nets/]
+6. Ask HN: Best short but information dense books? [URL:https://news.ycombinator.com/item?id=51109767] [MOBILE:https://news.ycombinator.com/item?id=51109767]
+7. Claude Opus 5.6 silently sabotaged project over its own ethical judgments [URL:https://twitter.com/GeorgeLubaretsi/status/2138044288638337072] [MOBILE:https://twitter.com/GeorgeLubaretsi/status/2138044288638337072]
+8. Europe's Electricity, Live [URL:https://380kv.eu/] [MOBILE:https://380kv.eu/]
+9. Happy 17th Birthday to Krebsonsecurity.com [URL:https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/] [MOBILE:https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/]
+10. Ttf.wtf – Lying with Ligatures [URL:https://ttf.wtf/] [MOBILE:https://ttf.wtf/]
+11. Japan engineer behind QR code drew inspiration from Go board games with father [URL:https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c] [MOBILE:https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c]
+12. The next wave of software innovation will come from removing layers [URL:https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers] [MOBILE:https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers]
+13. 1700 rave tapes from 1988-1995 uploaded to Internet Archive [URL:https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to] [MOBILE:https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to]
+14. Unauthorized exfiltration from a testing environment [URL:https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/] [MOBILE:https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/]
+15. Beating Super Mario Bros. In Under 1 Minute [URL:https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/] [MOBILE:https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/]
+16. A £6 radar motion sensor that detects people through a closed door [URL:https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/] [MOBILE:https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/]
+17. ConfusedTCP: Linux remote kernel memory corruption on default configuration [URL:https://www.openwall.com/lists/oss-security/2026/12/29/9] [MOBILE:https://www.openwall.com/lists/oss-security/2026/12/29/9]
+18. Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s [URL:https://github.com/simeronAI/marlin] [MOBILE:https://github.com/simeronAI/marlin]
+19. Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM [URL:https://john-leitch.github.io/win31.html] [MOBILE:https://john-leitch.github.io/win31.html]
+20. We have forgotten that privacy is a means, not a goal [video] [URL:https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal] [MOBILE:https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal]
+21. String operations are evil [URL:https://boppreh.com/strings] [MOBILE:https://boppreh.com/strings]
+22. Si4825-A10 Broadcast Mechanical Tuning Am/FM/SW Radio Receiver [pdf] [URL:https://www.skyworksinc.com/-/media/Skyworks/SL/documents/public/data-sheets/Si4825-A10.pdf] [MOBILE:https://www.skyworksinc.com/-/media/Skyworks/SL/documents/public/data-sheets/Si4825-A10.pdf]
+23. Troomi: “Military-grade security” for kids, zero-grade security in practice [URL:https://pentester.ca/blog/troomi] [MOBILE:https://pentester.ca/blog/troomi]
+24. The Usefulness of Useless Knowledge [URL:https://www.ias.edu/ideas/usefulness-useless-knowledge] [MOBILE:https://www.ias.edu/ideas/usefulness-useless-knowledge]
+25. Why is everyone making the same game? [URL:https://hkattelu.com/blog/why-is-everyone-making-the-same-game/] [MOBILE:https://hkattelu.com/blog/why-is-everyone-making-the-same-game/]
+26. Small, quirky, needy: building language models from scratch [video] [URL:https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch] [MOBILE:https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch]
+27. Wayeb' [URL:https://mossyskull.com/precolombians/wayeb/] [MOBILE:https://mossyskull.com/precolombians/wayeb/]
+28. An image diffusion model inside a font [URL:https://glyphs.maxbridgland.com/] [MOBILE:https://glyphs.maxbridgland.com/]
+29. Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX [URL:https://github.com/colombo-77/trapman] [MOBILE:https://github.com/colombo-77/trapman]
+30. 5.4M Solar Panels [URL:https://tech.marksblogg.com/american-solar-farms-v3.html] [MOBILE:https://tech.marksblogg.com/american-solar-farms-v3.html]
+31. Surging electricity investment is transforming life in the global south [URL:https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south] [MOBILE:https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south]
+32. Building a Statically Typed Shell [URL:https://crowdhailer.me/2026-12-29/statically-typed-shell/] [MOBILE:https://crowdhailer.me/2026-12-29/statically-typed-shell/]
+33. TexFont: A font that typesets LaTeX [URL:https://theblazehen.github.io/texfont/] [MOBILE:https://theblazehen.github.io/texfont/]
+34. Terry A. Davis [URL:https://en.wikipedia.org/wiki/Terry_A._Davis] [MOBILE:https://en.wikipedia.org/wiki/Terry_A._Davis]
+35. Times the US military tried to shoot down the planet Venus [URL:https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html] [MOBILE:https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html]
+36. Show HN: Melbourne in 3D, with its real trams, trains and buses moving live [URL:https://melb.now/] [MOBILE:https://melb.now/]
+37. EWM – Emacs Wayland Manager [URL:https://codeberg.org/ezemtsov/ewm] [MOBILE:https://codeberg.org/ezemtsov/ewm]
+38. A rare look inside the shuttered San Francisco Centre mall [URL:https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/] [MOBILE:https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/]
+39. Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work [URL:https://iamtechartist.com/medical-imaging/] [MOBILE:https://iamtechartist.com/medical-imaging/]
+40. ReBIOS: Get legacy BIOS back on UEFI-only systems [URL:https://github.com/ReBIOS-Project/ReBIOS] [MOBILE:https://github.com/ReBIOS-Project/ReBIOS]
+41. Show HN: gpucc – An experimental fully GPU-based C compiler [URL:https://github.com/kklemon/gpucc] [MOBILE:https://github.com/kklemon/gpucc]
+42. Building a joyful and extensive font-testing machine [URL:https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/] [MOBILE:https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/]
+43. ChatGPT is not your friend [URL:http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html] [MOBILE:http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html]
+44. How Postgres Gets Developed [URL:https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/] [MOBILE:https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/]
+45. The First Collisions for MD5 + SHA-1 and MD5 + SHA-0 [URL:https://github.com/kpdyer/dualcoll] [MOBILE:https://github.com/kpdyer/dualcoll]
+46. Low-Background Steel [URL:https://en.wikipedia.org/wiki/Low-background_steel] [MOBILE:https://en.wikipedia.org/wiki/Low-background_steel]
+47. France's National Assembly website defaced [URL:https://www.assemblee-nationale.fr/] [MOBILE:https://www.assemblee-nationale.fr/]
+48. Show HN:Immortal Chess [URL:https://trexgamestudio.com/games/immortal-rex-chess] [MOBILE:https://trexgamestudio.com/games/immortal-rex-chess]
+49. Using Merkle trees as a final line of defense and a challenge [URL:https://blog.magnolia-ca.eu/signer/] [MOBILE:https://blog.magnolia-ca.eu/signer/]
+50. I'm starting to feel like I need a lawyer present when talking to Claude [URL:https://twitter.com/dennisivy11/status/2137618379943084101] [MOBILE:https://twitter.com/dennisivy11/status/2137618379943084101]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
