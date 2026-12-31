@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. NIST – Cryptographic Algorithm Transitions [URL:https://csrc.nist.gov/projects/crypto-transitions] [MOBILE:https://csrc.nist.gov/projects/crypto-transitions]
+2. Ladybird is now available for Windows [URL:https://ladybird.org/posts/windows-alpha/] [MOBILE:https://ladybird.org/posts/windows-alpha/]
+3. How LLMs work, an intuitive and visual guide [URL:https://www.jonathanlhuang.com/llms/] [MOBILE:https://www.jonathanlhuang.com/llms/]
+4. Cryptography's Main-Character-Syndrome Problem [URL:https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html] [MOBILE:https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html]
+5. BBB(3, 3) > 10 ↑↑↑ 3 [URL:https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html] [MOBILE:https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html]
+6. How to install Anubis on SteamOS [URL:https://xeiaso.net/blog/2026/anubis-steam-deck/] [MOBILE:https://xeiaso.net/blog/2026/anubis-steam-deck/]
+7. Down the USB-C rabbit hole [URL:https://chuck.is/usb-c/] [MOBILE:https://chuck.is/usb-c/]
+8. RSS is the best social media network/platform/protocol, here's why [URL:https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html] [MOBILE:https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html]
+9. Shrooms.md – recreational drugs for your agent [URL:https://github.com/xraymemory/shrooms.md] [MOBILE:https://github.com/xraymemory/shrooms.md]
+10. Vegetables are now half as nutritious than 60 years ago [URL:https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html] [MOBILE:https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html]
+11. When models prefer what humans strongly reject: Revision in open-ended domains [URL:https://arxiv.org/abs/2612.40127] [MOBILE:https://arxiv.org/abs/2612.40127]
+12. Terminal Graphics Kit [URL:https://www.tgk.dev/] [MOBILE:https://www.tgk.dev/]
+13. Running Windows NT on a PlayStation 2 [URL:https://rgsilva.com/blog/ps2-nt/] [MOBILE:https://rgsilva.com/blog/ps2-nt/]
+14. We liberated WiFi-based distance measurement on the ESP32-C3 [video] [URL:https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3] [MOBILE:https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3]
+15. Oooops they did it again [video] [URL:https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6] [MOBILE:https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6]
+16. Card skimmer hiding inside an icon as an invisible 1px image [URL:https://twitter.com/Scott_Helme/status/2138230239595503641] [MOBILE:https://twitter.com/Scott_Helme/status/2138230239595503641]
+17. USG Follow-Up Joint Statement on Post Quantum Cryptography [URL:https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/] [MOBILE:https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/]
+18. Why I love Julia [URL:https://blog.ofdisorder.de/blogs/006.html] [MOBILE:https://blog.ofdisorder.de/blogs/006.html]
+19. The stubborn genius of Theodore Major [URL:https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master] [MOBILE:https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master]
+20. Marjorie Rice’s Secret Pentagons (2017) [URL:https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/] [MOBILE:https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/]
+21. Safety recall: Oru woodstove temperature monitors [URL:https://www.getoru.com/recall#refund] [MOBILE:https://www.getoru.com/recall#refund]
+22. The Most Important Question of the Post-AI Era [URL:https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote] [MOBILE:https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote]
+23. Show HN: Immortal Rex Chess [URL:https://trexgamestudio.com/games/immortal-rex-chess] [MOBILE:https://trexgamestudio.com/games/immortal-rex-chess]
+24. What's Under VLC's Santa Hat? [URL:https://priyavr.at/blog/vlc-santa-hat/] [MOBILE:https://priyavr.at/blog/vlc-santa-hat/]
+25. Concord: End-to-end encrypted communities on Nostr [URL:https://concordprotocol.org/] [MOBILE:https://concordprotocol.org/]
+26. An Iron Will: The Hidden Risks of Cast Iron Beams (2005) [URL:https://buildingconservation.com/articles/anironwill/anironwill.htm] [MOBILE:https://buildingconservation.com/articles/anironwill/anironwill.htm]
+27. Who gets the moon's radio spectrum? [URL:https://spectrum.ieee.org/moon-radio-spectrum] [MOBILE:https://spectrum.ieee.org/moon-radio-spectrum]
+28. Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video] [URL:https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color] [MOBILE:https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color]
+29. IBM ends U.S. visa sponsorship for most positions in its consulting division [URL:https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline] [MOBILE:https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline]
+30. SpaceX used Anthropic AI to train Grok [URL:https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html] [MOBILE:https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html]
+31. Effective ML Revisited (2011) [URL:https://blog.janestreet.com/effective-ml-revisited/] [MOBILE:https://blog.janestreet.com/effective-ml-revisited/]
+32. A list of websites that are closed for the holidays [URL:https://www.adriankrebs.ch/blog/holiday-shutdowns/] [MOBILE:https://www.adriankrebs.ch/blog/holiday-shutdowns/]
+33. Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean [URL:https://massr.net/maths/two-synthetic-rh/] [MOBILE:https://massr.net/maths/two-synthetic-rh/]
+34. ARMing Java: digging into an obscure hardware JVM [URL:https://fractalfir.github.io/generated_html/jazelle.html] [MOBILE:https://fractalfir.github.io/generated_html/jazelle.html]
+35. Why Copenhagen is the coolest place to knit [URL:https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027] [MOBILE:https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027]
+36. My Dinner with Rasputin (1924) [URL:https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/] [MOBILE:https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/]
+37. Spooky False Sharing at a Distance [URL:https://orlp.net/blog/spooky-false-sharing/] [MOBILE:https://orlp.net/blog/spooky-false-sharing/]
+38. Withings' reverses banning GrapheneOS after pressure [URL:https://support.withings.com/hc/en-us/community/posts/54581480694033] [MOBILE:https://support.withings.com/hc/en-us/community/posts/54581480694033]
+39. Past Imperfect: The art of telling the full story [URL:https://yalereview.org/article/yiyun-li-past-imperfect] [MOBILE:https://yalereview.org/article/yiyun-li-past-imperfect]
+40. A rare portrait of the newsroom on the night the Titanic sank [URL:https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html] [MOBILE:https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html]
+41. Debunking the cats vs. snakes response time myth [URL:https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/] [MOBILE:https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/]
+42. Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale [URL:https://strict.ai/blog/peer-to-peer-mac-screen-sharing] [MOBILE:https://strict.ai/blog/peer-to-peer-mac-screen-sharing]
+43. Surging electricity investment is transforming life in the global south [URL:https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south] [MOBILE:https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south]
+44. Ask HN: Is requiring Full Disk Access for a coding test normal now? [URL:https://news.ycombinator.com/item?id=51090202] [MOBILE:https://news.ycombinator.com/item?id=51090202]
+45. Why you can't have more than 2,322,868 similarly‐named files in a Windows dir [URL:https://dreamstation.systems/personal/win83names.html] [MOBILE:https://dreamstation.systems/personal/win83names.html]
+46. A Forge for Fossil Repositories [URL:https://zeitforge.app/r/dmestas/quarry] [MOBILE:https://zeitforge.app/r/dmestas/quarry]
+47. Ask HN: Which Linux distros are your favs? [URL:https://news.ycombinator.com/item?id=51122670] [MOBILE:https://news.ycombinator.com/item?id=51122670]
+48. 'I'd like to speak to a human.' In California, that will soon be a right [URL:https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/] [MOBILE:https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/]
+49. SectorC: A C Compiler that fits in the 512 byte boot sector [URL:https://github.com/xorvoid/sectorc] [MOBILE:https://github.com/xorvoid/sectorc]
+50. Gucci battles PR disaster after boss says top customers 'milked like cows' [URL:https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video] [MOBILE:https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
