@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. ChatGPT Desktop uploads local code with training and analytics off [URL:https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass] [MOBILE:https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass]
+2. Most frontier labs are tracking you, and you cannot stop them [URL:https://awfulaitools.com/blog] [MOBILE:https://awfulaitools.com/blog]
+3. Claude Sift Beacon Evidence [URL:https://github.com/DavidBellamy/claude-sift-beacon-evidence] [MOBILE:https://github.com/DavidBellamy/claude-sift-beacon-evidence]
+4. Nimony 6.0.0 – The final evolution of Nim [URL:https://nimony.org/version_6_0_0.html] [MOBILE:https://nimony.org/version_6_0_0.html]
+5. Every new Democrat in the House has campaign money from people at Anthropic [URL:https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic] [MOBILE:https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic]
+6. Niri 26.12 Released [URL:https://lwn.net/Articles/1117144/] [MOBILE:https://lwn.net/Articles/1117144/]
+7. "Good Enough" Local Inference on Mac [URL:https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/] [MOBILE:https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/]
+8. Performance Prompts [URL:https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html] [MOBILE:https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html]
+9. Tell HN: Happy New Year [URL:https://news.ycombinator.com/item?id=51130763] [MOBILE:https://news.ycombinator.com/item?id=51130763]
+10. Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record [URL:https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/] [MOBILE:https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/]
+11. US enacts first law banning prediction market contracts tied to war, terrorism [URL:https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html] [MOBILE:https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html]
+12. 9,502 programming languages in one self-reproducing loop [URL:https://ghuntley.com/quine/] [MOBILE:https://ghuntley.com/quine/]
+13. Show HN: Raxis – I rebuilt PyTorch's core to understand how it works [URL:https://github.com/pgmesa/raxis] [MOBILE:https://github.com/pgmesa/raxis]
+14. Chromium, The open-source web browser Google Chrome is built from, is in F-Droid [URL:https://f-droid.org/packages/org.chromium.chrome.fdroid/] [MOBILE:https://f-droid.org/packages/org.chromium.chrome.fdroid/]
+15. Foldnano: Extensible open web platform for DNA nanostructure design [URL:https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2] [MOBILE:https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2]
+16. Packages.ubuntu.com certificate expired on 12/30/2026 [URL:https://packages.ubuntu.com/] [MOBILE:https://packages.ubuntu.com/]
+17. Claude sent plaintext chat titles to third-party tracker via cloaked subdomain [URL:https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers] [MOBILE:https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers]
+18. Nice Plaintext Formats [URL:https://aartaka.me/plaintext-formats.html] [MOBILE:https://aartaka.me/plaintext-formats.html]
+19. Maybe We're All a Bit Liable? [URL:https://leejo.github.io/2026/12/31/liability/] [MOBILE:https://leejo.github.io/2026/12/31/liability/]
+20. Cryptographic Algorithm Transitions [URL:https://csrc.nist.gov/projects/crypto-transitions] [MOBILE:https://csrc.nist.gov/projects/crypto-transitions]
+21. Goodbye EC-256 [URL:https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256] [MOBILE:https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256]
+22. Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP [URL:https://github.com/sunmodza/picgrep] [MOBILE:https://github.com/sunmodza/picgrep]
+23. ARTEX attacks and how to stop them [URL:https://stopartex.com/ttps] [MOBILE:https://stopartex.com/ttps]
+24. Home Assistant, beyond the light switch [URL:https://dr-knz.net/ha/] [MOBILE:https://dr-knz.net/ha/]
+25. Show HN: A word folding puzzle featuring a daily fox cartoon [URL:https://foxmot.com/] [MOBILE:https://foxmot.com/]
+26. JD.com to train 100k engineers to run robots remotely [URL:https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/] [MOBILE:https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/]
+27. OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History [URL:https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/] [MOBILE:https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/]
+28. Computer, Please [URL:https://computerplease.dev/] [MOBILE:https://computerplease.dev/]
+29. Kimi 3.2 Flash (332B) [URL:https://twitter.com/casper_hansen_/status/2138353458055131327] [MOBILE:https://twitter.com/casper_hansen_/status/2138353458055131327]
+30. Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate [URL:https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite] [MOBILE:https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite]
+31. Unrequested "safety" changes by Claude [URL:https://claude-safety-audit.hambonethewise.workers.dev] [MOBILE:https://claude-safety-audit.hambonethewise.workers.dev]
+32. 4chan has now banned real pornography site-wide [URL:https://news.ycombinator.com/item?id=51131916] [MOBILE:https://news.ycombinator.com/item?id=51131916]
+33. Shrooms.md – recreational drugs for your agent [URL:https://github.com/xraymemory/shrooms.md] [MOBILE:https://github.com/xraymemory/shrooms.md]
+34. Down the USB-C rabbit hole [URL:https://chuck.is/usb-c/] [MOBILE:https://chuck.is/usb-c/]
+35. Ladybird is now available for Windows [URL:https://ladybird.org/posts/windows-alpha/] [MOBILE:https://ladybird.org/posts/windows-alpha/]
+36. I just stole $960 from the lemmy.1095.me spambots [URL:https://fedia.io/m/fediverse@lemmy.world/t/4716636] [MOBILE:https://fedia.io/m/fediverse@lemmy.world/t/4716636]
+37. WhatsApp's metadata collection undermines end-to-end encryption [URL:https://symbolic.software/blog/2026-12-30-whatsapp/] [MOBILE:https://symbolic.software/blog/2026-12-30-whatsapp/]
+38. Dark Magic with Matrix [URL:https://www.nijho.lt/post/dark-magic-with-matrix/] [MOBILE:https://www.nijho.lt/post/dark-magic-with-matrix/]
+39. Betting Apps Have Hooked a New Generation of Teenage Gamblers [URL:https://www.wsj.com/business/media/how-betting-apps-have-hooked-a-new-generation-of-teenage-gamblers-7578910d] [MOBILE:https://www.wsj.com/business/media/how-betting-apps-have-hooked-a-new-generation-of-teenage-gamblers-7578910d]
+40. Omnifixo: A Different Design Approach to "Helping Hands" for Soldering [URL:https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering] [MOBILE:https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering]
+41. ARMing Java: digging into an obscure hardware JVM [URL:https://fractalfir.github.io/generated_html/jazelle.html] [MOBILE:https://fractalfir.github.io/generated_html/jazelle.html]
+42. Why I love Julia [URL:https://blog.ofdisorder.de/blogs/006.html] [MOBILE:https://blog.ofdisorder.de/blogs/006.html]
+43. Ask HN: Is requiring Full Disk Access for a coding test normal now? [URL:https://news.ycombinator.com/item?id=51090202] [MOBILE:https://news.ycombinator.com/item?id=51090202]
+44. I'm a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes [URL:https://theconversation.com/ai-scribes-are-coming-to-your-hospital-bedside-raising-questions-about-privacy-accuracy-and-consent-297118] [MOBILE:https://theconversation.com/ai-scribes-are-coming-to-your-hospital-bedside-raising-questions-about-privacy-accuracy-and-consent-297118]
+45. How LLMs work, an intuitive and visual guide [URL:https://www.jonathanlhuang.com/llms/] [MOBILE:https://www.jonathanlhuang.com/llms/]
+46. Vegetables are now half as nutritious than 60 years ago? [URL:https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html] [MOBILE:https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html]
+47. We liberated WiFi-based distance measurement on the ESP32-C3 [video] [URL:https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3] [MOBILE:https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3]
+48. BBB(3, 3) > 10 ↑↑↑ 3 [URL:https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html] [MOBILE:https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html]
+49. Oooops they did it again [video] [URL:https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6] [MOBILE:https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6]
+50. US National Debt Reaches $40.86T [URL:https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708] [MOBILE:https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
