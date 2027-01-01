@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. River-1-Base: 2.66T-parameter open-weight model [URL:https://river.ai/river-1-base] [MOBILE:https://river.ai/river-1-base]
+2. What Do People Do All Day? [URL:https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/] [MOBILE:https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/]
+3. Claude Sift Beacon Evidence [URL:https://github.com/DavidBellamy/claude-sift-beacon-evidence] [MOBILE:https://github.com/DavidBellamy/claude-sift-beacon-evidence]
+4. Open Problems in History [URL:https://historyproblems.com/about] [MOBILE:https://historyproblems.com/about]
+5. Tattle HN: Opus 5.5 is aggressivly checking licenses [URL:https://news.ycombinator.com/item?id=51139671] [MOBILE:https://news.ycombinator.com/item?id=51139671]
+6. The $25B Eigenvector [pdf] [URL:https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf] [MOBILE:https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf]
+7. Grok 5 [URL:https://spacexsi.com/news/grok-5] [MOBILE:https://spacexsi.com/news/grok-5]
+8. Honest errors or fraud? AI audits of scientific papers raise host of questions [URL:https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions] [MOBILE:https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions]
+9. Fil-C Forks [URL:https://fil-c.org/forks] [MOBILE:https://fil-c.org/forks]
+10. No One Knows What's Coming [URL:https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/] [MOBILE:https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/]
+11. Ask HN: Good Alternatives to Claude? [URL:https://news.ycombinator.com/item?id=51139409] [MOBILE:https://news.ycombinator.com/item?id=51139409]
+12. Claude Shannon: Scientific Aspects of Juggling (1993) [pdf] [URL:https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf] [MOBILE:https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf]
+13. Satoshi's miner, the PS3, and a 17-year-old memory leak [URL:https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/] [MOBILE:https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/]
+14. ChatGPT Desktop uploads local code with training and analytics off [URL:https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass] [MOBILE:https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass]
+15. Plaud – Cybersecurity Incident [URL:https://security.plaud.ai/notice] [MOBILE:https://security.plaud.ai/notice]
+16. Cavity-fighting kisses inspire a toothpaste made with dead bacteria [URL:https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html] [MOBILE:https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html]
+17. Grok 5 and River-1-Base [URL:https://simonwillison.net/2026/Dec/31/grok-5-river-1/] [MOBILE:https://simonwillison.net/2026/Dec/31/grok-5-river-1/]
+18. Mating calls of black drum fish might be the source of Tampa’s thumping bass [URL:https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night] [MOBILE:https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night]
+19. Open Source is Not Nough: Doug Moen on Curv and STEPS [URL:https://alexalejandre.com/interviews/doug-moen/] [MOBILE:https://alexalejandre.com/interviews/doug-moen/]
+20. "Good Enough" Local Inference on Mac [URL:https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/] [MOBILE:https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/]
+21. Eliminating Dead Code: Strategies and Risks [URL:https://www.sei.cmu.edu/blog/eliminating-dead-code-strategies-and-risks/] [MOBILE:https://www.sei.cmu.edu/blog/eliminating-dead-code-strategies-and-risks/]
+22. Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023) [URL:https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf] [MOBILE:https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf]
+23. Nimony 6.0.0 – The final evolution of Nim [URL:https://nimony.org/version_6_0_0.html] [MOBILE:https://nimony.org/version_6_0_0.html]
+24. Anchorsort: Simple Stable In-Place O(n log n) Sorting [URL:https://orlp.net/blog/anchorsort/] [MOBILE:https://orlp.net/blog/anchorsort/]
+25. Performance Prompts [URL:https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html] [MOBILE:https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html]
+26. Opus 5.6 refuses to engage in jokes about Anthropic or Dario [URL:https://twitter.com/thdxr/status/2138493207973376212] [MOBILE:https://twitter.com/thdxr/status/2138493207973376212]
+27. Niri 26.12 Released [URL:https://lwn.net/Articles/1117144/] [MOBILE:https://lwn.net/Articles/1117144/]
+28. Tell HN: Happy New Year [URL:https://news.ycombinator.com/item?id=51130763] [MOBILE:https://news.ycombinator.com/item?id=51130763]
+29. End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video] [URL:https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co] [MOBILE:https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co]
+30. Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record [URL:https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/] [MOBILE:https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/]
+31. Chromium, The open-source web browser Google Chrome is built from, is in F-Droid [URL:https://f-droid.org/packages/org.chromium.chrome.fdroid/] [MOBILE:https://f-droid.org/packages/org.chromium.chrome.fdroid/]
+32. Ask HN: What explains Anthropic's recent string of unpopular decisions? [URL:https://news.ycombinator.com/item?id=51140488] [MOBILE:https://news.ycombinator.com/item?id=51140488]
+33. US enacts first law banning prediction market contracts tied to war, terrorism [URL:https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html] [MOBILE:https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html]
+34. 9,502 programming languages in one self-reproducing loop [URL:https://ghuntley.com/quine/] [MOBILE:https://ghuntley.com/quine/]
+35. Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP [URL:https://github.com/sunmodza/picgrep] [MOBILE:https://github.com/sunmodza/picgrep]
+36. Firecracker for macOS [URL:https://github.com/exoharness/firecracker-macos] [MOBILE:https://github.com/exoharness/firecracker-macos]
+37. Cyclone vs. the file cache: Benchmarking a memory-mapped page cache [URL:https://modpagespeed.com/blog/cyclone-cache-vs-file-cache-benchmark/] [MOBILE:https://modpagespeed.com/blog/cyclone-cache-vs-file-cache-benchmark/]
+38. Nice Plaintext Formats [URL:https://aartaka.me/plaintext-formats.html] [MOBILE:https://aartaka.me/plaintext-formats.html]
+39. ARTEX attacks and how to stop them [URL:https://stopartex.com/ttps] [MOBILE:https://stopartex.com/ttps]
+40. Simulation of Gravitation [URL:https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/] [MOBILE:https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/]
+41. Goodbye EC-256 [URL:https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256] [MOBILE:https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256]
+42. Show HN: Raxis – I rebuilt PyTorch's core to understand how it works [URL:https://github.com/pgmesa/raxis] [MOBILE:https://github.com/pgmesa/raxis]
+43. Packages.ubuntu.com certificate expired on 12/30/2026 [URL:https://packages.ubuntu.com/] [MOBILE:https://packages.ubuntu.com/]
+44. Grok 5 Scores 60 on Artificial Analysis [URL:https://artificialanalysis.ai/models/grok-5] [MOBILE:https://artificialanalysis.ai/models/grok-5]
+45. 40k ChatGPT credits vanished eight hours before the end of 2026 [URL:https://news.ycombinator.com/item?id=51140704] [MOBILE:https://news.ycombinator.com/item?id=51140704]
+46. Home Assistant, beyond the light switch [URL:https://dr-knz.net/ha/] [MOBILE:https://dr-knz.net/ha/]
+47. Most frontier labs are tracking you, and you cannot stop them [URL:https://awfulaitools.com/blog] [MOBILE:https://awfulaitools.com/blog]
+48. Foldnano: Extensible open web platform for DNA nanostructure design [URL:https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2] [MOBILE:https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2]
+49. Show HN: A word folding puzzle featuring a daily fox cartoon [URL:https://foxmot.com/] [MOBILE:https://foxmot.com/]
+50. Ladybird is now available for Windows [URL:https://ladybird.org/posts/windows-alpha/] [MOBILE:https://ladybird.org/posts/windows-alpha/]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
