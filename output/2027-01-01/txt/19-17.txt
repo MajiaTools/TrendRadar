@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. TRELLIS.3 [URL:https://microsoft.github.io/TRELLIS.3/] [MOBILE:https://microsoft.github.io/TRELLIS.3/]
+2. OoOpsie: A new project from Matt Godbolt [URL:https://ooopsie.dev/#program=sum-array] [MOBILE:https://ooopsie.dev/#program=sum-array]
+3. localhost has automatic subdomains [URL:https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/] [MOBILE:https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/]
+4. What if the bottleneck is software demand, not supply? [URL:https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/] [MOBILE:https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/]
+5. Newer Claude seems more willing to implement user tracking [URL:https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking] [MOBILE:https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking]
+6. Chongqing on Cyberpunk 35mm [URL:https://shellzine.net/chongqing-on-cyberpunk-35mm/] [MOBILE:https://shellzine.net/chongqing-on-cyberpunk-35mm/]
+7. Travis CI shutting down by July 2027 [URL:https://news.ycombinator.com/item?id=51150413] [MOBILE:https://news.ycombinator.com/item?id=51150413]
+8. Public Domain Day 2027 in Literature [URL:https://standardebooks.org/blog/public-domain-day-2027] [MOBILE:https://standardebooks.org/blog/public-domain-day-2027]
+9. The Bell: A Muon Detecting Christmas Ornament [URL:https://github.com/idlehandsdev/the-bell] [MOBILE:https://github.com/idlehandsdev/the-bell]
+10. Ask HN: What career will you switch to when AI replaces developers? [URL:https://news.ycombinator.com/item?id=51146328] [MOBILE:https://news.ycombinator.com/item?id=51146328]
+11. Statular (YC S23) Is Hiring a Founding Legal Engineer [URL:https://www.workatastartup.com/jobs/130666] [MOBILE:https://www.workatastartup.com/jobs/130666]
+12. The Last Shelf – A Project to Decentralize Anna's Archive [URL:https://thelastshelf.org/] [MOBILE:https://thelastshelf.org/]
+13. Functor, Applicative, Monad [URL:https://vitez.me/functor-applicative-monad] [MOBILE:https://vitez.me/functor-applicative-monad]
+14. Show HN: Big Wide – A social network built on RSS [URL:https://bigwide.net/] [MOBILE:https://bigwide.net/]
+15. Dow dumped record amount of likely cancer-causing toxin into Mississippi River [URL:https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/] [MOBILE:https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/]
+16. River-1-Base: 2.66T-parameter open-weight model [URL:https://river.ai/river-1-base] [MOBILE:https://river.ai/river-1-base]
+17. A toy phone sold on Amazon had a hidden program in it to check in and send texts [URL:https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home] [MOBILE:https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home]
+18. DINO.mp4: A tiny vision model compiled to H.264 [URL:https://github.com/dimentary/dino-mp4] [MOBILE:https://github.com/dimentary/dino-mp4]
+19. Analysing 2048 on a 3×3 board [URL:https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/small2048/] [MOBILE:https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/small2048/]
+20. Silicon Valley's obsession with AI looks a lot like religion (2024) [URL:https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/] [MOBILE:https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/]
+21. Welp, my thesis problem is probably solved now [URL:https://juliptic.github.io/posts/2026/12/welp/] [MOBILE:https://juliptic.github.io/posts/2026/12/welp/]
+22. How not to release historic source code (2024) [URL:https://www.os2museum.com/wp/how-not-to-release-historic-source-code/] [MOBILE:https://www.os2museum.com/wp/how-not-to-release-historic-source-code/]
+23. A list of disposable email domains [URL:https://github.com/disposable-email-domains/disposable-email-domains] [MOBILE:https://github.com/disposable-email-domains/disposable-email-domains]
+24. Blood on Z80: Porting a 2026 Systems Language to a 1976 Processor [URL:https://tinycomputers.io/posts/blood-on-z80-porting-a-systems-language-to-a-retroshield-emulator.html] [MOBILE:https://tinycomputers.io/posts/blood-on-z80-porting-a-systems-language-to-a-retroshield-emulator.html]
+25. FreeBSD Is Ready for 2038 [URL:https://vivianvoss.net/blog/freebsd-2038] [MOBILE:https://vivianvoss.net/blog/freebsd-2038]
+26. SpaceX takes ownership of all inputs to Grok [URL:https://twitter.com/Senerman/status/2138786177440219534] [MOBILE:https://twitter.com/Senerman/status/2138786177440219534]
+27. Ask HN: Print Magazines Worth Supporting? [URL:https://news.ycombinator.com/item?id=51149801] [MOBILE:https://news.ycombinator.com/item?id=51149801]
+28. Alternative Firmware for Oasis Mini Sand Tables [URL:https://thrl.ing/] [MOBILE:https://thrl.ing/]
+29. Show HN: mi1gba – run Monkey Island 1 on a gba [URL:https://github.com/iamjackg/mi1gba] [MOBILE:https://github.com/iamjackg/mi1gba]
+30. The frustrations of Show HN in the AI age [URL:https://timjansen.id/p/feed/post/21] [MOBILE:https://timjansen.id/p/feed/post/21]
+31. Another jaguar spotted in Arizona, raising hope for species in US [URL:https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91] [MOBILE:https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91]
+32. Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling [URL:https://github.com/ianchitdas/Cadence] [MOBILE:https://github.com/ianchitdas/Cadence]
+33. Lisp Interpreter in SQL (2025) [URL:https://explainextended.com/2025/12/31/happy-new-year-17/] [MOBILE:https://explainextended.com/2025/12/31/happy-new-year-17/]
+34. Tell HN: You can't ever change your Anthropic email [URL:https://news.ycombinator.com/item?id=51145835] [MOBILE:https://news.ycombinator.com/item?id=51145835]
+35. We exposed customer account details on December 30 [URL:https://37signals.com/notice/2026-12-30/post-mortem] [MOBILE:https://37signals.com/notice/2026-12-30/post-mortem]
+36. Bliss lies on the other side of boredom [URL:https://www.henrikkarlsson.xyz/p/boredom] [MOBILE:https://www.henrikkarlsson.xyz/p/boredom]
+37. Squid reveal a different evolutionary route to complex nervous systems [URL:https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/] [MOBILE:https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/]
+38. A New "Grammar of Ornament" [URL:https://sarahconstantin.substack.com/p/a-new-grammar-of-ornament] [MOBILE:https://sarahconstantin.substack.com/p/a-new-grammar-of-ornament]
+39. Tell HN: Opus 5.5 is aggressively checking licenses [URL:https://news.ycombinator.com/item?id=51139671] [MOBILE:https://news.ycombinator.com/item?id=51139671]
+40. 40C3: The (Esperanto) ET-SoC-1 talk [video] [URL:https://media.ccc.de/v/40c3-2633-the-ultimate-et-soc-1-talk] [MOBILE:https://media.ccc.de/v/40c3-2633-the-ultimate-et-soc-1-talk]
+41. Optimus Gen 3 plays soccer [video] [URL:https://www.youtube.com/watch?v=QdqXwaX1sqg] [MOBILE:https://www.youtube.com/watch?v=QdqXwaX1sqg]
+42. Anthropic says it 'unintentionally' sent chat and location data to a third party [URL:https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift] [MOBILE:https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift]
+43. Open Problems in History [URL:https://historyproblems.com/about] [MOBILE:https://historyproblems.com/about]
+44. Keeping SSH keys off my laptop [URL:https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/] [MOBILE:https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/]
+45. The Bomb-Maker next door [URL:https://www.theguardian.com/news/2026/dec/31/the-bomb-maker-next-door] [MOBILE:https://www.theguardian.com/news/2026/dec/31/the-bomb-maker-next-door]
+46. Crusader Kings III and AI Use [URL:https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/] [MOBILE:https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/]
+47. I Built an Image Forensics Tool. Then It Lost a Boat [URL:https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/] [MOBILE:https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/]
+48. 6K Monitors [URL:https://etbe.coker.com.au/2027/01/01/6k-monitors/] [MOBILE:https://etbe.coker.com.au/2027/01/01/6k-monitors/]
+49. Happy Super Prime 2027 New Year to All [URL:https://t5k.org/curios/page.php?number_id=6053386] [MOBILE:https://t5k.org/curios/page.php?number_id=6053386]
+50. Espix: A small Unix-like operating system for the ESP32 [URL:https://github.com/RoanBrand/espix] [MOBILE:https://github.com/RoanBrand/espix]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
