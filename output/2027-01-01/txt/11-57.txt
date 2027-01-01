@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. Codex Desktop sends raw Git diffs to analytics with analytics disabled [URL:https://github.com/openai/codex/issues/71902] [MOBILE:https://github.com/openai/codex/issues/71902]
+2. The Last Shelf – A Project to Decentralize Anna's Archive [URL:https://thelastshelf.org/] [MOBILE:https://thelastshelf.org/]
+3. Dow dumped record amount of likely cancer-causing toxin into Mississippi River [URL:https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/] [MOBILE:https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/]
+4. A toy phone sold on Amazon had a hidden program in it to check in and send texts [URL:https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home] [MOBILE:https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home]
+5. River-1-Base: 2.66T-parameter open-weight model [URL:https://river.ai/river-1-base] [MOBILE:https://river.ai/river-1-base]
+6. Tell HN: Opus 5.5 is aggressively checking licenses [URL:https://news.ycombinator.com/item?id=51139671] [MOBILE:https://news.ycombinator.com/item?id=51139671]
+7. Another jaguar spotted in Arizona, raising hope for species in US [URL:https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91] [MOBILE:https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91]
+8. Squid reveal a different evolutionary route to complex nervous systems [URL:https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/] [MOBILE:https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/]
+9. Bliss lies on the other side of boredom [URL:https://www.henrikkarlsson.xyz/p/boredom] [MOBILE:https://www.henrikkarlsson.xyz/p/boredom]
+10. Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling [URL:https://github.com/ianchitdas/Cadence] [MOBILE:https://github.com/ianchitdas/Cadence]
+11. Optimus Gen 3 plays soccer [video] [URL:https://www.youtube.com/watch?v=QdqXwaX1sqg] [MOBILE:https://www.youtube.com/watch?v=QdqXwaX1sqg]
+12. Openrouter Has a Chat UI [URL:https://openrouter.ai/chat] [MOBILE:https://openrouter.ai/chat]
+13. "Read Kierkegaard. And Flush." [URL:https://oldster.substack.com/p/read-kierkegaard-and-flush] [MOBILE:https://oldster.substack.com/p/read-kierkegaard-and-flush]
+14. Espix: A small Unix-like operating system for the ESP32 [URL:https://github.com/RoanBrand/espix] [MOBILE:https://github.com/RoanBrand/espix]
+15. Open Problems in History [URL:https://historyproblems.com/about] [MOBILE:https://historyproblems.com/about]
+16. Beating Posits at Their Own Game: Takum Arithmetic [URL:https://arxiv.org/abs/2404.18603] [MOBILE:https://arxiv.org/abs/2404.18603]
+17. Keeping SSH keys off my laptop [URL:https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/] [MOBILE:https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/]
+18. Grok 5 [URL:https://spacexsi.com/news/grok-5] [MOBILE:https://spacexsi.com/news/grok-5]
+19. Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser [URL:https://omalled.com/projects/apps/uncraq/] [MOBILE:https://omalled.com/projects/apps/uncraq/]
+20. The Joy of Kintsugi [URL:https://www.autodidacts.io/the-joy-of-kintsugi/] [MOBILE:https://www.autodidacts.io/the-joy-of-kintsugi/]
+21. Humans will walk on the Moon again before HS2 is finished [URL:https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished] [MOBILE:https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished]
+22. TinyGo on a Macintosh Plus [URL:https://dave.cheney.net/tinygo-m68k/] [MOBILE:https://dave.cheney.net/tinygo-m68k/]
+23. When Dennis Hopper learned his father faked his death to spy in WWII [URL:https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/] [MOBILE:https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/]
+24. Ask HN: Good alternatives to Claude? [URL:https://news.ycombinator.com/item?id=51139409] [MOBILE:https://news.ycombinator.com/item?id=51139409]
+25. 1950s television – 6 channels, live streaming [URL:https://1950stelevision.com/] [MOBILE:https://1950stelevision.com/]
+26. Home Assistant, beyond the light switch [URL:https://dr-knz.net/ha/] [MOBILE:https://dr-knz.net/ha/]
+27. Nice Plaintext Formats [URL:https://aartaka.me/plaintext-formats.html] [MOBILE:https://aartaka.me/plaintext-formats.html]
+28. A new generation of futexes [URL:https://lwn.net/Articles/1102988/] [MOBILE:https://lwn.net/Articles/1102988/]
+29. First year of Paseo, and what's next [URL:https://paseo.sh/blog/first-year-of-paseo] [MOBILE:https://paseo.sh/blog/first-year-of-paseo]
+30. The $25B Eigenvector (2006) [pdf] [URL:https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf] [MOBILE:https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf]
+31. Claude Sift Beacon Evidence [URL:https://github.com/DavidBellamy/claude-sift-beacon-evidence] [MOBILE:https://github.com/DavidBellamy/claude-sift-beacon-evidence]
+32. Honest errors or fraud? AI audits of scientific papers raise host of questions [URL:https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions] [MOBILE:https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions]
+33. Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube [URL:https://henrygetz.github.io/PhotoBomb3D/] [MOBILE:https://henrygetz.github.io/PhotoBomb3D/]
+34. Fil-C Forks [URL:https://fil-c.org/forks] [MOBILE:https://fil-c.org/forks]
+35. ChatGPT Desktop uploads local code with training and analytics off [URL:https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass] [MOBILE:https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass]
+36. Claude Shannon: Scientific Aspects of Juggling (1993) [pdf] [URL:https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf] [MOBILE:https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf]
+37. FreeBSD Is Ready for 2038 [URL:https://vivianvoss.net/blog/freebsd-2038] [MOBILE:https://vivianvoss.net/blog/freebsd-2038]
+38. Cavity-fighting kisses inspire a toothpaste made with dead bacteria [URL:https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html] [MOBILE:https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html]
+39. Performance Prompts [URL:https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html] [MOBILE:https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html]
+40. The Art of Spying [URL:https://engelsbergideas.com/essays/the-art-of-spying/] [MOBILE:https://engelsbergideas.com/essays/the-art-of-spying/]
+41. "Good Enough" Local Inference on Mac [URL:https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/] [MOBILE:https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/]
+42. End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video] [URL:https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co] [MOBILE:https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co]
+43. The Rest Is Noise [URL:https://blog.coredump.cx/p/the-rest-is-noise] [MOBILE:https://blog.coredump.cx/p/the-rest-is-noise]
+44. 9,502 programming languages in one self-reproducing loop [URL:https://ghuntley.com/quine/] [MOBILE:https://ghuntley.com/quine/]
+45. Open Source is Not Nough: Doug Moen on Curv and STEPS [URL:https://alexalejandre.com/interviews/doug-moen/] [MOBILE:https://alexalejandre.com/interviews/doug-moen/]
+46. Ask HN: What hidden gems did you ship in 2026? [URL:https://news.ycombinator.com/item?id=51144935] [MOBILE:https://news.ycombinator.com/item?id=51144935]
+47. Changing one word flips AI detector Pangram's verdict from 100% AI to human [URL:https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/] [MOBILE:https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/]
+48. BeanDeck: A Z80 Cyberdeck [URL:https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/] [MOBILE:https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/]
+49. Alain Carpentier Has Died. His Cardiac Surgery Innovations Saved Millions [URL:https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html] [MOBILE:https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html]
+50. Apodex Flash – AI Foundation Model for Scientific Discovery [URL:https://www.apodex.com/flash] [MOBILE:https://www.apodex.com/flash]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
