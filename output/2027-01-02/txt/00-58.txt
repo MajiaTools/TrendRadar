@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. Ask HN: What tools are you using to avoid AI lock in? [URL:https://news.ycombinator.com/item?id=51147014] [MOBILE:https://news.ycombinator.com/item?id=51147014]
+2. TRELLIS.3 [URL:https://microsoft.github.io/TRELLIS.3/] [MOBILE:https://microsoft.github.io/TRELLIS.3/]
+3. Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer [URL:https://ooopsie.dev/] [MOBILE:https://ooopsie.dev/]
+4. The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader [URL:https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/] [MOBILE:https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/]
+5. Detecting speech without AI in just 18 KiB of C [URL:https://arxiv.org/abs/2612.49265] [MOBILE:https://arxiv.org/abs/2612.49265]
+6. Vim flaw allows Linux, macOS command execution when opening files [URL:https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh] [MOBILE:https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh]
+7. What if the bottleneck is software demand, not supply? [URL:https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/] [MOBILE:https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/]
+8. localhost has automatic subdomains [URL:https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/] [MOBILE:https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/]
+9. Is there anything left in the dream of cold fusion? [URL:https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/] [MOBILE:https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/]
+10. The Kernel is Optional: Running wi-fi drivers in userspace [video] [URL:https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace] [MOBILE:https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace]
+11. Outperforming Rust's HashMap with 300 Lines of C [URL:https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/] [MOBILE:https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/]
+12. Ask HN: What hidden gems did you ship in 2026? [URL:https://news.ycombinator.com/item?id=51144935] [MOBILE:https://news.ycombinator.com/item?id=51144935]
+13. Tell HN: Travis CI shutting down by July 2027 [URL:https://news.ycombinator.com/item?id=51150413] [MOBILE:https://news.ycombinator.com/item?id=51150413]
+14. Helios (YC F26) Is Hiring a Founding Engineer in Boston [URL:https://www.heliosinc.ai/engineer] [MOBILE:https://www.heliosinc.ai/engineer]
+15. Weirdstuff Warehouse Reopens [URL:https://weirdstuff.com/] [MOBILE:https://weirdstuff.com/]
+16. Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025 [URL:https://www.gov.uk/aaib-reports/aaib-investigation-to-boeing-737-800-9h-qbd] [MOBILE:https://www.gov.uk/aaib-reports/aaib-investigation-to-boeing-737-800-9h-qbd]
+17. We got a copy of a scammer's computer drive [URL:https://techxplore.com/news/2026-12-scammer-revealed.html] [MOBILE:https://techxplore.com/news/2026-12-scammer-revealed.html]
+18. The frustrations of Show HN in the AI age [URL:https://timjansen.id/p/feed/post/21] [MOBILE:https://timjansen.id/p/feed/post/21]
+19. Forest Trail [URL:https://foresttrail.pages.dev/] [MOBILE:https://foresttrail.pages.dev/]
+20. Ask HN: What career will you switch to when AI replaces developers? [URL:https://news.ycombinator.com/item?id=51146328] [MOBILE:https://news.ycombinator.com/item?id=51146328]
+21. Newer Claude seems more willing to implement user tracking [URL:https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking] [MOBILE:https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking]
+22. Ask HN: Print magazines worth supporting? [URL:https://news.ycombinator.com/item?id=51149801] [MOBILE:https://news.ycombinator.com/item?id=51149801]
+23. 6K Monitors [URL:https://etbe.coker.com.au/2027/01/01/6k-monitors/] [MOBILE:https://etbe.coker.com.au/2027/01/01/6k-monitors/]
+24. 2026 Letter [URL:https://danwang.co/2026-letter/] [MOBILE:https://danwang.co/2026-letter/]
+25. How to squeeze a ballet into 64KiB [URL:https://arnaud-carre.github.io/2026-12-30-64K-Silhouette/] [MOBILE:https://arnaud-carre.github.io/2026-12-30-64K-Silhouette/]
+26. Italian Radio 1983: A technical discussion [URL:https://nihilarity.com/reconstructing-rock-time/] [MOBILE:https://nihilarity.com/reconstructing-rock-time/]
+27. They got hooked on farming in videogames. Now they're trying to do it for real [URL:https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474] [MOBILE:https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474]
+28. Chongqing on Cyberpunk 35mm [URL:https://shellzine.net/chongqing-on-cyberpunk-35mm/] [MOBILE:https://shellzine.net/chongqing-on-cyberpunk-35mm/]
+29. River-1-Base: 2.66T-parameter open-weight model [URL:https://river.ai/river-1-base] [MOBILE:https://river.ai/river-1-base]
+30. The Bell: A Muon Detecting Christmas Ornament [URL:https://github.com/idlehandsdev/the-bell] [MOBILE:https://github.com/idlehandsdev/the-bell]
+31. Public Domain Day 2027 in Literature [URL:https://standardebooks.org/blog/public-domain-day-2027] [MOBILE:https://standardebooks.org/blog/public-domain-day-2027]
+32. Show HN: Big Dill – Pickleball in the browser [URL:https://playbigdill.com/] [MOBILE:https://playbigdill.com/]
+33. Happy Super Prime 2027 New Year to All [URL:https://t5k.org/curios/page.php?number_id=6053386] [MOBILE:https://t5k.org/curios/page.php?number_id=6053386]
+34. Show HN: Big Wide – A social network built on RSS [URL:https://bigwide.net/] [MOBILE:https://bigwide.net/]
+35. Fil-C's Legacy Capability Models [URL:https://fil-c.org/legacy_capability_models] [MOBILE:https://fil-c.org/legacy_capability_models]
+36. Gandi.net outage, looks to be a security incident [URL:https://status.gandi.net] [MOBILE:https://status.gandi.net]
+37. Porkbun's AI-generated blog post shilling for .web [URL:https://porkbun.com/tld/web] [MOBILE:https://porkbun.com/tld/web]
+38. A toy phone sold on Amazon had a hidden program in it to check in and send texts [URL:https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home] [MOBILE:https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home]
+39. Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes [URL:https://github.com/calebj0seph/yonder] [MOBILE:https://github.com/calebj0seph/yonder]
+40. I, Robot – part 10: The Avoidable Conflict (2012) [URL:http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html] [MOBILE:http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html]
+41. Show HN: Math Skill Trees [URL:https://mathy.game/skill-trees] [MOBILE:https://mathy.game/skill-trees]
+42. Crusader Kings III and AI Use [URL:https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/] [MOBILE:https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/]
+43. Show HN: I typeset 27,000 books to make a new literature archive [URL:https://whimsy.fm/archive] [MOBILE:https://whimsy.fm/archive]
+44. Functor, Applicative, Monad [URL:https://vitez.me/functor-applicative-monad] [MOBILE:https://vitez.me/functor-applicative-monad]
+45. Show HN: Creating lean proofs for more minor theories with public agents [URL:https://github.com/rubberduckmaths/octonary-cubic] [MOBILE:https://github.com/rubberduckmaths/octonary-cubic]
+46. Welp, my thesis problem is probably solved now [URL:https://juliptic.github.io/posts/2026/12/welp/] [MOBILE:https://juliptic.github.io/posts/2026/12/welp/]
+47. Show HN: mi1gba – Run Monkey Island 1 on a GBA [URL:https://github.com/iamjackg/mi1gba] [MOBILE:https://github.com/iamjackg/mi1gba]
+48. BigTime – Characterizing Large Time Service Providers [URL:https://dl.acm.org/doi/abs/10.1145/3856960] [MOBILE:https://dl.acm.org/doi/abs/10.1145/3856960]
+49. Claude fraud modules use prompt injection to deter agents from doing writeups [URL:https://news.ycombinator.com/item?id=51153304] [MOBILE:https://news.ycombinator.com/item?id=51153304]
+50. Silicon Valley's obsession with AI looks a lot like religion (2024) [URL:https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/] [MOBILE:https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
