@@ -1,0 +1,70 @@
+hackernews | Hacker News
+1. Stewart Brand has died [URL:https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html] [MOBILE:https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html]
+2. Blood language: More sweat and tears than proper benchmarking [URL:https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1] [MOBILE:https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1]
+3. Maple Mono 8: open-source rounded monospace font with variable weight [URL:https://font.subf.dev/?v=8] [MOBILE:https://font.subf.dev/?v=8]
+4. Ask HN: What tools are you using to avoid AI lock in? [URL:https://news.ycombinator.com/item?id=51147014] [MOBILE:https://news.ycombinator.com/item?id=51147014]
+5. StarCraft Ghost Full Game Restored (Mostly) [URL:https://ghost.hack.build] [MOBILE:https://ghost.hack.build]
+6. 3D printing: How we print our own server parts [URL:https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/] [MOBILE:https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/]
+7. 2026 in LLMs: The year of tools in a loop [URL:https://simonwillison.net/2027/Jan/1/2026-in-llms/] [MOBILE:https://simonwillison.net/2027/Jan/1/2026-in-llms/]
+8. How many hours does it take to make a friend? [URL:https://journals.sagepub.com/doi/epub/10.1177/0265407518761225] [MOBILE:https://journals.sagepub.com/doi/epub/10.1177/0265407518761225]
+9. TRELLIS.3 [URL:https://microsoft.github.io/TRELLIS.3/] [MOBILE:https://microsoft.github.io/TRELLIS.3/]
+10. My 250-kilowatt home radar system [URL:https://beala.substack.com/p/my-250-kilowatt-home-radar-system] [MOBILE:https://beala.substack.com/p/my-250-kilowatt-home-radar-system]
+11. Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer [URL:https://ooopsie.dev/] [MOBILE:https://ooopsie.dev/]
+12. Vim flaw allows Linux, macOS command execution when opening files [URL:https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh] [MOBILE:https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh]
+13. What if the bottleneck is software demand, not supply? [URL:https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/] [MOBILE:https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/]
+14. The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader [URL:https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/] [MOBILE:https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/]
+15. Turn your Mermaid architecture into claymotion [URL:https://suvirbhargav.github.io/claymaid/] [MOBILE:https://suvirbhargav.github.io/claymaid/]
+16. Detecting speech without AI in just 18 KiB of C [URL:https://arxiv.org/abs/2612.49265] [MOBILE:https://arxiv.org/abs/2612.49265]
+17. Ask HN: What hidden gems did you ship in 2026? [URL:https://news.ycombinator.com/item?id=51144935] [MOBILE:https://news.ycombinator.com/item?id=51144935]
+18. River-1-Base: 2.66T-parameter open-weight model [URL:https://river.ai/river-1-base] [MOBILE:https://river.ai/river-1-base]
+19. Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf] [URL:https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf] [MOBILE:https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf]
+20. Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work [URL:https://spacexsi.com/legal/terms-of-service] [MOBILE:https://spacexsi.com/legal/terms-of-service]
+21. Fonts Can Do What? [URL:https://techiavellian.com/fonts-can-do-what] [MOBILE:https://techiavellian.com/fonts-can-do-what]
+22. The frustrations of Show HN in the AI age [URL:https://timjansen.id/p/feed/post/21] [MOBILE:https://timjansen.id/p/feed/post/21]
+23. Ask HN: Print magazines worth supporting? [URL:https://news.ycombinator.com/item?id=51149801] [MOBILE:https://news.ycombinator.com/item?id=51149801]
+24. Is there anything left in the dream of cold fusion? [URL:https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/] [MOBILE:https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/]
+25. 174 new Polymarket accounts bet 18.6x normal before the Iran strike [URL:https://www.petervijeh.com/projects/iran-strike] [MOBILE:https://www.petervijeh.com/projects/iran-strike]
+26. Tell HN: Travis CI shutting down by July 2027 [URL:https://news.ycombinator.com/item?id=51150413] [MOBILE:https://news.ycombinator.com/item?id=51150413]
+27. Newer Claude seems more willing to implement user tracking [URL:https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking] [MOBILE:https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking]
+28. The Kernel is Optional: Running wi-fi drivers in userspace [video] [URL:https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace] [MOBILE:https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace]
+29. Outperforming Rust's HashMap with 300 Lines of C [URL:https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/] [MOBILE:https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/]
+30. OpenAudible has been discontinued [URL:https://openaudible.org/] [MOBILE:https://openaudible.org/]
+31. A toy phone sold on Amazon had a hidden program in it to check in and send texts [URL:https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home] [MOBILE:https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home]
+32. localhost has automatic subdomains [URL:https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/] [MOBILE:https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/]
+33. Helios (YC F26) Is Hiring a Founding Engineer in Boston [URL:https://www.heliosinc.ai/engineer] [MOBILE:https://www.heliosinc.ai/engineer]
+34. The Bell: A Muon Detecting Christmas Ornament [URL:https://github.com/idlehandsdev/the-bell] [MOBILE:https://github.com/idlehandsdev/the-bell]
+35. Weirdstuff Warehouse Reopens [URL:https://weirdstuff.com/] [MOBILE:https://weirdstuff.com/]
+36. 6K Monitors [URL:https://etbe.coker.com.au/2027/01/01/6k-monitors/] [MOBILE:https://etbe.coker.com.au/2027/01/01/6k-monitors/]
+37. Welp, my thesis problem is probably solved now [URL:https://juliptic.github.io/posts/2026/12/welp/] [MOBILE:https://juliptic.github.io/posts/2026/12/welp/]
+38. Public Domain Day 2027 in Literature [URL:https://standardebooks.org/blog/public-domain-day-2027] [MOBILE:https://standardebooks.org/blog/public-domain-day-2027]
+39. Chongqing on Cyberpunk 35mm [URL:https://shellzine.net/chongqing-on-cyberpunk-35mm/] [MOBILE:https://shellzine.net/chongqing-on-cyberpunk-35mm/]
+40. Show HN: Big Wide – A social network built on RSS [URL:https://bigwide.net/] [MOBILE:https://bigwide.net/]
+41. The Art of Spying [URL:https://engelsbergideas.com/essays/the-art-of-spying/] [MOBILE:https://engelsbergideas.com/essays/the-art-of-spying/]
+42. Ask HN: What career will you switch to when AI replaces developers? [URL:https://news.ycombinator.com/item?id=51146328] [MOBILE:https://news.ycombinator.com/item?id=51146328]
+43. They got hooked on farming in videogames. Now they're trying to do it for real [URL:https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474] [MOBILE:https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474]
+44. Garry Fabian Miller Captures Nature Without a Camera [URL:https://www.nytimes.com/2026/12/23/arts/design/garry-fabian-miller-photography.html] [MOBILE:https://www.nytimes.com/2026/12/23/arts/design/garry-fabian-miller-photography.html]
+45. The Last Shelf – A Project to Decentralize Anna's Archive [URL:https://thelastshelf.org/] [MOBILE:https://thelastshelf.org/]
+46. How to squeeze a ballet into 64KiB [URL:https://arnaud-carre.github.io/2026-12-30-64K-Silhouette/] [MOBILE:https://arnaud-carre.github.io/2026-12-30-64K-Silhouette/]
+47. The Nth Country Experiment [URL:https://en.wikipedia.org/wiki/Nth_Country_Experiment] [MOBILE:https://en.wikipedia.org/wiki/Nth_Country_Experiment]
+48. 2026 Letter [URL:https://danwang.co/2026-letter/] [MOBILE:https://danwang.co/2026-letter/]
+49. Crusader Kings III and AI Use [URL:https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/] [MOBILE:https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/]
+50. Functor, Applicative, Monad [URL:https://vitez.me/functor-applicative-monad] [MOBILE:https://vitez.me/functor-applicative-monad]
+
+==== Failed IDs ====
+reddit-sideproject
+reddit-internetisbeautiful
+reddit-webdev
+reddit-saas
+reddit-selfhosted
+reddit-artificial
+reddit-localllama
+reddit-gamedev
+reddit-indiehackers
+reddit-apps
+reddit-iosapps
+reddit-androidapps
+reddit-appideas
+reddit-imadethis
+reddit-somebodymakethis
+reddit-startups
+reddit-indiedev
